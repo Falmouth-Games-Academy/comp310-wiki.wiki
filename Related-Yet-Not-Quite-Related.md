@@ -1,4 +1,4 @@
-##Here is a page where we can post related papers that probably don't quite cut it as an academic paper, even though its been published like for instance the following: 
+## Here is a page where we can post related papers that probably don't quite cut it as an academic paper, even though its been published like for instance the following: 
 
 [The Truth About bender’s brain](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=4907379)
 
