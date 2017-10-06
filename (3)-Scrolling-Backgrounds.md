@@ -9,7 +9,7 @@ The video linked below (Video showing side scrolling NES games) shows some of th
 In the early 1990's John Carmack and Tom Hall made an adaptive tile refresh system.Which they tested on a Super Mario 3 clone. This allowed for games to have smoother side-scrolling as appose to earlier games which would have problems loading in the background. This shows a real innovation within the side-scrolling environment.[3]   
 While it was tested on a Mario clone this improvement only tested on computers with the an EGA card. It was not implemented on the NES itself.
   
-## CHR Banking:
+# CHR Banking:
 CHR banking can be used to create more complex and interesting backgrounds. This allows parts of the background to scroll independently of one another:
 
 ![CHR Banking](http://dd9g2bzl0r741.cloudfront.net/metal-storm-bg.gif)![CHR Banking 2](http://dd9g2bzl0r741.cloudfront.net/ninjas-in-field.gif)
