@@ -9,5 +9,5 @@ In the early 1990's John Carmack and Tom Hall made an adaptive tile refresh syst
   
 ## Links:  
 [NESdev wiki page on background scrolling](https://wiki.nesdev.com/w/index.php/PPU_scrolling)  
-[2] [Video showing side scrolling NES games](https://www.youtube.com/watch?v=ltuRuGM271Q)
+[2] [Video showing side scrolling NES games](https://www.youtube.com/watch?v=ltuRuGM271Q)  
 [3] [Masters Of Doom](https://dl.acm.org/citation.cfm?id=862057)
