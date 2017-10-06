@@ -5,7 +5,7 @@ The video linked below (Video showing side scrolling NES games) shows some of th
 
 
 # Improvements within side-scrolling games  
-In the early 1990's John Carmack and Tom Hall made an adaptive tile refresh system.Which they tested on a Super Mario 3 clone. This allowed for games to have smoother side-scrolling as appose to earlier games which would have problems loading in the background. This shows a real innovation within the side-scrolling tormentor.[3]
+In the early 1990's John Carmack and Tom Hall made an adaptive tile refresh system.Which they tested on a Super Mario 3 clone. This allowed for games to have smoother side-scrolling as appose to earlier games which would have problems loading in the background. This shows a real innovation within the side-scrolling environment.[3]
   
 ## Links:  
 [NESdev wiki page on background scrolling](https://wiki.nesdev.com/w/index.php/PPU_scrolling)  
