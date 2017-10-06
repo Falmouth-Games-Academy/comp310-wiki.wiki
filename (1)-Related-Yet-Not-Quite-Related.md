@@ -2,4 +2,6 @@
 
 [The Truth About bender’s brain](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=4907379)
 
-This is more of a personal response from one of the people involved with Futurama as to why they used the 6502 in Benders head. It doesn't really have much to do with the 6502 but its interesting none the less.
+This is more of a personal response from one of the people involved with Futurama as to why they used the 6502 in Benders head. It doesn't really have much to do with the 6502 but its interesting none the less.  
+
+![Bender's Brain](https://s.aolcdn.com/hss/storage/adam/ddc164facd338e3a14602d0afa3f4f54/6502-1.jpg)
