@@ -5,5 +5,5 @@ This video shows some of the side scrolling games from the NES(Nintendo Entertai
 
   
 ## Links:  
-[NESdev wiki page on background scrolling](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
+[NESdev wiki page on background scrolling](https://wiki.nesdev.com/w/index.php/PPU_scrolling)  
 [Video showing side scrolling NES games](https://www.youtube.com/watch?v=ltuRuGM271Q)
