@@ -17,5 +17,5 @@ CHR banking can be used to create more complex and interesting backgrounds. This
 ## Links:  
 [1] [NESdev wiki page on background scrolling](https://wiki.nesdev.com/w/index.php/PPU_scrolling)  
 [2] [Video showing side scrolling NES games](https://www.youtube.com/watch?v=ltuRuGM271Q)  
-[3] [Masters Of Doom](https://dl.acm.org/citation.cfm?id=862057)
+[3] [Masters Of Doom](https://dl.acm.org/citation.cfm?id=862057)  
 [4] [CHR Banking in NES games](http://www.dustmop.io/blog/2015/12/18/nes-graphics-part-3/)
