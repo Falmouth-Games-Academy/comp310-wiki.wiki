@@ -4,6 +4,9 @@
 
 NES console.
 
+
+
 <div style="text-align:center"><img src ="http://www.nesmuseum.com/images/nesboard.png" /></div>
 
 NES Internal components.
+
