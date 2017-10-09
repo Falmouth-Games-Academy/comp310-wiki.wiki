@@ -1,3 +1,6 @@
 # NES Architecture
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/NES-Console-Set.jpg/1200px-NES-Console-Set.jpg)
+
+![](https://www.nintendo.com/images/page/nes-classic/nes-classic-edition.png)
+
+![](http://www.nesmuseum.com/images/nesboard.png)
 
