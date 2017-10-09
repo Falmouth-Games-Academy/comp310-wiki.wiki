@@ -9,5 +9,5 @@ _______
   <img src="text-align:middle"><img src ="http://www.nesmuseum.com/images/nesboard.png">
 </kbd>
 
-## Above are images showing the NES consoles exterior and its internal components.
+### Above are images showing the NES consoles exterior and its internal components.
 
