@@ -22,6 +22,6 @@ _______
 ## NES Lockout Chip
 The NES has a lock out chip to prevent games that have not been approved by Nintendo from playing on the machine. Some unofficial games would send out a voltage spike that would temporarily disable the chip allowing the game to play.
 
-##Links: 
-[1][Input Devices](https://wiki.nesdev.com/w/index.php/Input_devices) 
-[2][CIC Lockout Chip](https://wiki.nesdev.com/w/index.php/CIC_lockout_chip)  
+## Links:   
+[1] [Input Devices](https://wiki.nesdev.com/w/index.php/Input_devices)   
+[2] [CIC Lockout Chip](https://wiki.nesdev.com/w/index.php/CIC_lockout_chip)    
