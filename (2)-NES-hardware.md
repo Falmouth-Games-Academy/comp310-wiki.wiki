@@ -13,3 +13,8 @@ _______
 
 ## NES input
 (https://wiki.nesdev.com/w/index.php/Input_devices)-will write about later
+
+## NES Game Pak/ Cartridges   
+* Some carts have more on board memory? needed 4 ways scrolling bg  
+* Storage could be up to 1 MB?   
+^^ Will get links for this 
