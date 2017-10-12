@@ -12,7 +12,7 @@ _______
 #### Above are the images which show the NES consoles exterior and its internal components.
 
 ## NES input
-(https://wiki.nesdev.com/w/index.php/Input_devices)-will write about later
+The NES had several peripheral devices including; Power Pad, Zapper lightgun, Power glove and the standard NES controller[1]. All NES units were sold with a standard controller[3]. This is because it was a universal controller necessary for all NES games. Where as other peripherals were only associated with select games like the Zapper[4]. The console came with two general purpose ports located on the front of the console, then NES also contained an output port required for some peripheral devices[1].
 
 ## NES Game Pak/ Cartridges   
 * Some carts have more on board memory? needed 4 ways scrolling bg  
@@ -25,3 +25,5 @@ The NES has a lock out chip to prevent games that have not been approved by Nint
 ## Links:   
 [1] [Input Devices](https://wiki.nesdev.com/w/index.php/Input_devices)   
 [2] [CIC Lockout Chip](https://wiki.nesdev.com/w/index.php/CIC_lockout_chip)    
+[3] [Standard NES controller](https://wiki.nesdev.com/w/index.php/Standard_controller)
+[4][Zapper](https://wiki.nesdev.com/w/index.php/Zapper#Trivia)
