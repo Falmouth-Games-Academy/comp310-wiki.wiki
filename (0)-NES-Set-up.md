@@ -8,11 +8,11 @@ First off, create a folder in your prefered drive and name it something. (For th
 
 For organizational purposes create three sub folders in the NES-Project folder:
 
-**Emulator**
+* **Emulator**
 
-**Sprite Editor**
+* **Sprite Editor**
 
-**Controller**
+* **Controller**
 
 ***
 
@@ -24,11 +24,11 @@ Starter Project [controller](http://nintendoage.com/forum/messageview.cfm?catid=
 
 **Note:** To find the download link scroll to the section called **Putting it all together**. Under this heading in the fist sentence click on the "controller.zip".
 
-An Emulator [FCEUX](http://www.fceux.com/)
+* An Emulator [FCEUX](http://www.fceux.com/)
 
-A Sprite Editor [TT-CHR](https://www.romhacking.net/utilities/119/)
+* A Sprite Editor [TT-CHR](https://www.romhacking.net/utilities/119/)
 
-An Assembler [NESASM](http://www.nespowerpak.com/nesasm/NESASM3.zip) 
+* An Assembler [NESASM](http://www.nespowerpak.com/nesasm/NESASM3.zip) 
 
 **Note:** With this one you only need the NESASM3.exe, put it into the controller folder.
 
