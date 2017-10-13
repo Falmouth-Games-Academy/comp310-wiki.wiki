@@ -1,0 +1,53 @@
+# Setting up the 6502 environment.
+
+## Follow these instructions to set up an emulator to develop for the 6502 and NES.
+
+***
+## Step 1
+First off, create a folder in your prefered drive and name it something. (For the purposes of this tutorial I will assume its called "NES-Project" and its in your "C:\Users\(YOUR-NAME-HERE)\Documents". (YOUR-NAME-HERE) being the user name for that computer.
+
+For organizational purposes create three sub folders in the NES-Project folder:
+Emulator
+Sprite Editor
+
+***
+
+## Step 2
+
+Now you need to download the following tools and starter project. Put them into their respective folders:
+
+Starter Project [controller](http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=7974)
+
+**Note:** To find the download link scroll to the section called **Putting it all together**. Under this heading in the fist sentence click on the "controller.zip".
+
+An Emulator [FCEUX](http://www.fceux.com/)
+
+A Sprite Editor [TT-CHR](https://www.romhacking.net/utilities/119/)
+
+An Assembler [NESASM](http://www.nespowerpak.com/nesasm/NESASM3.zip) With this one you only need the NESASM3.exe, put it into the controller folder.
+
+You will also need a text editor, this can be anything from notepad to Visual Studios.
+
+***
+
+## Step 3
+
+Once downloaded and put into the right places, open the **cmd** or **Command Prompt** and type the following:
+**Note:** remember I am assuming you are installed to "C:\Users\(YOUR-NAME-HERE)\Documents", so change the letters accordingly.
+
+If you are on a different drive just type for example "E:", **E** being the drive you want. and hit enter.
+Then type "cd C:\Users\(YOUR-NAME-HERE)\Documents" and hit enter or if you are on a different drive navigate there and copy the drive path.
+
+Once you are in the correct directory press tab until you see **controller.bat** and hit enter. if not errors pop up you are on the correct path.
+
+***
+
+## Finally
+
+Once you are done there go into the emulator folder and open **fceux.exe** then click on the file then open ROM find controller.nes in the **controller** folder and you are done. Yay.
+
+To edit the program navigate to the **controller** folder and open **controller.asm** in a text editor and edit away.
+
+To save and run the program just save the text, run **controller.bat** through the **cmd** and reopen the project in **fceux.exe**
+
+***
