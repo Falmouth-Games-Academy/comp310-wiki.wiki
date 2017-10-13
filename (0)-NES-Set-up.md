@@ -20,7 +20,7 @@ For organizational purposes create three sub folders in the NES-Project folder:
 
 Now you need to download the following tools and starter project. Put them into their respective folders:
 
-Starter Project [controller](http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=7974)
+* Starter Project [controller](http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=7974)
 
 **Note:** To find the download link scroll to the section called **Putting it all together**. Under this heading in the fist sentence click on the "controller.zip".
 
