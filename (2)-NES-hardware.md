@@ -30,5 +30,5 @@ The 6502 processor is a single core chip that runs at 1.79 MHz, and the PAL NES 
 [1] [Input Devices](https://wiki.nesdev.com/w/index.php/Input_devices)   
 [2] [CIC Lockout Chip](https://wiki.nesdev.com/w/index.php/CIC_lockout_chip)    
 [3] [Standard NES controller](https://wiki.nesdev.com/w/index.php/Standard_controller)  
-[4][Zapper](https://wiki.nesdev.com/w/index.php/Zapper#Trivia)
-[5][NES CPU](https://wiki.nesdev.com/w/index.php/CPU)
+[4] [Zapper](https://wiki.nesdev.com/w/index.php/Zapper#Trivia)
+[5] [NES CPU](https://wiki.nesdev.com/w/index.php/CPU)
