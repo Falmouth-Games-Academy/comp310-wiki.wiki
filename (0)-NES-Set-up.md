@@ -7,8 +7,12 @@
 First off, create a folder in your prefered drive and name it something. (For the purposes of this tutorial I will assume its called "NES-Project" and its in your "C:\Users\(YOUR-NAME-HERE)\Documents". (YOUR-NAME-HERE) being the user name for that computer.
 
 For organizational purposes create three sub folders in the NES-Project folder:
-Emulator
-Sprite Editor
+
+**Emulator**
+
+**Sprite Editor**
+
+**Controller**
 
 ***
 
@@ -46,9 +50,9 @@ Once you are in the correct directory press tab until you see **controller.bat**
 
 ## Finally
 
-Once you are done there go into the emulator folder and open **fceux.exe** then click on the file then open ROM find controller.nes in the **controller** folder and you are done. Yay.
+Once you are done there go into the emulator folder and open **fceux.exe** then click on the file then open ROM find controller.nes in the **Controller** folder and you are done. Yay.
 
-To edit the program navigate to the **controller** folder and open **controller.asm** in a text editor and edit away.
+To edit the program navigate to the **Controller** folder and open **controller.asm** in a text editor and edit away.
 
 To save and run the program just save the text, run **controller.bat** through the **cmd** and reopen the project in **fceux.exe**
 
