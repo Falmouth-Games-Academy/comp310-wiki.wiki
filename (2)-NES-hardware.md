@@ -22,8 +22,13 @@ The NES had several peripheral devices including; Power Pad, Zapper lightgun, Po
 ## NES Lockout Chip
 The NES has a lock out chip to prevent games that have not been approved by Nintendo from playing on the machine. Some unofficial games would send out a voltage spike that would temporarily disable the chip allowing the game to play.
 
+## NES Hardware Specs
+### CPU(6502)
+The 6502 processor is a single core chip that runs at 1.79 MHz, and the PAL NES runs at 1.66 MHz[5].
+
 ## Links:   
 [1] [Input Devices](https://wiki.nesdev.com/w/index.php/Input_devices)   
 [2] [CIC Lockout Chip](https://wiki.nesdev.com/w/index.php/CIC_lockout_chip)    
 [3] [Standard NES controller](https://wiki.nesdev.com/w/index.php/Standard_controller)  
 [4][Zapper](https://wiki.nesdev.com/w/index.php/Zapper#Trivia)
+[5][NES CPU](https://wiki.nesdev.com/w/index.php/CPU)
