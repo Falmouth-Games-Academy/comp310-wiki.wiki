@@ -1,6 +1,6 @@
 # Setting up the 6502 environment.
 
-## Follow these instructions to set up an emulator to develop for the 6502 and NES.
+## Follow these instructions to set up an emulator to develop for the 6502 and NES. In four easy Steps. :)
 
 ***
 ## Step 1
