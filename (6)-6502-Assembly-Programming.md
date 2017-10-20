@@ -10,7 +10,7 @@ Logical AND is one of 6502's logical operations. It is performed bit by bit usin
 The operation shifts all of the bits which are in memory or in the accumulator one bit to the left. bit 7 is placed in the carry flag by this operation.
 
 ## LINKS:
-[1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)
-[2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)
-[3][6503 assembly instructions](https://sites.google.com/site/6502asembly/6502-instruction-set/and)
-[4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)
+[1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)  
+[2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)  
+[3][6503 assembly instructions](https://sites.google.com/site/6502asembly/6502-instruction-set/and)  
+[4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)  
