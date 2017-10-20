@@ -1,11 +1,16 @@
 ## 6502 assembly programming Instruction Reference
 
 ### ADC - Add with carry
-ADC adds the contents of a specific memory location to the accumulator together with the carry bit. If overflow occurs the carry bit is set, this enables multiple byte addition to be performed[1].
+ADC adds the contents of a specific memory location to the accumulator together with the carry bit. If overflow occurs the carry flag is set. The carry flag is a condition which is set when the user is performing arithmetic, comparisons or logic shifts[4]. Carry Flags can also be explicitly set and cleared[2]. this enables multiple byte addition to be performed[1].
 
+### AND - logical AND
+Logical AND is one of 6502's logical operations. It is performed bit by bit using the contents of the accumulator and the contents of a specific memory location[1][3].
 
-
-
+### ASL - arithmetic shift left
+The operation shifts all of the bits which are in memory or in the accumulator one bit to the left. bit 7 is placed in the carry flag by this operation.
 
 ## LINKS:
 [1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)
+[2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)
+[3][6503 assembly instructions](https://sites.google.com/site/6502asembly/6502-instruction-set/and)
+[4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)
