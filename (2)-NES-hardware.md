@@ -12,7 +12,7 @@ _______
 #### Above are the images which show the NES consoles exterior and its internal components.
 
 ## NES input
-The NES had several peripheral devices including; Power Pad, Zapper lightgun, Power glove and the standard NES controller[1]. All NES units were sold with a standard controller[3]. This is because it was a universal controller necessary for all NES games. Even  the majority of games that used other peripherals needed them for navigating menus[4]. Where as other peripherals were only associated with select games like the Zapper[4]. The console came with two general purpose ports located on the front of the console, then NES also contained an output port required for some peripheral devices[1].
+The NES had several peripheral devices including; Power Pad, Zapper lightgun ([(3) Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons)), Power glove and the standard NES controller[1]. All NES units were sold with a standard controller[3]. This is because it was a universal controller necessary for all NES games. Even  the majority of games that used other peripherals needed them for navigating menus[4]. Where as other peripherals were only associated with select games like the Zapper[4]. The console came with two general purpose ports located on the front of the console, then NES also contained an output port required for some peripheral devices[1].
 
 ## NES Game Pak/ Cartridges   
 * Some carts have more on board memory? needed 4 ways scrolling bg  
