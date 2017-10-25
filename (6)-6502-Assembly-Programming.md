@@ -6,6 +6,15 @@ ADC adds the contents of a specific memory location to the accumulator together 
 ### AND - logical AND
 Logical AND is one of 6502's logical operations. It is performed bit by bit using the contents of the accumulator and the contents of a specific memory location[1][3].
 
+### STA - Store Accumulator
+STA Stores the contents of the Accumulator to a specific memory location and sets the status flag appropriately[3].
+
+### STX
+One of 6052's memory operations. It stores the contents of the X's register to a specifc  memory address[3]. 
+
+### STY
+One of 6052's memory operations. It stores the contents of the Y's register to a specifc  memory address[3]. 
+
 ### ASL - arithmetic shift left
 The operation shifts all of the bits which are in memory or in the accumulator one bit to the left. bit 7 is placed in the carry flag by this operation.
 
