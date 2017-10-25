@@ -9,10 +9,10 @@ Logical AND is one of 6502's logical operations. It is performed bit by bit usin
 ### STA - Store Accumulator
 STA Stores the contents of the Accumulator to a specific memory location and sets the status flag appropriately[3].
 
-### STX
+### STX - Store X Register
 One of 6052's memory operations. It stores the contents of the X's register to a specifc  memory address[3]. 
 
-### STY
+### STY - Store Y Register
 One of 6052's memory operations. It stores the contents of the Y's register to a specifc  memory address[3]. 
 
 ### ASL - arithmetic shift left
