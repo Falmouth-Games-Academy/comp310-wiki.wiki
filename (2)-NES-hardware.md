@@ -42,7 +42,7 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 | $4000-$4017 | $0018 | NES APU and I/O registers. |
 | $4018-$401F | $0008 | APU and I/O functionality that is normally disabled. |
 | $4020-$FFFF | $BFE0 | Cartridge space. |
-[8]
+
 #### Sample RAM map:
 
 | Address range | Size  | What can go in there |
@@ -54,7 +54,7 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 | $0200-$02FF | 256 bytes  | Data to be copied to OAM during next vertical blank. |
 | $0300-$03FF | 256 bytes  | Variables used by sound player, and possibly other variables. |
 | $0400-$07FF | 1024 bytes | Arrays and less-often-accessed global variables. |
-[7]
+
 
 
 
