@@ -29,11 +29,11 @@ The 6502 processor is a single core chip that runs at 1.79 MHz, and the PAL NES 
 ### Memory
 The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6].
 
-## NES CPU Memory Map
+#### NES CPU Memory Map:
 
 | Address range | Size  | Device |
 | ------------- |:-------------:| -----:|
-| $0000-$07FF | $0800 | 2KB internal RAM |
+| $0000-$07FF | $0800 | 2KB internal RAM (See table below for what can go in here) |
 | $0800-$0FFF | $0800 | Mirrors of $0000-$07FF |
 | $1000-$17FF | $0800 | Mirrors of $0000-$07FF |
 | $1800-$1FFF | $0800 | Mirrors of $0000-$07FF |
@@ -42,6 +42,21 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 | $4000-$4017 | $0018 | NES APU and I/O registers. |
 | $4018-$401F | $0008 | APU and I/O functionality that is normally disabled. |
 | $4020-$FFFF | $BFE0 | Cartridge space. |
+[8]
+#### Sample RAM map:
+
+| Address range | Size  | What can go in there |
+| ------------- |:-------------:| -----:|
+| $0000-$000F | 16 bytes   | Local variables and function arguments. |
+| $0010-$00FF | 240 bytes  | Global variables accessed most often, including certain pointer tables. |
+| $0100-$019F | 160 bytes  | Data to be copied to nametable during next vertical blank.  |
+| $01A0-$01FF | 96 bytes   | Stack |
+| $0200-$02FF | 256 bytes  | Data to be copied to OAM during next vertical blank. |
+| $0300-$03FF | 256 bytes  | Variables used by sound player, and possibly other variables. |
+| $0400-$07FF | 1024 bytes | Arrays and less-often-accessed global variables. |
+[7]
+
+
 
 ## Links:   
 [1] [Input Devices](https://wiki.nesdev.com/w/index.php/Input_devices)   
@@ -50,3 +65,5 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 [4] [Zapper](https://wiki.nesdev.com/w/index.php/Zapper#Trivia)
 [5] [NES CPU](https://wiki.nesdev.com/w/index.php/CPU)
 [6][Cyberiapc](http://www.cyberiapc.com/vgg/nintendo_nes.htm)
+[7][Sample RAM Map](https://wiki.nesdev.com/w/index.php/Sample_RAM_map)
+[8][CPU Memory Map](https://wiki.nesdev.com/w/index.php/CPU_memory_map)
