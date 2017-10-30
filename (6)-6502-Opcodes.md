@@ -18,8 +18,18 @@ One of 6052's memory operations. It stores the contents of the Y's register to a
 ### ASL - arithmetic shift left
 The operation shifts all of the bits which are in memory or in the accumulator one bit to the left. bit 7 is placed in the carry flag by this operation.
 
+### Addition and Subtraction
+
+#### INX - Increment X Register / INY - Increment Y Register
+This increments the value stored in the X or Y register by one, and the operation takes 2 cycles to complete.
+
+#### INC - Increment a memory address
+This function adds one to the value stored at a specific memory address.
+Usage: INC followed by the memory address of the value you want to increment. [5]
+
 ## LINKS:
 [1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)  
 [2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)  
 [3][6503 assembly instructions](https://sites.google.com/site/6502asembly/6502-instruction-set/and)  
 [4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)  
+[5][6502 Summary](https://www.dwheeler.com/6502/oneelkruns/6502sum.html)
