@@ -21,10 +21,10 @@ The operation shifts all of the bits which are in memory or in the accumulator o
 ### Addition and Subtraction
 
 #### INX - Increment X Register / INY - Increment Y Register
-This increments the value stored in the X or Y register by one, and the operation takes 2 CPU cycles to complete.
+This increments the value stored in the X or Y register by one, and the operation takes 2 CPU cycles to complete.[2]
 
-#### DEX - Decrement X Register/ DEY Decrement Y Register
-This subtracts one from the X or Y registers, and takes 2 CPU cycles to complete.
+#### DEX - Decrement X Register / DEY -  Decrement Y Register
+This subtracts one from the X or Y registers, and takes 2 CPU cycles to complete. [2]
 
 #### INC - Increment a memory address
 This function adds one to the value stored at a specific memory address.
