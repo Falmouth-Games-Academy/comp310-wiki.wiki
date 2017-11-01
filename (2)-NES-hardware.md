@@ -14,10 +14,8 @@ _______
 ## NES input
 The NES had several peripheral devices including; Power Pad, Zapper lightgun , Power glove and the standard NES controller [1] ([(3) Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons)). All NES units were sold with a standard controller[3]. This is because it was a universal controller necessary for all NES games. Even  the majority of games that used other peripherals needed them for navigating menus[4]. Where as other peripherals were only associated with select games like the Zapper[4]. The console came with two general purpose ports located on the front of the console, then NES also contained an output port required for some peripheral devices[1].
 
-## NES Game Pak/ Cartridges   
-* Some carts have more on board memory? needed 4 ways scrolling bg  
-* Storage could be up to 1 MB?   
-^^ Will get links for this 
+## NES Game Pak/ Cartridges    
+There were a variety of NES cartridges produced. The main two were the NES and Famicom cartridge types which both had a different number of pins and the NES cartridge was almost twice the size. There were also other variants with more storage for larger games such as Metal Slader Glory which required an 8-megabit cart. Other variants had more memory to allow for 4 way background scrolling [9][10].
 
 ## NES Lockout Chip
 The NES has a lock out chip to prevent games that have not been approved by Nintendo from playing on the machine. Some unofficial games would send out a voltage spike that would temporarily disable the chip allowing the game to play.
@@ -67,3 +65,5 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 [6] [Cyberiapc](http://www.cyberiapc.com/vgg/nintendo_nes.htm)
 [7] [Sample RAM Map](https://wiki.nesdev.com/w/index.php/Sample_RAM_map)
 [8] [CPU Memory Map](https://wiki.nesdev.com/w/index.php/CPU_memory_map)
+[9] [Cart types](http://nesdev.com/rom.txt)
+[10] [NES Cart pins](https://wiki.nesdev.com/w/index.php/Limitations)
