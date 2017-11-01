@@ -20,5 +20,5 @@ The Power Glove gave the player motion controls using ultrasonic speakers and mi
 
 [1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
 [2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)  
-[3] [Article on the Power Glove](https://www.microsoft.com/buxtoncollection/a/pdf/powerglove design news article.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fbibuxton%2Fbuxtoncollection%2Fa%2Fpdf%2Fpowerglove%2520design%2520news%2520%2520article.pdf)
+[3] [Article on the Power Glove](http://research.microsoft.com/en-us/um/people/bibuxton/buxtoncollection/a/pdf/powerglove%20design%20news%20%20article.pdf)  
 [4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)
