@@ -12,6 +12,13 @@ The Zapper was an early light gun available for the NES, it worked by having by 
 In 1987 Nintendo released the NES Advantage. This arcade styled controller was meant to be placed on a flat surface with the left hand using the joystick and the right hand operating the buttons like an actual arcade machines joystick. The NES Advantage had features such as Turbo and a pseudo-slow motion. The user was able to adjust the turbo feature with the dials above each button allowing them to choose how quickly the A or B button is pressed. The slow motion feature does not work with all games including some accessories like NES Zapper. The slow motion feature worked by rapidly pressing a virtual start button which caused problems when the player attempted to do an action while the game was paused[2].
 
 
-[1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)
+## NES Power Glove  
+The NES Power Glove was released in 1989. It was only available for one year due to poor sales figures. The glove had all the functionality of the NES controller plus the addition of 9 programmable buttons.  
+![Power Glove Box](http://cdn1.sbnation.com/assets/3861165/image04.jpg)  
+The Power Glove gave the player motion controls using ultrasonic speakers and microphones to track the player's arm and finger positions which was then used to calculate XYZ coordinates for the games. The Power glove only had two compatible games: Super Glove Ball and Bad Street Brawler, both games can also be played without the power glove. 
 
-[2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)
+
+[1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
+[2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)  
+[3] [Article on the Power Glove](https://www.microsoft.com/buxtoncollection/a/pdf/powerglove design news article.pdf?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fum%2Fpeople%2Fbibuxton%2Fbuxtoncollection%2Fa%2Fpdf%2Fpowerglove%2520design%2520news%2520%2520article.pdf)
+[4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)
