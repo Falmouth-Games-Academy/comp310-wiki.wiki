@@ -6,7 +6,14 @@ The 6502 was developed in the early 1970's and released in 1975 by former Motoro
 
 The 6502 was developed alongside the 6501 chip. The 6501 chip was developed to replace Motorola's MC6800 being as close to pin compatible as the MC6800[2] but with a different instruction set. Motorola sued and the 6501 was pulled from market[2].
 
+The 6502 had such an impact on the market not only because it was faster than some of it's competitors, it was also a lot cheaper. Selling at $25 on release[3] meant that it nearly single-handedly forced the prices of processors to drop[4], generating almost 10 times as many chips as the competition.
+
+
 ## Links:
 [1][MOS technology 6502](https://www.dwheeler.com/6502/oneelkruns/asm1step.html)
 
 [2][MOS technology mcs6501 Processor](http://www.cpushack.com/2013/08/03/mos-technology-mcs6501-processor/)
+
+[3][6502 Release Price](https://commons.wikimedia.org/wiki/File:MOS_6501_6502_Ad_Sept_1975.jpg)
+
+[4][6502 Market](https://spectrum.ieee.org/tech-history/silicon-revolution/chip-hall-of-fame-mos-technology-6502-microprocessor)
