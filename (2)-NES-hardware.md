@@ -13,6 +13,7 @@ _______
 
 ## NES input
 The NES had several peripheral devices including; Power Pad, Zapper lightgun , Power glove and the standard NES controller [1] ([(3) Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons)). All NES units were sold with a standard controller[3]. This is because it was a universal controller necessary for all NES games. Even  the majority of games that used other peripherals needed them for navigating menus[4]. Where as other peripherals were only associated with select games like the Zapper[4]. The console came with two general purpose ports located on the front of the console, then NES also contained an output port required for some peripheral devices[1].
+During the creation of the NES controllers silicon prices were dropping causing the manufacturer to instead put in a silicon microchip. Instead of the 9 cables it was cheaper to use 6 cables and a silicon 4020 micro chip[11].
 
 ## NES Game Pak/ Cartridges    
 There were a variety of NES cartridges produced. The main two were the NES and Famicom cartridge types which both had a different number of pins and the NES cartridge was almost twice the size. There were also other variants with more storage for larger games such as Metal Slader Glory which required an 8-megabit cart. Other variants had more memory to allow for 4 way background scrolling [9][10].
@@ -67,3 +68,4 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 [8] [CPU Memory Map](https://wiki.nesdev.com/w/index.php/CPU_memory_map)
 [9] [Cart types](http://nesdev.com/rom.txt)
 [10] [NES Cart pins](https://wiki.nesdev.com/w/index.php/Limitations)
+[11][NES Controller deconstruction](http://digg.com/video/man-systematically-disassembles-nes-controller-explains-how-it-works)
