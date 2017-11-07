@@ -6,6 +6,9 @@ ADC adds the contents of a specific memory location to the accumulator together 
 ### AND - logical AND
 Logical AND is one of 6502's logical operations. It is performed bit by bit using the contents of the accumulator and the contents of a specific memory location[1][3].
 
+### BCC - Branch is carry clear
+The the carry flag is empty then the program will branch to a different location in code.
+
 ### STA - Store Accumulator
 STA Stores the contents of the Accumulator to a specific memory location and sets the status flag appropriately[3].
 
