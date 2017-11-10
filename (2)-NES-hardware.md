@@ -19,7 +19,7 @@ During the creation of the NES controllers silicon prices were dropping causing 
 There were a variety of NES cartridges produced. The main two were the NES and Famicom cartridge types which both had a different number of pins and the NES cartridge was almost twice the size. There were also other variants with more storage for larger games such as Metal Slader Glory which required an 8-megabit cart. Other variants had more memory to allow for 4 way background scrolling [9][10].
 
 ## NES Lockout Chip
-The NES has a lock out chip to prevent games that have not been approved by Nintendo from playing on the machine. Some unofficial games would send out a voltage spike that would temporarily disable the chip allowing the game to play.
+The NES has a lock out chip to prevent games that have not been approved by Nintendo from playing on the machine. Some unofficial games would send out a voltage spike that would temporarily disable the chip allowing the game to play until the console was reset[12].
 
 ## NES Hardware Specs
 ### CPU(6502)
@@ -68,4 +68,5 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 [8] [CPU Memory Map](https://wiki.nesdev.com/w/index.php/CPU_memory_map)
 [9] [Cart types](http://nesdev.com/rom.txt)
 [10] [NES Cart pins](https://wiki.nesdev.com/w/index.php/Limitations)
-[11][NES Controller deconstruction](http://digg.com/video/man-systematically-disassembles-nes-controller-explains-how-it-works)
+[11][NES Controller deconstruction](http://digg.com/video/man-systematically-disassembles-nes-controller-explains-how-it-works)  
+[12][NES lockout chip issues](https://news.ycombinator.com/item?id=1059572)
