@@ -6,8 +6,14 @@ ADC adds the contents of a specific memory location to the accumulator together 
 ### AND - logical AND
 Logical AND is one of 6502's logical operations. It is performed bit by bit using the contents of the accumulator and the contents of a specific memory location[1][3].
 
+### ASL - arithmetic shift left
+The operation shifts all of the bits which are in memory or in the accumulator one bit to the left. bit 7 is placed in the carry flag by this operation.
+
 ### BCC - Branch is carry clear
 The the carry flag is empty then the program will branch to a different location in code.
+
+### BCS - Branch If Carry Set
+Branch to a new area in the code if a displacement is added to the program counter register. This occurs when the carry flag is set. program counter register stores the memory address of the current instruction[6].
 
 ### STA - Store Accumulator
 STA Stores the contents of the Accumulator to a specific memory location and sets the status flag appropriately[3].
@@ -18,8 +24,8 @@ One of 6052's memory operations. It stores the contents of the X's register to a
 ### STY - Store Y Register
 One of 6052's memory operations. It stores the contents of the Y's register to a specifc  memory address[3]. 
 
-### ASL - arithmetic shift left
-The operation shifts all of the bits which are in memory or in the accumulator one bit to the left. bit 7 is placed in the carry flag by this operation.
+
+
 
 ### Addition and Subtraction
 
@@ -39,3 +45,4 @@ Usage: INC followed by the memory address of the value you want to increment. [5
 [3][6503 assembly instructions](https://sites.google.com/site/6502asembly/6502-instruction-set/and)  
 [4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)  
 [5][6502 Summary](https://www.dwheeler.com/6502/oneelkruns/6502sum.html)
+[6][program counter](http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/Program_Counter_Register)
