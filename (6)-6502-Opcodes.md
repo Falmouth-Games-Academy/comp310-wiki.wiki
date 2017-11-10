@@ -44,5 +44,5 @@ Usage: INC followed by the memory address of the value you want to increment. [5
 [2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)  
 [3][6503 assembly instructions](https://sites.google.com/site/6502asembly/6502-instruction-set/and)  
 [4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)  
-[5][6502 Summary](https://www.dwheeler.com/6502/oneelkruns/6502sum.html)
-[6][program counter](http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/Program_Counter_Register)
+[5][6502 Summary](https://www.dwheeler.com/6502/oneelkruns/6502sum.html)  
+[6][program counter](http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/Program_Counter_Register)  
