@@ -2,11 +2,11 @@ Welcome to the comp310-wiki wiki!  It covers different aspects of 6502 assembly 
 
 # Table of Contents:
 
-[1] [NES Setup](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(0)-NES-Set-up)  
-[2] [6502 and NES Trivia](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(1)-6502-and-NES-Trivia)  
-[3] [NES hardware](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(2)-NES-hardware)  
-[4] [Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons)  
-[5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502)  
-[6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds)  
-[7] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
-[8] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
+ ## [1] [NES Setup](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(0)-NES-Set-up)  
+## [2] [6502 and NES Trivia](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(1)-6502-and-NES-Trivia)  
+## [3] [NES hardware](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(2)-NES-hardware)  
+## [4] [Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons)  
+## [5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502)  
+## [6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds)  
+## [7] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
+## [8] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
