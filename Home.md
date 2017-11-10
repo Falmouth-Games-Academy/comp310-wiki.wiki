@@ -11,8 +11,11 @@ This page talks about general NES and 6502 trivia and facts.
 ## [3] [NES hardware](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(2)-NES-hardware)  
 Here NES hardware is discused. It talks about the potential that the hardware allows for as well as its limitations.
 
-## [4] [Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons)  
-## [5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502)  
+## [4] [Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons) 
+This page talks about the Nintendo Entertainment Systems various input devices. 
+
+## [5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502) 
+ 
 ## [6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds)  
 ## [7] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
 ## [8] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
