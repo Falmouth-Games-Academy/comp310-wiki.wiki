@@ -5,5 +5,7 @@ This is more of a personal response from one of the people involved with Futuram
 
 ![Bender's Brain](https://s.aolcdn.com/hss/storage/adam/ddc164facd338e3a14602d0afa3f4f54/6502-1.jpg)
 
+
 Links:  
 [1] [The Truth About bender’s brain](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=4907379)
+[2] [NES sales](http://vgsales.wikia.com/wiki/Nintendo_Entertainment_System)
