@@ -15,7 +15,8 @@ Here NES hardware is discused. It talks about the potential that the hardware al
 This page talks about the Nintendo Entertainment Systems various input devices. 
 
 ## [5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502) 
- 
+A short but informative history lesson on the 6502.
+
 ## [6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds)  
 ## [7] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
 ## [8] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
