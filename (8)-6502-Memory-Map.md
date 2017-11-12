@@ -3,12 +3,12 @@ In the 6502 there are specific memory addresses that refer to certain registers,
 There's also address mirrors, for example, $1000 to $1800 mirrors the RAM at $0000 to $0800. Writing to $1000 is equivalent to writing to $0000.
 
  
-CPU Memory map:
+CPU Memory map:<br />
     __________________________________________<br />
 0000| System RAM                               |<br />
-    |__________________________________________|<br />
+&nbsp;&nbsp;&nbsp;&nbsp;|__________________________________________|<br />
 0800| Mirrors of $0000-$07ff                   |<br />
-    |__________________________________________|<br />
+&nbsp;&nbsp;&nbsp;&nbsp;|__________________________________________|<br />
 2000| NES PPU registers                        |<br />
     |__________________________________________|<br />
 2008| Mirrors of $2000-$2007                   |<br />
