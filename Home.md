@@ -17,6 +17,8 @@ This page talks about the Nintendo Entertainment Systems various input devices.
 ## [5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502) 
 A short but informative history lesson on the 6502, with accompanying links.
 
-## [6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds)  
+## [6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds) 
+A page dedicated to helping you understand how scrolling backgrounds worked back in the 6502 days. Plus a few helpful links and a tutorial.
+ 
 ## [7] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
 ## [8] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
