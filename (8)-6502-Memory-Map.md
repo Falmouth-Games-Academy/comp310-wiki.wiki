@@ -3,7 +3,7 @@ In the 6502 there are specific memory addresses that refer to certain registers,
 There's also address mirrors, for example, $1000 to $1800 mirrors the RAM at $0000 to $0800. Writing to $1000 is equivalent to writing to $0000.
 
 
-pre(
+pre`
      __________________________________________
 0000| System RAM                               |
     |__________________________________________|
@@ -26,7 +26,7 @@ pre(
     |__________________________________________|
 8000| Cartridge program ROM                    |
     |__________________________________________|
-)
+`
  
 CPU Memory map:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__________________________________________<br />
