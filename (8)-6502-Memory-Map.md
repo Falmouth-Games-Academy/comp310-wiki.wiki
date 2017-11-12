@@ -2,6 +2,31 @@ In the 6502 there are specific memory addresses that refer to certain registers,
 
 There's also address mirrors, for example, $1000 to $1800 mirrors the RAM at $0000 to $0800. Writing to $1000 is equivalent to writing to $0000.
 
+
+pre{
+     __________________________________________
+0000| System RAM                               |
+    |__________________________________________|
+0800| Mirrors of $0000-$07ff                   |
+    |__________________________________________|
+2000| NES PPU registers                        |
+    |__________________________________________|
+2008| Mirrors of $2000-$2007                   |
+    |__________________________________________|
+4000| 2A03 registers                           |
+    |__________________________________________|
+4018| Area controlled by mapper                |
+    | Some of the more complex mappers'        |
+    | registers appear here.                   |
+    |__________________________________________|
+6000| Extra work RAM on cartridge              |
+    | Some boards power this RAM with a        |
+    | battery to allow for saving the game.    |
+    | Other boards may map ROM here.           |
+    |__________________________________________|
+8000| Cartridge program ROM                    |
+    |__________________________________________|
+}
  
 CPU Memory map:<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;__________________________________________<br />
