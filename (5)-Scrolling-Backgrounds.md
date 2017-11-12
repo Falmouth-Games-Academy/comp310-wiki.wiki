@@ -16,6 +16,7 @@ CHR banking can be used to create more complex and interesting backgrounds. This
 
 # A useful tutorial 
 This tutorial provides a description on how scrolling works and how to program a basic scrolling background.
+
 [Advanced Nerdy Nights #3: Horizontal Background Scrolling](http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=36958)
 
 ## Links:  
