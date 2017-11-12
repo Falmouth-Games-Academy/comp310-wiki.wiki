@@ -2,23 +2,25 @@ Welcome to the comp310-wiki wiki!  It covers different aspects of 6502 assembly 
 
 # Table of Contents:
 
- ## [1] [NES Setup](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(0)-NES-Set-up)  
+ ## [0] [NES Setup](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(0)-NES-Set-up)  
 This page talks about setting up an NES emulator. It talks users through the step by step process in order to start developing on the system.
 
-## [2] [6502 and NES Trivia](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(1)-6502-and-NES-Trivia)  
+## [1] [6502 and NES Trivia](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(1)-6502-and-NES-Trivia)  
 This page talks about general NES and 6502 trivia and facts.
 
-## [3] [NES hardware](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(2)-NES-hardware)  
+## [2] [NES hardware](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(2)-NES-hardware)  
 Here NES hardware is discused. It talks about the potential that the hardware allows for as well as its limitations.
 
-## [4] [Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons) 
+## [3] [Accessories and Addons](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(3)-Accessories-and-Addons) 
 This page talks about the Nintendo Entertainment Systems various input devices. 
 
-## [5] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502) 
+## [4] [MOS Technology 6502](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(4)-MOS-Technology-6502) 
 A short but informative history lesson on the 6502, with accompanying links.
 
-## [6] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds) 
+## [5] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds) 
 A page dedicated to helping you understand how scrolling backgrounds worked back in the 6502 days. Plus a few helpful links and a tutorial.
  
-## [7] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
-## [8] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
+## [6] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
+## [7] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
+## [8] [6502 Memory Map](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(8)-6502-Memory-Map)
+The memory map for the 6502 showing special memory addresses for the processor.
