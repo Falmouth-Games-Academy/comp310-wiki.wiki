@@ -1,7 +1,7 @@
 ## Bounding Box Collision Detection:
 One method for collision detection in 6502 on the NES is to use bounding boxes. This can be done by comparing positions of two objects and seeing if they intersect. The code below shows the code to move a sprite left the character position is loaded and compared the the wall position and if they intersect the code branches to the done label.
 
-There are tow ways of going about this:
+There are two ways of going about this:
 1:
 ```
 ReadLeft: 
