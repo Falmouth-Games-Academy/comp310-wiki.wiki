@@ -30,10 +30,12 @@ For a demonstration check the following video by [Bert The Stormtrooper](https:/
 # Famicom 3D System
 
 ![3D shutter glasses](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Famicom-3D-System.jpg/500px-Famicom-3D-System.jpg)
-![Glasses](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Active-3d-shutter-technology.gif/440px-Active-3d-shutter-technology.gif)
+
 
 The Famicom 3D system is a exclusive accessory for the NES, which was released in 1987. The 3D system consisted of a pair of active shutter glasses which connect to the NES's 3rd party expansion port.
 The 3D system was a commercial failure, and because of this it was never realsed outside of japan [6].
+![Glasses](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Active-3d-shutter-technology.gif/440px-Active-3d-shutter-technology.gif)
+
 The glasses worked by having A liquid crystal shutter in each eye hole, which gave compatible games the illusion of 3D depth [7].
 
 # The Konami LaserScope
