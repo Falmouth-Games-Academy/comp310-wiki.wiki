@@ -67,7 +67,10 @@ This function adds one to the value stored at a specific memory address.
 Usage: INC followed by the memory address of the value you want to increment. [5]
 
 #### BRK - Break Instruction
-this action is a break function, essentially stopping a function its assigned to.
+this action is a break function, essentially stopping a function its assigned to. [7]
+
+#### JMP - Jump
+Once executed the program will jump to whatever its called to. [7]
 
 ## LINKS:
 [1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)  
