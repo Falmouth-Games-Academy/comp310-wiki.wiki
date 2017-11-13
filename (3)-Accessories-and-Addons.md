@@ -39,4 +39,5 @@ The 3D system was a commercial failure, and because of this it was never realsed
 [3] [Article on the Power Glove](http://research.microsoft.com/en-us/um/people/bibuxton/buxtoncollection/a/pdf/powerglove%20design%20news%20%20article.pdf)  
 [4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)  
 [5] [R.O.B](http://nes.wikia.com/wiki/R.O.B._(Robotic_Operating_Buddy))
+
 [6] [3D glasses](https://en.wikipedia.org/wiki/Famicom_3D_System)
