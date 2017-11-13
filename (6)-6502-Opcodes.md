@@ -66,6 +66,9 @@ This subtracts one from the X or Y registers, and takes 2 CPU cycles to complete
 This function adds one to the value stored at a specific memory address.
 Usage: INC followed by the memory address of the value you want to increment. [5]
 
+#### BRK - Break Instruction
+this action is a break function, essentially stopping a function its assigned to.
+
 ## LINKS:
 [1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)  
 [2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)  
@@ -73,3 +76,4 @@ Usage: INC followed by the memory address of the value you want to increment. [5
 [4][6503 register](http://www.obelisk.me.uk/6502/registers.html#C)  
 [5][6502 Summary](https://www.dwheeler.com/6502/oneelkruns/6502sum.html)  
 [6][program counter](http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/Program_Counter_Register)  
+[7][6502.org Opcodes](http://www.6502.org/tutorials/6502opcodes.html)
