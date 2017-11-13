@@ -11,6 +11,5 @@ The head of Nintendo Hiroshi Yamauchi was one of the first people to push forwar
 
 Links:  
 [1] [The Truth About bender’s brain](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=4907379)  
-
 [2] [NES sales](http://vgsales.wikia.com/wiki/Nintendo_Entertainment_System)
-[3] [Yamauchi's act of licensing software] (http://www.brainycode.com/downloads/RetroGameProgramming_v_12.pdf) [Page 76]
+[3] [Yamauchi's act of licensing software](http://www.brainycode.com/downloads/RetroGameProgramming_v_12.pdf) [Page 76]
