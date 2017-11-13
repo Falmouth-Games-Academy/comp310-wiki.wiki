@@ -54,6 +54,6 @@ Once you are done there go into the emulator folder and open **fceux.exe** then 
 
 To edit the program navigate to the **Controller** folder and open **controller.asm** in a text editor and edit away.
 
-To save and run the program just save the text, run **controller.bat** through the **cmd** and reopen the project in **fceux.exe**
+To save and run the program just save the text, run **controller.bat** through the **cmd** and reopen the project in **fceux.exe**.
 
 ***
