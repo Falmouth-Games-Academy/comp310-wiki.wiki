@@ -21,6 +21,9 @@ There were a variety of NES cartridges produced. The main two were the NES and F
 ## NES Lockout Chip
 The NES has a lock out chip to prevent games that have not been approved by Nintendo from playing on the machine. Some unofficial games would send out a voltage spike that would temporarily disable the chip allowing the game to play until the console was reset[12].
 
+## Design Flaws
+Deliberate designing of the cartidge socket for the NES had a major flaw in it. The Zero insertion force(ZIF) cartridge socket which was meant to resemble the loading of a VCR worked well when the pins in the cartridge were clean and dust free. The problem with this is that it wasn't truley zero force so after multiple insertions and removals the contact pins would slightly bend while also pushing the cartridges ROM board backing into itself[13].
+
 ## NES Hardware Specs
 ### CPU(6502)
 The 6502 processor is a single core chip that runs at 1.79 MHz, and the PAL NES runs at 1.66 MHz[5].
@@ -70,3 +73,4 @@ The NES had a total of 2KB of RAM, and another 2KB dedicated for Video memory [6
 [10] [NES Cart pins](https://wiki.nesdev.com/w/index.php/Limitations)  
 [11][NES Controller deconstruction](http://digg.com/video/man-systematically-disassembles-nes-controller-explains-how-it-works)  
 [12][NES lockout chip issues](https://news.ycombinator.com/item?id=1059572)
+[13][No More Blinkies](http://www.vintagecomputing.com/index.php/archives/13)
