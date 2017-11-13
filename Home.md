@@ -24,5 +24,7 @@ A page dedicated to helping you understand how scrolling backgrounds worked back
 A page with a list of most of the 6502 Opcodes, which are the built in commands that the 6502 processor understand. 
  
 ## [7] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
+A page on some methods for doing collision detection in 6502. The method used is Bounding Box collision detection.
+
 ## [8] [6502 Memory Map](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(8)-6502-Memory-Map)
 The memory map for the 6502 showing special memory addresses for the processor.
