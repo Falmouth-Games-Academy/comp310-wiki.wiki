@@ -17,8 +17,19 @@ The NES Power Glove was released in 1989. It was only available for one year due
 ![Power Glove Box](http://cdn1.sbnation.com/assets/3861165/image04.jpg)  
 The Power Glove gave the player motion controls using ultrasonic speakers and microphones to track the player's arm and finger positions which was then used to calculate XYZ coordinates for the games. The Power glove only had two compatible games: Super Glove Ball and Bad Street Brawler, both games can also be played without the power glove. 
 
+## R.O.B (Robotic Operating Buddy)
+
+![R.O.B](https://i.ytimg.com/vi/mcvdmHLv4f0/hqdefault.jpg)
+
+This has to be one of the weirdest and at the same time coolest accessories to ever hit the markets during during the NES's life-span. Struggling with the lack of friends? why dont you use R.O.B to be your coop buddy, I mean thats what it was designed for. R.O.B was a robot that used light zapper gun technology to help you play in coop games like Gyromite & Duck Hunt (Fact: the game case was titling the game Gyromite, but the cartridge was titled Gyrobuddy). One can explain R.O.B through gameplay, attached to another game controller through a lego-like contraption rob uses sensors on his eyes to see when the player is approaching a gate, upon approach he would pick up a spinning gyro that would typically last for 2-5 minutes and place it on an A or B button to activate lifting the gate.
+
+In practicality this became very frustrating since R.O.B was not very reliable with its movements, sometimes failing and going the wrong direction, players even had to nudge the machine to move. Not only that but the spinning gyros acting as the timer would not reliable either, players would have to estimate its end and it impeded on gameplay more than it helped.
+
+For a demonstration check the following video by Bert The Stormtrooper
+https://youtu.be/60g-dttdqYc
 
 [1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
 [2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)  
 [3] [Article on the Power Glove](http://research.microsoft.com/en-us/um/people/bibuxton/buxtoncollection/a/pdf/powerglove%20design%20news%20%20article.pdf)  
 [4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)
+[5] [R.O.B] (http://nes.wikia.com/wiki/R.O.B._(Robotic_Operating_Buddy))
