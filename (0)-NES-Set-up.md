@@ -32,7 +32,8 @@ Now you need to download the following tools and starter project. Put them into 
 
 **Note:** With this one you only need the NESASM3.exe, put it into the controller folder.
 
-You will also need a text editor, this can be anything from notepad to Visual Studios.
+You will also need a text editor, this can be anything from notepad to Visual Studio. 
+Notepad++ is a recommended text editor as it provides syntax highlighting, which can be found [Here](https://notepad-plus-plus.org/).
 
 ***
 
