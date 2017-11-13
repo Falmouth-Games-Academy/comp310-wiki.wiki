@@ -25,11 +25,10 @@ This has to be one of the weirdest and at the same time coolest accessories to e
 
 In practicality this became very frustrating since R.O.B was not very reliable with its movements, sometimes failing and going the wrong direction, players even had to nudge the machine to move. Not only that but the spinning gyros acting as the timer would not reliable either, players would have to estimate its end and it impeded on gameplay more than it helped.
 
-For a demonstration check the following video by Bert The Stormtrooper
-https://youtu.be/60g-dttdqYc
+For a demonstration check the following video by [Bert The Stormtrooper](https://youtu.be/60g-dttdqYc)
 
 [1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
 [2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)  
 [3] [Article on the Power Glove](http://research.microsoft.com/en-us/um/people/bibuxton/buxtoncollection/a/pdf/powerglove%20design%20news%20%20article.pdf)  
-[4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)
-[5] [R.O.B] (http://nes.wikia.com/wiki/R.O.B._(Robotic_Operating_Buddy))
+[4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)  
+[5] [R.O.B](http://nes.wikia.com/wiki/R.O.B._(Robotic_Operating_Buddy))
