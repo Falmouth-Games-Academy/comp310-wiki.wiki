@@ -15,6 +15,9 @@ The the carry flag is empty then the program will branch to a different location
 ### BCS - Branch If Carry Set
 Branch to a new area in the code if a displacement is added to the program counter register. This occurs when the carry flag is set. program counter register stores the memory address of the current instruction[6].
 
+### BEQ - Branch If Equal
+Branch to new location when carry the zero flag is equal.
+
 ### STA - Store Accumulator
 STA Stores the contents of the Accumulator to a specific memory location and sets the status flag appropriately[3].
 
