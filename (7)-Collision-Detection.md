@@ -49,4 +49,42 @@ ReadLeft:
 ```
 Code (2) was provided by Ed 
 
+A check collision method was done by dougfraker in NesDoug 
+
+3:
+```
+_CheckCollision:
+;note PTR is the same as TEMP and TEMP+1
+
+	sta PTR
+	stx PTR+1 ;set up a pointer to the first object
+	jsr popax
+	sta PTR2
+	stx PTR2+1 ;set up a pointer to the second object
+	
+	;move the stuct elements to TEMP+2...TEMP+9
+	ldy #0
+	lda (PTR),y
+	sta TEMP+2
+	lda (PTR2), y
+	sta TEMP+6
+	iny
+	lda (PTR),y
+	sta TEMP+3
+	lda (PTR2), y
+	sta TEMP+7
+	iny
+	lda (PTR),y
+	sta TEMP+4
+	lda (PTR2), y
+	sta TEMP+8
+	iny
+	lda (PTR),y
+	sta TEMP+5
+	lda (PTR2), y
+	sta TEMP+9
+```
+
+
 [1] [Nerdy Nights Tutorial](http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=8747)
+[2] [NesDougs Method](https://nesdoug.com/2017/08/09/sprite-collision-and-controllers)
