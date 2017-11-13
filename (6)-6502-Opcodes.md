@@ -33,6 +33,12 @@ Sets the decimal mode flag to Zero[1].
 ### CLV - Clear Overflow Flag
 Clears the overflow flag[1].
 
+### CMP - Compare
+This instruction compares the contents of the accumulator with another memory held value and sets the zero and carry flags as appropriate.
+
+### CPX - Compare X Register
+This instruction compares the contents of the X register with another memory held value and sets the zero and carry flags as appropriate.
+
 ### SEC - Set Carry Flag
 Sets carry flag to one [1].
 
