@@ -9,7 +9,10 @@ Sales figures of the Nintendo entertainment system show what a popular system th
 
 The head of Nintendo Hiroshi Yamauchi was one of the first people to push forward the idea of licensing software for the NES, this was due to the fact that for the atari system people could easily make their own games and put them on the system. Yamauchi even made sure that Nintendo would manufacture the game cartridges for all third party developers. Yamauchi believed that developers Intellectual Property should be protected.
 
+Until recent events with shady copyright claims, Nintendo have always been amazing. The NES or "Famicom" was supported long after its 1983 Japan Release. Specifically Nintendo stopped producing units in Japan on September the 25th 2003, it did however continue to repair its systems for 4 more years October 31, 2007 after its discontinuation, this was mainly due to manufacturers having stopped producing parts for the system. Thats 24 years post-release, good job Nintendo!
+
 Links:  
 [1] [The Truth About bender’s brain](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=4907379)  
 [2] [NES sales](http://vgsales.wikia.com/wiki/Nintendo_Entertainment_System)
 [3] [Yamauchi's act of licensing software](http://www.brainycode.com/downloads/RetroGameProgramming_v_12.pdf) [Page 76]
+[4] [Nintendos 24 years of support for the NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)
