@@ -15,7 +15,11 @@ CHR banking can be used to create more complex and interesting backgrounds. This
 ![CHR Banking](http://dd9g2bzl0r741.cloudfront.net/metal-storm-bg.gif)![CHR Banking 2](http://dd9g2bzl0r741.cloudfront.net/ninjas-in-field.gif)
 
 # Colour Palettes
-Before putting any graphics on screen, you first need to set the color palette. There are two separate palettes, each 16 bytes.
+Before putting any graphics on screen, you first need to set the color palette. There are two separate palettes, each 16 bytes. One palette can be used for the background, and the other for sprites.
+
+![Colour Palettes](https://taywee.github.io/NerdyNights/_images/palette.png)
+
+The colour in address $0D is a bad colour and should not be used.
 
 # A useful tutorial 
 This tutorial provides a description on how scrolling works and how to program a basic scrolling background.
@@ -27,3 +31,4 @@ This tutorial provides a description on how scrolling works and how to program a
 [2] [Video showing side scrolling NES games](https://www.youtube.com/watch?v=ltuRuGM271Q)  
 [3] [Masters Of Doom](https://dl.acm.org/citation.cfm?id=862057)  
 [4] [CHR Banking in NES games](http://www.dustmop.io/blog/2015/12/18/nes-graphics-part-3/)
+[5] [NES Colour Palettes](https://taywee.github.io/NerdyNights/nerdynights/colorpalettes.html)
