@@ -33,6 +33,7 @@ For a demonstration check the following video by [Bert The Stormtrooper](https:/
 
 The Famicom 3D system is a exclusive accessory for the NES, which was released in 1987. The 3D system consisted of a pair of active shutter glasses which connect to the NES's 3rd party expansion port.
 The 3D system was a commercial failure, and because of this it was never realsed outside of japan [6].
+The glasses worked by having A liquid crystal shutter in each eye hole, which gave compatible games the illusion of 3D depth [7].
 
 [1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
 [2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)  
@@ -41,3 +42,4 @@ The 3D system was a commercial failure, and because of this it was never realsed
 [5] [R.O.B](http://nes.wikia.com/wiki/R.O.B._(Robotic_Operating_Buddy))
 
 [6] [3D glasses](https://en.wikipedia.org/wiki/Famicom_3D_System)
+[7] [Active Shutter Glasse](https://en.wikipedia.org/wiki/Active_shutter_3D_system)
