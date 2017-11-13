@@ -72,6 +72,9 @@ this action is a break function, essentially stopping a function its assigned to
 #### JMP - Jump
 Once executed the program will jump to whatever its called to. [7]
 
+#### LSR - Logical Shift Right
+This function shifts all bits to the right, giving them a higher value.
+
 ## LINKS:
 [1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)  
 [2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)  
