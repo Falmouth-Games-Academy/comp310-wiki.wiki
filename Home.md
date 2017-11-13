@@ -20,7 +20,9 @@ A short but informative history lesson on the 6502, with accompanying links.
 ## [5] [Scrolling Backgrounds](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(5)-Scrolling-Backgrounds) 
 A page dedicated to helping you understand how scrolling backgrounds worked back in the 6502 days. Plus a few helpful links and a tutorial.
  
-## [6] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)  
+## [6] [6502 Opcodes](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(6)-6502-Opcodes)
+A page with a list of most of the 6502 Opcodes, which are the built in commands that the 6502 processor understand. 
+ 
 ## [7] [Collision Detection](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(7)-Collision-Detection)  
 ## [8] [6502 Memory Map](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/(8)-6502-Memory-Map)
 The memory map for the 6502 showing special memory addresses for the processor.
