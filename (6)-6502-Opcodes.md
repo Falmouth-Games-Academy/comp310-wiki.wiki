@@ -75,6 +75,12 @@ Once executed the program will jump to whatever its called to. [7]
 #### LSR - Logical Shift Right
 This function shifts all bits to the right, giving them a higher value. [7]
 
+### TAY - Transfer Accumulator to Y
+The transfer accumulator to Y operation copies the contents of the accumulator into the Y register then sets the flags appropriately[1].
+
+### TSX Transfer Stack Pointer to X
+TSX copies the stack register contents into the X register and set the flags appropriately[1].
+
 ### TXA - Transfer X to Accumulator
 The Transfer X to accumulator operation copies the X register content into the accumulator and sets the flags appropriately[1].
 
