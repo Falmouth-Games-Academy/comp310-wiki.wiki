@@ -27,8 +27,15 @@ In practicality this became very frustrating since R.O.B was not very reliable w
 
 For a demonstration check the following video by [Bert The Stormtrooper](https://youtu.be/60g-dttdqYc)
 
+# Famicom 3D System
+
+![3D shutter glasses](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Famicom-3D-System.jpg/500px-Famicom-3D-System.jpg)
+The Famicom 3D system is a exclusive accessory for the NES, which was released in 1987. The 3D system consisted of a pair of active shutter glasses which connect to the NES's 3rd party expansion port.
+The 3D system was a commercial failure, and because of this it was never realsed outside of japan [6].
+
 [1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
 [2] [NES Advantage Manual](http://www.digitpress.com/library/manuals/nes/nes%20advantage.pdf)  
 [3] [Article on the Power Glove](http://research.microsoft.com/en-us/um/people/bibuxton/buxtoncollection/a/pdf/powerglove%20design%20news%20%20article.pdf)  
 [4] [Power Glove](https://www.giantbomb.com/power-glove/3000-2/)  
 [5] [R.O.B](http://nes.wikia.com/wiki/R.O.B._(Robotic_Operating_Buddy))
+[6] [3D glasses](https://en.wikipedia.org/wiki/Famicom_3D_System)
