@@ -75,6 +75,10 @@ Once executed the program will jump to whatever its called to. [7]
 #### LSR - Logical Shift Right
 This function shifts all bits to the right, giving them a higher value. [7]
 
+
+### TYA - Transfer Y to Accumulator
+The transfer Y to accumulator copies the current Y register contents into the accumulator and sets the flags appropriatly[1].
+
 ## LINKS:
 [1][Assembly Instructions](http://www.obelisk.me.uk/6502/reference.html)  
 [2][carry flags](http://www.obelisk.me.uk/6502/registers.html#C)  
