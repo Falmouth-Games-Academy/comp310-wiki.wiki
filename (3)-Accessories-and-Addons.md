@@ -35,6 +35,10 @@ The Famicom 3D system is a exclusive accessory for the NES, which was released i
 The 3D system was a commercial failure, and because of this it was never realsed outside of japan [6].
 The glasses worked by having A liquid crystal shutter in each eye hole, which gave compatible games the illusion of 3D depth [7].
 
+# The Konami LaserScope
+
+![LaserScope](https://blogs-images.forbes.com/davidewalt/files/2012/05/Konami-Laser-Scope.jpg?width=960)
+
 The NES also had another light gun piece of hardware the LaserScope which was a head set with a light gun hung in front your face with a mic. The speaker often acted as a trigger with the instructions telling you to shout fire to shoot in compatible games, however many people found out you could shout anything over a certain volume and it would recognise it as the word fire[8].
 
 [1] [How the Nintendo Zapper Light Gun Actually Works](https://gizmodo.com/how-the-nintendo-zapper-light-gun-actually-works-1790659786)  
