@@ -7,6 +7,9 @@ This is more of a personal response from one of the people involved with Futuram
 
 Sales figures of the Nintendo entertainment system show what a popular system the console was even many years later. The NES had 30 million units in the United States by December 1991 but by the end of 2004 had sold 61.91 million.
 
+The head of Nintendo Hiroshi Yamauchi was one of the first people to push forward the idea of licensing software for the NES, this was due to the fact that for the atari system people could easily make their own games and put them on the system. Yamauchi even made sure that Nintendo would manufacture the game cartridges for all third party developers. Yamauchi believed that developers Intellectual Property should be protected.
+
 Links:  
 [1] [The Truth About bender’s brain](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=4907379)  
 [2] [NES sales](http://vgsales.wikia.com/wiki/Nintendo_Entertainment_System)
+[3] [Yamauchi's act of licensing software] (http://www.brainycode.com/downloads/RetroGameProgramming_v_12.pdf) [Page 76]
