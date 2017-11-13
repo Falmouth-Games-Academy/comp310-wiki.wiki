@@ -51,8 +51,11 @@ One of 6052's memory operations. It stores the contents of the X's register to a
 ### STY - Store Y Register
 One of 6052's memory operations. It stores the contents of the Y's register to a specifc  memory address[3]. 
 
+### PHA - Push Accumulator
+Push accumulator pushes a copy of the accumulator on to the stack.
 
-
+### RTS - Return from Subroutine
+The return from subroutine instruction returns you to the calling routine[1].
 
 ### Addition and Subtraction
 
