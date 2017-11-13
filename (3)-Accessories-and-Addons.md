@@ -38,6 +38,7 @@ The glasses worked by having A liquid crystal shutter in each eye hole, which ga
 # The Konami LaserScope
 
 ![LaserScope](https://blogs-images.forbes.com/davidewalt/files/2012/05/Konami-Laser-Scope.jpg?width=960)
+![Glasses](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Active-3d-shutter-technology.gif/440px-Active-3d-shutter-technology.gif)
 
 The NES also had another light gun piece of hardware the LaserScope which was a head set with a light gun hung in front your face with a mic. The speaker often acted as a trigger with the instructions telling you to shout fire to shoot in compatible games, however many people found out you could shout anything over a certain volume and it would recognise it as the word fire[8].
 
