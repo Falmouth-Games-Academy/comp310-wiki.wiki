@@ -4,7 +4,7 @@
 
 ***
 ## Step 1
-First off, create a folder in your prefered drive and name it something. (For the purposes of this tutorial I will assume its called "NES-Project" and its in your "C:\Users\(YOUR-NAME-HERE)\Documents". (YOUR-NAME-HERE) being the user name for that computer.
+First off, create a folder in your prefered drive and name it something. (For the purposes of this tutorial I will assume its called "NES-Project" and its in your ```"C:\Users\(YOUR-NAME-HERE)\Documents"```. (YOUR-NAME-HERE) being the user name for that computer.
 
 For organizational purposes create three sub folders in the NES-Project folder:
 
@@ -22,7 +22,7 @@ Now you need to download the following tools and starter project. Put them into 
 
 * Starter Project [controller](http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=7974)
 
-**Note:** To find the download link scroll to the section called **Putting it all together**. Under this heading in the fist sentence click on the "controller.zip".
+**Note:** To find the download link scroll to the section called **Putting it all together**. Under this heading in the fist sentence click on the ```"controller.zip"```.
 
 * An Emulator [FCEUX](http://www.fceux.com/)
 
@@ -38,22 +38,22 @@ You will also need a text editor, this can be anything from notepad to Visual St
 
 ## Step 3
 
-Once downloaded and put into the right places, open the **cmd** or **Command Prompt** and type the following:
-**Note:** remember I am assuming you are installed to "C:\Users\(YOUR-NAME-HERE)\Documents", so change the letters accordingly.
+Once downloaded and put into the right places, open the ```cmd``` or ```Command Prompt``` and type the following:
+**Note:** remember I am assuming you are installed to ```"C:\Users\(YOUR-NAME-HERE)\Documents"```, so change the letters accordingly.
 
-If you are on a different drive just type for example "E:", **E** being the drive you want. and hit enter.
-Then type "cd C:\Users\(YOUR-NAME-HERE)\Documents" and hit enter or if you are on a different drive navigate there and copy the drive path.
+If you are on a different drive just type for example ```"E:"```, **E** being the drive you want. and hit enter.
+Then type ```"cd C:\Users\(YOUR-NAME-HERE)\Documents"``` and hit enter or if you are on a different drive navigate there and copy the drive path.
 
-Once you are in the correct directory press tab until you see **controller.bat** and hit enter. if not errors pop up you are on the correct path.
+Once you are in the correct directory press tab until you see ```controller.bat``` and hit enter. if not errors pop up you are on the correct path.
 
 ***
 
 ## Finally
 
-Once you are done there go into the emulator folder and open **fceux.exe** then click on the file then open ROM find controller.nes in the **Controller** folder and you are done. Yay.
+Once you are done there go into the emulator folder and open ```fceux.exe``` then click on the file then open ROM find controller.nes in the **Controller** folder and you are done. Yay.
 
-To edit the program navigate to the **Controller** folder and open **controller.asm** in a text editor and edit away.
+To edit the program navigate to the **Controller** folder and open ```controller.asm``` in a text editor and edit away.
 
-To save and run the program just save the text, run **controller.bat** through the **cmd** and reopen the project in **fceux.exe**.
+To save and run the program just save the text, run ```controller.bat``` through the ```cmd``` and reopen the project in```fceux.ex```.
 
 ***
