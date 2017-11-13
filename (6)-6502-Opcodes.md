@@ -75,6 +75,9 @@ Once executed the program will jump to whatever its called to. [7]
 #### LSR - Logical Shift Right
 This function shifts all bits to the right, giving them a higher value. [7]
 
+### TAX = Transfer Accumulator to X
+The transfer accumulator to X operation copies the contents of the accumulator into the X register then sets the flags appropriately[1].
+
 ### TAY - Transfer Accumulator to Y
 The transfer accumulator to Y operation copies the contents of the accumulator into the Y register then sets the flags appropriately[1].
 
