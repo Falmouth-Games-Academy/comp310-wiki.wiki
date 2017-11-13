@@ -27,6 +27,9 @@ Sets the carry flag to 0[1].
 ### CLD - Clear Decimal Mode
 Sets the decimal mode flag to Zero[1].
 
+### CLV - Clear Overflow Flag
+Clears the overflow flag[1].
+
 ### STA - Store Accumulator
 STA Stores the contents of the Accumulator to a specific memory location and sets the status flag appropriately[3].
 
