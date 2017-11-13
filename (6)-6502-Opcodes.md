@@ -18,6 +18,9 @@ Branch to a new area in the code if a displacement is added to the program count
 ### BEQ - Branch If Equal
 Branch to new location when carry the zero flag is equal[1]. 
 
+### BIT - Bit Test
+This instructions is used to test if one or more bits are set in a target memory location. The mask pattern in A is ANDed with the value in memory to set or clear the zero flag, but the result is not kept.
+
 ### BMI - Branch If Minus
 Branch to new location if the negative flag is set then add the relative displacement to the counter[1].
 
