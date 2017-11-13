@@ -44,7 +44,7 @@ Once downloaded and put into the right places, open the ```cmd``` or ```Command 
 If you are on a different drive just type for example ```"E:"```, **E** being the drive you want. and hit enter.
 Then type ```"cd C:\Users\(YOUR-NAME-HERE)\Documents"``` and hit enter or if you are on a different drive navigate there and copy the drive path.
 
-Once you are in the correct directory press tab until you see ```controller.bat``` and hit enter. if not errors pop up you are on the correct path.
+Once you are in the correct directory press tab until you see ```controller.bat``` and hit enter. If not errors pop up you are on the correct path.
 
 ***
 
