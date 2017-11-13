@@ -14,6 +14,9 @@ CHR banking can be used to create more complex and interesting backgrounds. This
 
 ![CHR Banking](http://dd9g2bzl0r741.cloudfront.net/metal-storm-bg.gif)![CHR Banking 2](http://dd9g2bzl0r741.cloudfront.net/ninjas-in-field.gif)
 
+# Colour Palettes
+Before putting any graphics on screen, you first need to set the color palette. There are two separate palettes, each 16 bytes.
+
 # A useful tutorial 
 This tutorial provides a description on how scrolling works and how to program a basic scrolling background.
 
