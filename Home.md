@@ -19,4 +19,4 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * Writing maintainable code
 * Optimisation
 * Sound and music
-* ...?
+* shalom?
