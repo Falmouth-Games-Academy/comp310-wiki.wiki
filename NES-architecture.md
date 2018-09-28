@@ -1,7 +1,7 @@
 (To be completed)
 
 ## Introduction
-The NES (Nintendo Entertainment System) was released in North America in 1985 and Europe during 1986/1987. The NES was initially released in Japan in 1983 but was known as the 'Family Computer' which was also known as the 'Famicom' from its release date in 1983.
+The NES (Nintendo Entertainment System) was released in North America in 1985 and Europe during 1986/1987. The NES was initially released in Japan in 1983 but was known as the 'Family Computer' which was also known as the 'Famicom' from its release date in 1983. Developers had to have a deep understanding of the electronics in order to get even the simplest program working. They were pushing the very limits of what could be done and were driving custom electronics to push only a few thousand pixels to the screen [1].
 
 ### The CPU
 
@@ -16,7 +16,7 @@ The NES (Nintendo Entertainment System) was released in North America in 1985 an
 
 
 ### Cartridge 
-
+The NES game cartridges could be expanded to a total of 1MB of ROM by using memory banks. However, this requires a 20-bit address but the CPU only allows for 16-bit addressing, in order to do this, you need to switch between multiple memory banks to access more than 64KB.  
 
 ### References:
-1: 
+1: https://legoaler.wordpress.com/2011/04/10/a-peek-into-the-nes-architecture/
