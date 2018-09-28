@@ -1,1 +1,43 @@
-currently researching this - Phil
+
+Controller 1 has the address $4016
+
+Controller 2 has the address $4017
+
+NES Controllers have 8 buttons each of which corresponds to a different bit
+
+    (1) A
+    (2) B
+    (3) Select
+    (4) Start
+    (5) Up
+    (6) Down
+    (7) Left
+    (8) Right
+
+
+![NES Controller](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Nintendo-Entertainment-System-NES-Controller-FL.jpg/800px-Nintendo-Entertainment-System-NES-Controller-FL.jpg  "NES Controller")   [1]
+
+
+The following section of code shows how to check if the 'A' button has been pressed. [2]
+```
+LatchController:
+  LDA #$01
+  STA $4016
+  LDA #$00
+  STA $4016       ; tell both the controllers to latch buttons
+
+ReadA: 
+  LDA $4016       ; player 1 - A
+  AND #%00000001  ; only look at bit 0
+  BEQ ReadADone   ; branch to ReadADone if button is NOT pressed (0)
+                  ; add instructions here to do something when button IS pressed (1)
+
+ReadADone:        ; handling this button is done
+```
+
+
+As shown in the code to access the bit related to the 'A' button #%00000001 is used. This only checks the last bit that is stored in the byte relating to the controller. If instead the 'start' button was required then it would be #%00001000
+
+[1] https://en.wikipedia.org/wiki/Nintendo_Entertainment_System
+
+[2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
