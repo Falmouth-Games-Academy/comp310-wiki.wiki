@@ -1,24 +1,24 @@
-##Introduction
+## Introduction
 
 The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 sprites or 64 8x16. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.[2]
 
-##PPU OAM 
+## PPU OAM 
 
 OAM (Object Attribute Memory)is the internal memory within the PPU this contains a list that can display up to 64 sprites, each sprites information takes up 4 bytes.
 
-#Byte 0
+# Byte 0
 
 Byte 0 is the Y position of the top sprite.
 
-#Byte 1
+# Byte 1
 
 Byte 1 is the Tile index number.
 
-#Byte 2
+# Byte 2
 
 Byte 2 is the attributes.
 
-#Byte 3
+# Byte 3
 
 Byte 3 is the X position of the left side of the sprite.
 
