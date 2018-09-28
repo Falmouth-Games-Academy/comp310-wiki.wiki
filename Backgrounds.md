@@ -1,0 +1,3 @@
+The Picture Processing Unit (PPU) was capable of rendering a background that could be scrolled in both the X and Y direction, one pixel at a time. The backgrounds which were used for an NES emulator[1] were made up of 8x8 tiles spread over a 32x30 tile screen (totaling 61,440 pixels). 
+
+[1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe
