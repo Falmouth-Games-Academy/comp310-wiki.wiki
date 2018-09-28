@@ -1,0 +1,3 @@
+##Introduction
+
+The NES PPU supports 64 8x8 sprites or 64 8x16. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time. The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.
