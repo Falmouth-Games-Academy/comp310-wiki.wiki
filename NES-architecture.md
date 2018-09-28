@@ -1,11 +1,11 @@
 ## Introduction
 
-# The CPU
+### The CPU
 
-# The PPU
+### The PPU
 
-# Sound
+### Sound
 
-# Controllers 
+### Controllers 
 
-# Cartridge 
+### Cartridge 
