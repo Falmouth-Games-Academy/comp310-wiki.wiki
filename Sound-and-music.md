@@ -7,8 +7,11 @@ Music from a large amount of NES games have been "ripped" into NSF format, and a
 
 ## NES APU
 
+The NES APU is the audio processing unit in the NES console that generate sound for NES games.
 
+The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM(Differential pulse-code modulation) samples.
 
 
 [1] https://wiki.nesdev.com/w/index.php/Music
+
 [2] https://wiki.nesdev.com/w/index.php/APU
