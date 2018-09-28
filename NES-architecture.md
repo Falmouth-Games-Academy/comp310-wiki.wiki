@@ -1,3 +1,5 @@
+(To be completed)
+
 ## Introduction
 
 ### The CPU
@@ -10,4 +12,5 @@
 
 ### Cartridge 
 
-(to be finished)
+### References:
+1: 
