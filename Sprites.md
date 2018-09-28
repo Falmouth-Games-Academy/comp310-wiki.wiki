@@ -4,7 +4,7 @@ The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 
 
 ## PPU OAM 
 
-OAM (Object Attribute Memory)is the internal memory within the PPU this contains a list that can display up to 64 sprites, each sprites information takes up 4 bytes.
+OAM (Object Attribute Memory)is the internal memory within the PPU this contains a list that can display up to 64 sprites, each sprites information takes up 4 bytes. [3]
 
 ## Byte 0
 
@@ -26,5 +26,7 @@ Byte 3 is the X position of the left side of the sprite.
 References
 
 [1] https://wiki.nesdev.com/w/index.php/Sprite_size
+
 [2] https://wiki.nesdev.com/w/index.php/PPU_OAM
+
 [3] http://forums.nesdev.com/viewtopic.php?f=9&t=11041
