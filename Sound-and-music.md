@@ -4,6 +4,8 @@ There is music available for the NES(Nintendo Entertainment System). The most co
 
 Music from a large amount of NES games have been "ripped" into NSF format, and although the NES has been taken out of production there are still users actively creating NES music.[1]  
 
+# Available Channels 
+The NES has 5 audio channels available for use, these include 2 square wave channels for frequency sweep or constant tone production, a triangle way channel for a fluctuating tone (which also includes a timing element), a noise channel, and "DCM/PCM" playback channel[3], for playing back samples from memory[4] 
 
 ## NES APU
 
@@ -15,3 +17,7 @@ The APU has five channels: two pulse wave generators, a triangle wave, noise and
 [1] https://wiki.nesdev.com/w/index.php/Music
 
 [2] https://wiki.nesdev.com/w/index.php/APU
+
+[3] https://patater.com/nes-asm-tutorials/day-14/
+
+[4] http://nesdev.com/dmc.txt
