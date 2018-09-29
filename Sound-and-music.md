@@ -27,7 +27,7 @@ Bit 4
 Bits 5-7
 = unused
 
-So to activate the sound channels, a piece of code such as this would be used
+So to activate the sound channels, a piece of code such as this would be used, bearing in mind that bits are always number #0 on the right and #7 on the far left[3]
 ```
 lda #%00000001
 sta $4015
