@@ -9,5 +9,20 @@ In order to start you'll need to get a couple of different pieces of software, w
 
 [Sprite Editor](http://www.geocities.jp/yy_6502/yychr/0yychr.html)
 
+Any text editor of your choice.
 
+Once you have downloaded and unpacked these files, you are almost ready to begin. 
+
+## Things to know to get you going
+
+The first lines of the default code, are used to inform the assembler of the structure of your program. 
+
+```
+    .inesprg 1 ; Assign one bank to be program code (16kb)
+    .ineschr 1 ; Assign one bank to be sprite data or up to (16kb)
+    .inesmap 0 ;
+    .inesmir 1 ;
+```
+
+Following from that there is the information from the [NESdev wiki](https://wiki.nesdev.com/w/index.php/Init_code) which does a brief explanation of what your program should do when the NES is powered on or switched off.
 
