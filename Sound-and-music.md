@@ -27,6 +27,12 @@ Bit 4
 Bits 5-7
 = unused
 
+So to activate the sound channels, a piece of code such as this would be used
+```
+lda #%00000001
+sta $4015
+
+```
 
 
 ## NES APU
