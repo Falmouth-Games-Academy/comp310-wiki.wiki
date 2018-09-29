@@ -11,14 +11,19 @@ The channels are activated in register $4015 with the layout as follows[3]
 
 Bit 0
 = Square Wave Channel 1
+
 Bit 1
 = Square Wave Channel 2
+
 Bit 2
 = Triangle Wave Channel 3
+
 Bit 3
 = Noise Channel 4
+
 Bit 4
 = DMC/PCM Playback Channel
+
 Bits 5-7
 = unused
 
