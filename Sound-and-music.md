@@ -7,6 +7,8 @@ Music from a large amount of NES games have been "ripped" into NSF format, and a
 # Available Channels 
 The NES has 5 audio channels available for use, these include 2 square wave channels for frequency sweep or constant tone production, a triangle way channel for a fluctuating tone (which also includes a timing element), a noise channel, and "DCM/PCM" playback channel[3], for playing back samples from memory[4] 
 
+The channels are activated in register $4015 
+
 ## NES APU
 
 The NES APU is the audio processing unit in the NES console that generate sound for NES games.
