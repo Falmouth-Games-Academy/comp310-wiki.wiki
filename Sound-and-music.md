@@ -31,7 +31,6 @@ So to activate the sound channels, a piece of code such as this would be used
 ```
 lda #%00000001
 sta $4015
-
 ```
 
 
