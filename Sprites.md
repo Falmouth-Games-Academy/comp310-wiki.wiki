@@ -1,5 +1,8 @@
 # Introduction
 
+In computer graphics, a sprite is a two dimensional bitmap that is meshed into a larger scene.[4]
+When several smaller images are combined into a single bitmap to save memory, the overall image is called a spritesheet.
+
 The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 sprites or 64 8x16. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.[2]
 
 ## PPU OAM 
@@ -30,3 +33,5 @@ References
 [2] https://wiki.nesdev.com/w/index.php/PPU_OAM
 
 [3] http://forums.nesdev.com/viewtopic.php?f=9&t=11041
+
+[4] https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099
