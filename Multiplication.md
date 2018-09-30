@@ -3,6 +3,7 @@ The 6502 architecture has no multiplication instruction, so when the multiplicat
 The simplest method to multiply two positive integers, and easiest to understand, is to loop through an addition function.
 
 In Pseudo code:
+
 '''
 int x, y
 result = 1
