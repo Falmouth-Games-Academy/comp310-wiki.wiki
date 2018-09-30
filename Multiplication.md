@@ -4,7 +4,7 @@ The simplest method to multiply two positive integers, and easiest to understand
 
 In Pseudo code:
 
-'''
+```
 int x, y
 result = 1
 count = 1
@@ -12,7 +12,7 @@ Do While count i <= y
     result *= x
 loop
 return result
-'''
+```
 
 [Neil Parker](http://nparker.llx.com/a2/mult.html)
 
