@@ -5,13 +5,24 @@ The simplest method to multiply two positive integers, and easiest to understand
 In Pseudo code:
 
 ```
-int x, y
-result = 1
+int m, n
+result = 0
 count = 1
-Do While count <= y
-    result *= x
+Do While count <= m
+    result += n
 loop
 return result
+```
+Or in assembly language:
+```
+    LDX #m
+Loop:
+    CLC
+    ADC #n
+    DEX
+    BNE Loop
+; Result is now stored in the accumulator register
+    STA $result
 ```
 
 [Neil Parker](http://nparker.llx.com/a2/mult.html)
