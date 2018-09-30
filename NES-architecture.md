@@ -13,7 +13,7 @@ Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the R
 
 
 ### Controllers 
-
+The game console's controller is built with ease in mind, featuring a rectangular design with a four button layout, as well as a cross-shaped joypad replacing previous bulkier joysticks.
 
 ### Cartridge 
 The NES game cartridges could be expanded to a total of 1MB of ROM by using memory banks. However, this requires a 20-bit address but the CPU only allows for 16-bit addressing, in order to do this, you need to switch between multiple memory banks to access more than 64KB.  
