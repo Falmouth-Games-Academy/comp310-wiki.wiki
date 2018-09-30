@@ -8,7 +8,7 @@ In Pseudo code:
 int x, y
 result = 1
 count = 1
-Do While count i <= y
+Do While count <= y
     result *= x
 loop
 return result
