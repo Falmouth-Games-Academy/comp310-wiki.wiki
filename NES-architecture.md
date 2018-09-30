@@ -4,7 +4,7 @@
 The NES (Nintendo Entertainment System) was released in North America in 1985 and Europe during 1986/1987. The NES was initially released in Japan in 1983 but was known as the 'Family Computer' which was also known as the 'Famicom' from its release date in 1983. Developers had to have a deep understanding of the electronics in order to get even the simplest program working. They were pushing the very limits of what could be done and were driving custom electronics to push only a few thousand pixels to the screen [1].
 
 ### The CPU
-Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the RP2A03 (NTSC) or RP2A07 (PAL) depending on the analogue TV colour encoding system used. It is developed by Ricoh, a Japanese imaging and electronics company. 
+Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the **RP2A03** (NTSC) or **RP2A07** (PAL) depending on the analogue TV colour encoding system used. It is developed by Ricoh, a Japanese imaging and electronics company. 
 
 ### The PPU
 
