@@ -13,8 +13,8 @@ Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the *
 
 ## The PPU - 5.37Mhz (Not programmable) [2]
 
-## CIC
-The CIC is a chip which was installed inside the NES which looks for a similar chip which is contained within official Nintendo game cartridges. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [4]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [5].
+## CIC - Lockout Chip
+The Lockout chip is installed in the NES so that only cartridges with the appropriate chip are allowed to run on the system, more on the lockout chip [here](Lockout Chip).
 
 ## Sound
 
