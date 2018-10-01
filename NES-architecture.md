@@ -5,6 +5,7 @@ The NES (Nintendo Entertainment System) was released in North America in 1985 an
 
 ## Architecture Diagram [3]
 This diagram shows the components of the NES and its cartridges.
+
 ![](https://taywee.github.io/NerdyNights/_images/nesarchitecture.png)
 
 ## The CPU - 1.79Mhz [2]
