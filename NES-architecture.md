@@ -9,9 +9,10 @@ This diagram shows the components of the NES and its cartridges.
 ![](https://taywee.github.io/NerdyNights/_images/nesarchitecture.png)
 
 ## The CPU - 1.79Mhz [2]
-Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the **RP2A03** (NTSC) or **RP2A07** (PAL) depending on the analogue TV colour encoding system used. It is developed by Ricoh, a Japanese imaging and electronics company. 
+Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the **RP2A03** (NTSC) or **RP2A07** (PAL) depending on the analogue TV colour encoding system used. It is developed by Ricoh, a Japanese imaging and electronics company. From today's standards the CPU was extremely weak but for its time it was really quite powerful and didn't require a fan of any kind to cool it down. The transistor speed was the limiting factor in speed rather than cooling as on a modern CPU [1]. Unlike most modern CPUs, it didn't have/need a cache as the RAM and ROM were both fast enough to supply the CPU with as much data as it could handle at any given time. The memory read on the NES is around 2 cycles whereas in a modern system, the L1 cache (16KB) is less than 10 cycles, the L2 cache (2MB) is less than 20 cycles, and an access to ram can be hundreds of cycles [1]. 
 
 ## The PPU - 5.37Mhz (Not programmable) [2]
+The PPU (Picture Processing Unit) is a co-processor that sits alongside the 6502 chip [1]. The PPU performs all of the video rendering tasks that the CPU was too slow to process. The chip was unique in the fact that it used little memory and could render vertical and horizontal scrolling of backgrounds (this wasn't achieved on PCs until the arly 90's). The PPU couldn't render vector graphics or bitmaps. Instead, it dealt with objects like tiles and sprites and would then colour them using schemes known as palletes. Due to the 2KB of RAM it had available, an image wasn't stored as a matrix of RGB pixels. Instead, an image was stored using a 'paint by numbers' scheme which enabled you to change the meaning of 1. An example of this is the tiles for both the clouds and also bushes in Super Mario, this was achieved by changing the pallete for both tiles.
 
 ## CIC - Lockout Chip
 The Lockout chip is installed in the NES so that only cartridges with the appropriate chip are allowed to run on the system, more on the [[Lockout Chip]].
