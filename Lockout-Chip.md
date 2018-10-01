@@ -1,7 +1,11 @@
-The CIC is a chip which was installed inside the NES which looks for a similar chip which is contained within official Nintendo game cartridges. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2].
+The CIC is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2].
 
 ## Getting Around the Protection
-The most common way of getting around the lockout chip with an unlicensed game was to send large voltage spikes from the cartridge to the CIC. When correctly timed, these spiked would crash the chip, stopping it from resetting the system. As a result, Nintendo added extra protection measures to later revisions of the NES, meaning that the majority of unlicensed games which use this lockout defeating technique don't work on the latest version of the system (NES-CPU-11) [3].
+### Voltage Spikes
+The most common way of getting around the lockout chip with an unlicensed game was to send large voltage spikes [2, 3] from the cartridge to the CIC. When correctly timed, these spiked would crash the chip, stopping it from resetting the system. As a result, Nintendo added extra protection measures to later revisions of the NES, meaning that the majority of unlicensed games which use this lockout defeating technique don't work on the latest version of the system (NES-CPU-11) [3].
+### Parasite Dongle
+Another method of circumventing the CIC security measure was to have the game in the form of a dongle which could connect to a licensed cartridge. This meant that the licensed game's CIC chip handled the authentication and allowed the unlicensed game to play through it [2].
+
 
 * [1] http://nesdev.com/NESTechFAQ.htm
 * [2] https://en.wikipedia.org/wiki/CIC_(Nintendo)
