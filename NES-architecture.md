@@ -14,7 +14,7 @@ Its 8-bit CPU is a variant of the MOS 6502 microprocessor, which is called the *
 ## The PPU - 5.37Mhz (Not programmable) [2]
 
 ## CIC - Lockout Chip
-The Lockout chip is installed in the NES so that only cartridges with the appropriate chip are allowed to run on the system, more on the lockout chip [here](Lockout Chip).
+The Lockout chip is installed in the NES so that only cartridges with the appropriate chip are allowed to run on the system, more on the [Lockout Chip].
 
 ## Sound
 
