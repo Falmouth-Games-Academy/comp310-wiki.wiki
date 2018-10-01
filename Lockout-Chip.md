@@ -5,6 +5,8 @@ The CIC is a chip which was installed inside the NES (the lock) [2] which looks 
 The most common way of getting around the lockout chip with an unlicensed game was to send large voltage spikes [2, 3] from the cartridge to the CIC. When correctly timed, these spiked would crash the chip, stopping it from resetting the system. As a result, Nintendo added extra protection measures to later revisions of the NES, meaning that the majority of unlicensed games which use this lockout defeating technique don't work on the latest version of the system (NES-CPU-11) [3].
 ### Parasite Dongle
 Another method of circumventing the CIC security measure was to have the game in the form of a dongle which could connect to a licensed cartridge. This meant that the licensed game's CIC chip handled the authentication and allowed the unlicensed game to play through it [2].
+### Disabling the Chip
+Cutting pin #4 of the CIC chip on the side loading style NES and attaching it to ground (any of pins #11 - #15), supposedly disables the chip, allowing unlicensed games to run [2].
 
 
 * [1] http://nesdev.com/NESTechFAQ.htm
