@@ -18,7 +18,7 @@ The CIC is a chip which was installed inside the NES which looks for a similar c
 The game console's controller is built with ease in mind, featuring a rectangular design with a four button layout, as well as a cross-shaped joypad replacing previous bulkier joysticks.
 
 ### Cartridge 
-The NES game cartridges could be expanded to a total of 1MB of ROM by using memory banks. However, this requires a 20-bit address but the CPU only allows for 16-bit addressing, in order to do this, you need to switch between multiple memory banks to access more than 64KB.  
+The NES game cartridges could be expanded to a total of 1MB of ROM by using memory banks. However, this requires a 20-bit address but the CPU only allows for 16-bit addressing, in order to do this, you need to switch between multiple memory banks to access more than 64KB. The cartridge contains a CPU ROM, PPU ROM and the CIC chip required for it to run on the NES [2].
 
 ### References:
 * [1] https://legoaler.wordpress.com/2011/04/10/a-peek-into-the-nes-architecture/
