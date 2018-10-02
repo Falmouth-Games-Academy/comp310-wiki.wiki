@@ -1,2 +1,3 @@
-Fixed-point arithmetic/maths is a data type used for a number that has a fixed number of digits before or after the radix/decimal point.
+Fixed-point arithmetic/maths is a data type used for a number that has a fixed number of digits before or after the radix/decimal point [1]. Fixed point representation is a much more simplistic and less computationally demanding floating-point number. Some older or cheaper microprocessors do not have an FPU (floating point unit) which means that fixed point numbers offer both improved accuracy and performance on these machines. They are useful for representing fractional values, commonly in base 2 or 10.
 
+* [1] https://en.wikipedia.org/wiki/Fixed-point_arithmetic
