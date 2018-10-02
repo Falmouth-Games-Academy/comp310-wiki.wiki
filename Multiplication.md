@@ -15,15 +15,15 @@ return result
 ```
 Or in assembly language:
 ```
-; *Multiply positive integers m and n*
-    LDA #0        ; *Start with a zero value in the accumulator register*
-    LDX #m        ; *Load into the X register the amount of times to loop*
+; Multiply positive integers m and n
+    LDA #0        ; Start with a zero value in the accumulator register
+    LDX #m        ; Load into the X register the amount of times to loop
 Loop:
-    CLC           ; *Clear the carry flag*
-    ADC #n        ; *Add the value of n to the accumulator register*
-    DEX           ; *Decrement the X register*
-    BNE Loop      ; *If the zero flag has _not_ been set by the DEX (X!=0), then branch to _Loop:_*
-    STA $result   ; *Result is now stored in the accumulator register*
+    CLC           ; Clear the carry flag
+    ADC #n        ; Add the value of n to the accumulator register
+    DEX           ; Decrement the X register
+    BNE Loop      ; If the zero flag has _not been set by the DEX (X!=0), then branch to Loop:
+    STA $result   ; Result is now stored in the accumulator register
 ```
 
 [Neil Parker](http://nparker.llx.com/a2/mult.html)
