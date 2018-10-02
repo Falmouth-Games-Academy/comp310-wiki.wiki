@@ -65,9 +65,10 @@ This is a rundown of the sections fo the APU:
 
 
 `
-$4000 - $4003 Pulse 1
 
+$4000 - $4003 Pulse 1
 $4004 - $4007 Pulse 2
+
 `
 
 ### Pulse Wave Channel
