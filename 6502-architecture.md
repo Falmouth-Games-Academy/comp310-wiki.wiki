@@ -1,6 +1,10 @@
 ## Introduction
-The 6502 is an 8-bit microprocessor created in 1975. It quickly became popular as it was the cheapest microprocessor on the market, and one of the fastest, at that time[[1]](https://research.swtch.com/6502). The processor is little-endian for the most part, although some registers e.g. the PPUADDR is big endian (is this the only one? need to look into this, also why? was this a convention for the time?), with the ability to handle 64kb of memory at a time[[2]](http://www.obelisk.me.uk/6502/architecture.html).
+The 6502 is an 8-bit microprocessor created in 1975. It quickly became popular as it was the cheapest microprocessor on the market, and one of the fastest, at that time[[1]](https://research.swtch.com/6502). The processor is little-endian for the most part, although some registers e.g. the PPUADDR is big endian (is this the only one? need to look into this, also why? was this a convention for the time?), with the ability to handle 64kb of memory at a time[[2]](http://www.obelisk.me.uk/6502/architecture.html). The general registers that can be directly controlled are A,X and Y. There are other 8 bit registers that can be accessed sucha s the status register and stack pinter. The program counter is different though being 16 bits wide, this means that the processor can access memory for $0000 to $ffff, this totals to 65536 bytes.[1]
 
 ## MOS Technologies
 
 ![pins](https://www.google.co.uk/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=2ahUKEwjS9YLVuOjdAhWJyoUKHZPUBTEQjRx6BAgBEAU&url=http%3A%2F%2Fwww.hobbyprojects.com%2Fmicroprocessor_systems%2F6502_CPU.html&psig=AOvVaw2_A_oEB-UwK99n3oSuWcwh&ust=1538593255429422)
+
+# References
+
+* [1] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
