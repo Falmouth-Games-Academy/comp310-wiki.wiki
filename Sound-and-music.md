@@ -1,6 +1,6 @@
 # Introduction
 
-There is music available for the NES(Nintendo Entertainment System). The most common file type for music storage on the NES is NSF(Notes Storage Facility) format, which packages data for one or more songs along with code for code from the 6502 architecture to play it back. NSF files are not only limited to the NES they can also be played on a PC with an appropriate player.
+There is music available for the NES (Nintendo Entertainment System). The most common file type for music storage on the NES is NSF (Notes Storage Facility) format, which packages data for one or more songs along with code for code from the 6502 architecture to play it back. NSF files are not only limited to the NES they can also be played on a PC with an appropriate player.
 
 Music from a large amount of NES games have been "ripped" into NSF format, and although the NES has been taken out of production there are still users actively creating NES music [1].  
 
@@ -36,14 +36,14 @@ sta $4015
 
 ## NES APU
 
-The NES APU is the audio processing unit in the NES console that generate sound for NES games. It acts like a seperate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate to with the APU you have to write values to memory mapped registers [5].
+The NES APU is the audio processing unit in the NES console that generate sound for NES games. It acts like a seperate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate with the APU you have to write values to memory mapped registers [5].
 
 ![](https://safiire.github.io/images/NES-memory.png)
 [5]
 
 The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM (Differential pulse-code modulation) samples [2].
 
-This is a rundown of the sections fo the APU:
+This is a rundown of the sections of the APU:
 
 
 
@@ -69,7 +69,7 @@ $4004 - $4007 Pulse 2
 
 ### Pulse Wave Channel
 
-The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how long the pulse wave is active for. It contains a sweep unit that will optionally produce a continous bend from one pitch to another [6]. Examples of these can be found in this video.
+The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how long the pulse wave is active for. It contains a sweep unit that will optionally produce a continous bend from one pitch to another [6]. Examples of these can be found in this video:
 
 [NES Audio: Duty Cycle Modulation](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
 
