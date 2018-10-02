@@ -1,4 +1,4 @@
-The 6502 architecture has no multiplication instruction, so when the multiplication is needed, an explicit method must be performed.
+The 6502 architecture has no multiplication instruction, so when the multiplication is required, an explicit method must be performed.
 
 The simplest method to multiply two positive integers, and easiest to understand, is to loop through an addition function.
 
