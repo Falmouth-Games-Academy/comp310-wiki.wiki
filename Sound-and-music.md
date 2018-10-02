@@ -53,4 +53,4 @@ The APU has five channels: two pulse wave generators, a triangle wave, noise and
 
 * [4] http://nesdev.com/dmc.txt
 
-[5] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
+* [5] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
