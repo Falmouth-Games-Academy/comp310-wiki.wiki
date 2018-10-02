@@ -46,10 +46,15 @@ The APU has five channels: two pulse wave generators, a triangle wave, noise and
 This is a rundown of the sections fo the APU:
 `
     $4000 - $4003 Pulse 1
+
     $4004 - $4007 Pulse 2
+
     $4008 - $400B Triangle
+
     $400C - $400F Noise
+
     $4010 - $4013 DCM
+
     $4015 Channel Enable
 `
 
