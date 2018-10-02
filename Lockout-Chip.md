@@ -1,4 +1,4 @@
-The CIC is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2].
+The CIC/10NES is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2].
 
 ## Getting Around the Protection
 ### Voltage Spikes
