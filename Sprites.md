@@ -21,6 +21,19 @@ Byte 1 is the Tile index number.
 
 Byte 2 is the attributes.
 
+In the context of sprite information in the PPU OAM, the *attributes* byte holds information on how that sprite will be displayed on screen. When written in binary, some bits of the 8-bit value correspond to values or transformations upon the appearance of the sprite.
+```
+76543210
+||||||||
+||||||++- Palette (4 to 7) of sprite
+|||+++--- Unimplemented
+||+------ Priority (0: in front of background; 1: behind background)
+|+------- Flip sprite horizontally
++-------- Flip sprite vertically
+```
+[2]
+e.g assigning an attribute value of `#%01000001` will flip the sprite horizontally, show the sprite in front of the background, and use the second (0 based count system) colour palette loaded.
+
 ## Byte 3
 
 Byte 3 is the X position of the left side of the sprite.
