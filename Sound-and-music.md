@@ -41,7 +41,7 @@ The NES APU is the audio processing unit in the NES console that generate sound 
 ![](https://safiire.github.io/images/NES-memory.png)
 [5]
 
-The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM(Differential pulse-code modulation) samples.
+The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM(Differential pulse-code modulation) samples.[2]
 
 This is a rundown of the sections fo the APU:
 `
@@ -56,7 +56,13 @@ This is a rundown of the sections fo the APU:
     $4010 - $4013 DCM
 
     $4015 Channel Enable
+
 `
+[5]
+
+The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how ling the pulse wave is active for, Examples of these can be found in this video.
+
+[![Watch the video](https://raw.github.com/GabLeRoux/WebMole/master/ressources/WebMole_Youtube_Video.png)](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
 
 # References
 
