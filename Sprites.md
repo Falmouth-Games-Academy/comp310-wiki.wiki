@@ -42,10 +42,10 @@ Byte 3 is the X position of the left side of the sprite.
 
 References
 
-[1] https://wiki.nesdev.com/w/index.php/Sprite_size
+* [1] https://wiki.nesdev.com/w/index.php/Sprite_size
 
-[2] https://wiki.nesdev.com/w/index.php/PPU_OAM
+* [2] https://wiki.nesdev.com/w/index.php/PPU_OAM
 
-[3] http://forums.nesdev.com/viewtopic.php?f=9&t=11041
+* [3] http://forums.nesdev.com/viewtopic.php?f=9&t=11041
 
-[4] https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099
+* [4] https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099
