@@ -65,11 +65,9 @@ This is a rundown of the sections fo the APU:
 
 
 `
-
 $4000 - $4003 Pulse 1
 
 $4004 - $4007 Pulse 2
-
 `
 
 ### Pulse Wave Channel
@@ -82,7 +80,6 @@ The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%
 
 `
 $4008 - $400B Triangle
-
 `
 
 Generates a 4-bit triangle wave output. The waveform loops through in succession which counts down from 15 to 0, and then back up again 0 to 15.The lookup table for the waveform sequencer has 32 entries.
