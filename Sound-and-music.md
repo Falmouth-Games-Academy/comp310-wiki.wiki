@@ -64,9 +64,9 @@ This is a rundown of the sections fo the APU:
 
 `
 
-$4000 - $4003 Pulse 1
+ $4000 - $4003 Pulse 1
 
-$4004 - $4007 Pulse 2
+ $4004 - $4007 Pulse 2
 
 `
 
@@ -86,11 +86,22 @@ Generates a 4-bit triangle wave output. The waveform loops through in succession
 
 ### Noise Channel
 
+`
 
+$400C - $400F Noise
+
+`
+
+Creates a psuedo-random noise at 16 different frequencies. [5]
 
 ### Delta Modulation Channel
 
+`
+$4010 - $4013 DMC
 
+`
+
+Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects. [5]
 
 # References
 
