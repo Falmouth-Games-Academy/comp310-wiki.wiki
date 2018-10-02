@@ -36,7 +36,9 @@ sta $4015
 
 ## NES APU
 
-The NES APU is the audio processing unit in the NES console that generate sound for NES games.
+The NES APU is the audio processing unit in the NES console that generate sound for NES games. I t acts like a seperate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate to with the APU you have to write values to memory mapped registers.
+
+![](https://safiire.github.io/images/NES-memory.png)
 
 The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM(Differential pulse-code modulation) samples.
 
