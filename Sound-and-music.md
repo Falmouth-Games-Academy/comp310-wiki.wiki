@@ -64,10 +64,16 @@ This is a rundown of the sections fo the APU:
 
 `
 
- $4000 - $4003 Pulse 1
+$4000 - $4003 Pulse 1
 
- $4004 - $4007 Pulse 2
+$4004 - $4007 Pulse 2
 
+`
+
+`
+$4000 - $4003 Pulse 1
+
+$4004 - $4007 Pulse 2
 `
 
 ### Pulse Wave Channel
@@ -96,7 +102,6 @@ Creates a psuedo-random noise at 16 different frequencies. [6]
 
 `
 $4010 - $4013 DMC
-
 `
 
 Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects. [6]
