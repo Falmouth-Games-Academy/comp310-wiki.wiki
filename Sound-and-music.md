@@ -87,12 +87,10 @@ Generates a 4-bit triangle wave output. The waveform loops through in succession
 ### Noise Channel
 
 `
-
 $400C - $400F Noise
-
 `
 
-Creates a psuedo-random noise at 16 different frequencies. [5]
+Creates a psuedo-random noise at 16 different frequencies. [6]
 
 ### Delta Modulation Channel
 
@@ -101,7 +99,7 @@ $4010 - $4013 DMC
 
 `
 
-Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects. [5]
+Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects. [6]
 
 # References
 
