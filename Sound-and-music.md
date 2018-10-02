@@ -43,13 +43,14 @@ The NES APU is the audio processing unit in the NES console that generate sound 
 
 The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM(Differential pulse-code modulation) samples.
 
+# References
 
-[1] https://wiki.nesdev.com/w/index.php/Music
+* [1] https://wiki.nesdev.com/w/index.php/Music
 
-[2] https://wiki.nesdev.com/w/index.php/APU
+* [2] https://wiki.nesdev.com/w/index.php/APU
 
-[3] https://patater.com/nes-asm-tutorials/day-14/
+* [3] https://patater.com/nes-asm-tutorials/day-14/
 
-[4] http://nesdev.com/dmc.txt
+* [4] http://nesdev.com/dmc.txt
 
 [5] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
