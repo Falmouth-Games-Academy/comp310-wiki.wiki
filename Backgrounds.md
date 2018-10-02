@@ -1,6 +1,7 @@
 The Picture Processing Unit (PPU) was capable of rendering a background that could be scrolled in both the X and Y direction, one pixel at a time. The backgrounds which were used for an NES emulator[1] were made up of 8x8 tiles spread over a 32x30 tile screen (totaling 61,440 pixels). 
 
-The backgrounds of a NES game are made up of 4 different components that are all combined to see the image on the background. Since it is split up into 4 separate parts it is more memory efficient and allows it to be easily changed when needed [2]. 
+The backgrounds of a NES game are made up of 4 different components that are all combined to see the image on the background. Since it is split up into 4 separate parts it is more memory efficient and allows it to be easily changed when needed [2]. The CHR is the pixel art itself. 
 
 [1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe
 [2] http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/
+[3] https://n3s.io/index.php?title=How_It_Works
