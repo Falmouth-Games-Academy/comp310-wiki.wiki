@@ -71,7 +71,7 @@ $4004 - $4007 Pulse 2
 
 The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how long the pulse wave is active for. It contains a sweep unit that will optionally produce a continous bend from one pitch to another [6]. Examples of these can be found in this video.
 
-![NES Audio: Duty Cycle Modulation](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
+[NES Audio: Duty Cycle Modulation](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
 
 ### Triangle Wave Channel
 
