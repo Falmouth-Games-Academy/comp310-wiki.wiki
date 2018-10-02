@@ -44,7 +44,9 @@ The NES APU is the audio processing unit in the NES console that generate sound 
 The APU has five channels: two pulse wave generators, a triangle wave, noise and delta modulation channel for playing DPCM(Differential pulse-code modulation) samples.[2]
 
 This is a rundown of the sections fo the APU:
+
 `
+
     $4000 - $4003 Pulse 1
 
     $4004 - $4007 Pulse 2
