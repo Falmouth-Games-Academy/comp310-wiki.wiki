@@ -13,3 +13,5 @@ The 6502 is an 8-bit microprocessor created in 1975. It quickly became popular a
 [3] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
 
 [4] http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html
+
+[5] https://www.commodore.ca/commodore-history/the-rise-of-mos-technology-the-6502/
