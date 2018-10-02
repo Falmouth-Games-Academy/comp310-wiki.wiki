@@ -3,7 +3,7 @@ The 6502 is an 8-bit microprocessor created in 1975. It quickly became popular a
 
 ## MOS Technologies
 
-![pins](https://www.google.co.uk/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=2ahUKEwjS9YLVuOjdAhWJyoUKHZPUBTEQjRx6BAgBEAU&url=http%3A%2F%2Fwww.hobbyprojects.com%2Fmicroprocessor_systems%2F6502_CPU.html&psig=AOvVaw2_A_oEB-UwK99n3oSuWcwh&ust=1538593255429422)
+![6502 Mircoprocessor Pin Description](http://www.hobbyprojects.com/microprocessor_systems/images/6502.gif)[4]
 
 ## References
 [1]https://research.swtch.com/6502
