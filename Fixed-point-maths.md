@@ -2,4 +2,4 @@ Fixed-point arithmetic/maths is a data type used for a number that has a fixed n
 
 The value of a fixed-point is similar to an integer that is scaled based on an implicit factor determined by the type. This basically means the number 1.23 can be represented as 1230 and the scaling factor would be 1/1000, whereas the value 1,230,000 can be represented the same but the scaling factor would be 1000. A key difference between this and floating-point data types is that the scaling factor is the same for every value of the same data type and does not change during runtime[1].
 
-* [1] https://en.wikipedia.org/wiki/Fixed-point_arithmetic
+* [1](https://en.wikipedia.org/wiki/Fixed-point_arithmetic)
