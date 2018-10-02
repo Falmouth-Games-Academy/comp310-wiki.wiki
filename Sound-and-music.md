@@ -55,7 +55,7 @@ This is a rundown of the sections fo the APU:
 
     $400C - $400F Noise
 
-    $4010 - $4013 DCM
+    $4010 - $4013 DMC
 
     $4015 Channel Enable
 
@@ -82,7 +82,14 @@ The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%
 $4008 - $400B Triangle
 `
 
-Generates a 4-bit triangle wave output. The waveform loops through in succession which counts down from 15 to 0, and then back up again 0 to 15.The lookup table for the waveform sequencer has 32 entries.
+Generates a 4-bit triangle wave output. The waveform loops through in succession which counts down from 15 to 0, and then back up again 0 to 15.The lookup table for the waveform sequencer has 32 entries. [6]
+
+### Noise Channel
+
+
+
+### Delta Modulation Channel
+
 
 
 # References
