@@ -25,6 +25,7 @@ Loop:
     BNE Loop      ; If the zero flag has _not been set by the DEX (X!=0), then branch to Loop:
     STA $result   ; Result is now stored in the accumulator register
 ```
+In the context of 6502 game development, taking advantage of the addition instruction can be a sound method as it is likely that a positive integer will be used. e.g. number of enemies, damage of a weapon, number of lives remaining, or score. However, in terms of efficiency, this method will grow the number of CPU cycles needed proportionately to the factors giving `9 + (n * 7)` cycles or O(n).
 
 [1] *Andrew John Jacobs* - [Obelisk personal web page](http://www.obelisk.me.uk/6502/algorithms.html)
 
