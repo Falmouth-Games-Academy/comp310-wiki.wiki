@@ -60,11 +60,31 @@ This is a rundown of the sections fo the APU:
     $4015 Channel Enable
 
 `
+
 [5]
 
-The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how long the pulse wave is active for, Examples of these can be found in this video.
+`
+
+$4000 - $4003 Pulse 1
+
+$4004 - $4007 Pulse 2
+
+`
+# Pulse Wave Channel
+
+The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how long the pulse wave is active for. It contains a sweep unit that will optionally produce a continous bend from one pitch to another. [6] Examples of these can be found in this video.
 
 [![NES Audio: Duty Cycle Modulation]()](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
+
+# Triangle Wave Channel
+
+`
+$4008 - $400B Triangle
+
+`
+
+Generates a 4-bit triangle wave output. The waveform loops through in succession which counts down from 15 to 0, and then back up again 0 to 15.The lookup table for the waveform sequencer has 32 entries.
+
 
 # References
 
@@ -77,3 +97,5 @@ The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%
 * [4] http://nesdev.com/dmc.txt
 
 * [5] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
+
+* [6] https://people.ece.cornell.edu/land/courses/ece5760/FinalProjects/s2016/avh34_sz296/ece5760_Final_Project_avh34_sz296/ece5760_Final_Project_avh34_sz296/ece5760.Final.Project.Report/ece5760.Final.Project.Report.html
