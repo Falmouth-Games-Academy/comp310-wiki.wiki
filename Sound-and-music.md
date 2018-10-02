@@ -62,7 +62,7 @@ This is a rundown of the sections fo the APU:
 
 The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how ling the pulse wave is active for, Examples of these can be found in this video.
 
-[![Watch the video](https://img.youtube.com/vi/<https://www.youtube.com/watch?v=kl9v8gtYRZ4>/hqdefault.jpg)](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
+[![Watch the video]()](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
 
 # References
 
