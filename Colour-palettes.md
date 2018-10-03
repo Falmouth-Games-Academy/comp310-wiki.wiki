@@ -9,11 +9,14 @@ To clear this up, 25 colours can be shown at once, 13 background colours (which 
 
 [Figure 1 [5]](http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png)
 
+## Picture Processing Unit
+Picture Processing Unit also referred to as the PPU or NES PPU was created to work on Cathode Ray Tube (CRT) TVs in the 1980s. The PPU like TVs at that time drew the pixels onto the screens starting at the bottom from left to right in rows for each frame.
+Raster effects were changes to the PPU whilst the screen is rendering such as keeping a HUD on screen while the rest of the screen changes. Usually all the PPU memory is used during rendering while the CPU runs the code for the game[[6]](http://www.dustmop.io/blog/2015/12/18/nes-graphics-part-3/).
+
 ## References
 * [1] Reverse emulating the NES to give it SUPER POWERS! - https://www.youtube.com/watch?v=ar9WRwCiSr0&t=283s
 * [2] https://wiki.nesdev.com/w/index.php/PPU_palettes
 * [3] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
 * [4] http://nesdev.com/NESTechFAQ.htm
 * [5] http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png
-* [6] https://wiki.nesdev.com/w/index.php/PPU
-* [7] http://www.dustmop.io/blog/2015/12/18/nes-graphics-part-3/
+* [6] http://www.dustmop.io/blog/2015/12/18/nes-graphics-part-3/
