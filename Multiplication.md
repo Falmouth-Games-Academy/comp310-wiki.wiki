@@ -40,6 +40,10 @@ In terms of division, the nature of a binary number representing integers dictat
 ```
 However, there are workarounds which we will come to in a moment.
 
+### 6502 instructions
+
+ROR ROL ASL
+
 
 
 ---
