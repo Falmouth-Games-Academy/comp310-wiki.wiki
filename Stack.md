@@ -1,0 +1,3 @@
+# Stack
+
+The 6502 implements an empty Stack. This means...
