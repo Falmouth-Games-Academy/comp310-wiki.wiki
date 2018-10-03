@@ -20,22 +20,26 @@ STA seed
 This method utilises *bit shifting* to create a sequence of values that fill the register with every possible value (except 0) *[3]*. Similar to multiplication methods, the nature of binary bit shifting can be taken advantage of to generate new values in novel ways. In this shown case, the series of bits is rotated using the **ROL** instruction, which uses the carry flag to store and rotate the shifted in bit with the previous shifted out bit. The shift is not immediate as the contents of the carry flag act as an additional step between the values moving *[5]*. This only increases the illusion of randomness, giving a sequence of 65535 numbers before repeating *[3]* calculated as 256<sup>2</sup> - 1 (for the zero value).
 ```
 prng:
-    LDX #8     ; iteration count (generates 8 bits)
-    LDA seed+0
+    LDX #8      ; Iteration count (generates 8 bits)
+    LDA seed+0  ; Load the seed value into the accumulator (A) register
 prng_1:
-    ASL A       ; shift the register
-    ROL seed+1
-    BCC prng_2
-    EOR #$2D   ; apply XOR feedback whenever a 1 bit is shifted out
+    ASL A       ; Bit shift the A register left, also acts as a multiply by 2, 
+                ; Bit 0 is set to 0 and bit 7 is placed into the carry flag [6]
+    ROL seed+1  ; Rotates the bit shift left. Similar to ASL except bit 0 is
+                ; set to the current value of the carry flag [5]
+    BCC prng_2  ; If the carry flag is clear, branch to prng_2, skipping the EOR
+    EOR #$2D    ; apply XOR feedback whenever a 1 bit is shifted out
 prng_2:
-    DEX
-    BNE prng_1
-    STA seed+0
-    CMP #0     ; reload flags
+    DEX         ; Decrement the X register (8 bit iteration count) 
+    BNE prng_1  ; If the decrement has not set the zero flag (X!=0) then branch
+                ; back to prng_1 for another iteration
+    STA seed+0  ; Else once all iterations are complete, store the contents of
+                ; the A register as a new seed
+    CMP #0      ; Finally reload all of the flags
     RTS
 ``` 
 
-*[6]* adapted from *[3]*
+*[7]* adapted from *[3]*
 
 ---
 
@@ -54,6 +58,8 @@ prng_2:
 
 [4] - http://www.gravelstudios.com/dabadace/post.php?postid=27
 
-[5] - http://www.obelisk.me.uk/6502/reference.html#ROL
+[5] - *Andrew John Jacobs* - [ROL instruction](http://www.obelisk.me.uk/6502/reference.html#ROL) reference
 
-[6] - Associate Professor Edward Powley - YouTube live coding sessions, (video 8, 18:00)[https://youtu.be/GnI4A0vuAEs?list=PL2HikuFNR54jAZuUqhlzq8WbZug7oDi5K&t=1079]
+[5] - *Andrew John Jacobs* - [ASL instruction](http://www.obelisk.me.uk/6502/reference.html#ASL) reference
+
+[7] - Associate Professor Edward Powley - YouTube live coding sessions, [video 8, 18:00](https://youtu.be/GnI4A0vuAEs?list=PL2HikuFNR54jAZuUqhlzq8WbZug7oDi5K&t=1079)
