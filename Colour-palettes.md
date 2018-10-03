@@ -9,6 +9,7 @@ To clear this up, 25 colours can be shown at once, 13 background colours (which 
 
 [Figure 1 [5]](http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png)
 
+## References
 * [1] Reverse emulating the NES to give it SUPER POWERS! - https://www.youtube.com/watch?v=ar9WRwCiSr0&t=283s
 * [2] https://wiki.nesdev.com/w/index.php/PPU_palettes
 * [3] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
