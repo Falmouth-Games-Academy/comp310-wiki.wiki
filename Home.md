@@ -20,4 +20,7 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * [[Optimisation]]
 * [[Sound and music]]
 * [[Lockout Chip]]
+* [[Registers]]
+* [[Processor Status FLAGS]]
+
 * shalom?
