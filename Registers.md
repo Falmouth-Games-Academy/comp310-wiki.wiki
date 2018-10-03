@@ -24,7 +24,7 @@ To learn more about the stack and how it works see [[Stack]].
 
 ## Image Of where the registers are Located (Edited)
 
-![](https://imgur.com/a/JLEBRbV)
+[6502 Mircoprocessor Pin Description](https://imgur.com/a/JLEBRbV)[[4]]
 
 
 [1] http://www.obelisk.me.uk/6502/registers.html
