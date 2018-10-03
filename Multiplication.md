@@ -18,11 +18,13 @@ Or in assembly language:
 ; Multiply positive integers m and n
     LDA #0        ; Start with a zero value in the accumulator register
     LDX #m        ; Load into the X register the amount of times to loop
-    CLC           ; Ensure the carry flag is clear to ensure that an additional increment isn't performed [1]
+    CLC           ; Ensure the carry flag is clear to ensure that an additional
+                  ; increment isn't performed [1]
 Loop:
     ADC #n        ; Add the value of n to the accumulator register
     DEX           ; Decrement the X register
-    BNE Loop      ; If the zero flag has _not been set by the DEX (X!=0), then branch to Loop:
+    BNE Loop      ; If the zero flag has _not been set by the DEX (X!=0), then
+                  ; branch to Loop:
     STA $result   ; Result is now stored in the accumulator register
 ```
 In the context of 6502 game development, taking advantage of the addition instruction can be a sound method as it is likely that a positive integer will be used. e.g. number of enemies, damage or ammunition of a weapon, number of lives remaining, or score. However, in terms of efficiency, this method will grow the number of CPU cycles needed proportionately to the factors giving `9 + (n * 7)` cycles or O(n). With high numbers, this may prove to be too expensive.
