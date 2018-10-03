@@ -32,12 +32,13 @@ In the context of 6502 game development, taking advantage of the addition instru
 ## Bit shifting
 
 By taking the binary representation of a number and shifting the bits to the left or to the right, The binary representation of either the multiple or division of two can be quickly found. With the 6502 this is limited by the 8 bit memory limitation, giving an upper value of 255. this means that in a single bit shift instruction, the maximum number that can be multiplied by 2 is 127.
+In terms of division, the nature of a binary number representing integers dictates that an odd number being bit shifted right will result in only the whole number portion of the required result, the rightmost bit being thrown away as shown by reading the below example bottom to top. A value of 254 will return the same binary result as 255 were they to be bit shifted right.
 ```
 01111111    = 127
 ///////
 11111110    = 254
 ```
-However, there are workarounds for 6502 architecture which we will come to in a moment.
+However, there are workarounds which we will come to in a moment.
 
 
 
