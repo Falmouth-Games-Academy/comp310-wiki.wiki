@@ -27,3 +27,4 @@ To learn more about the stack and how it works see [[Stack]].
 
 [1] http://www.obelisk.me.uk/6502/registers.html
 [2] http://codebase64.org/doku.php?id=base:6502_registers
+[3]http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg
