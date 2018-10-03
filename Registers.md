@@ -24,7 +24,7 @@ To learn more about the stack and how it works see [[Stack]].
 
 ## Image Of where the registers are Located (Edited)
 
-![](https://drive.google.com/open?id=11XC03LSoN6X67_1nC6_CLCr3rBcoVv7P)
+![](https://imgur.com/a/JLEBRbV)
 
 
 [1] http://www.obelisk.me.uk/6502/registers.html
