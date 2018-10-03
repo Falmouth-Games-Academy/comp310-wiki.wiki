@@ -3,7 +3,7 @@ The 6502 is an 8-bit microprocessor created in 1975. It quickly became popular a
 
 ## MOS Technologies
 
-![6502 Mircoprocessor Pin Description](http://www.hobbyprojects.com/microprocessor_systems/images/6502.gif)[[4]](http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html)
+![6502 Mircoprocessor Pin Description](http://www.hobbyprojects.com/microprocessor_systems/images/6502.gif)[[5]](http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html)
 
 ## References
 [1]https://research.swtch.com/6502
@@ -12,6 +12,8 @@ The 6502 is an 8-bit microprocessor created in 1975. It quickly became popular a
 
 [3] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
 
-[4] http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html
+[4] https://www.commodore.ca/commodore-products/productscsg-mos-commodore-kim-1-history-pictures/
 
-[5] https://www.commodore.ca/commodore-history/the-rise-of-mos-technology-the-6502/
+[5] http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html
+
+[6] https://www.commodore.ca/commodore-history/the-rise-of-mos-technology-the-6502/
