@@ -26,5 +26,5 @@ This is a great video showing you how a two person team from Berlin, optimized a
 * 40 Kilobytes, fully optimized
 * and more...
 
-[1] [6502 Tips and Tricks, Joe Holt](https://stardot.org.uk/forums/download/file.php?id=3989&sid=657901a43c2628adcb0f2f5c1f5fbd3d)
+[1] [6502 Tips and Tricks, Joe Holt](https://stardot.org.uk/forums/download/file.php?id=3989&sid=657901a43c2628adcb0f2f5c1f5fbd3d)  
 [2] [Micro Mages: A new game for the NES](https://www.kickstarter.com/projects/morphcat-games/micro-mages-a-new-game-for-the-nes)
