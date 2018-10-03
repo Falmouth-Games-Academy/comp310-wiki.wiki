@@ -15,3 +15,5 @@ To clear this up, 25 colours can be shown at once, 13 background colours (which 
 * [3] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
 * [4] http://nesdev.com/NESTechFAQ.htm
 * [5] http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png
+* [6] https://wiki.nesdev.com/w/index.php/PPU
+* [7] http://www.dustmop.io/blog/2015/12/18/nes-graphics-part-3/
