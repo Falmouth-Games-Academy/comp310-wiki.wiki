@@ -8,7 +8,7 @@
 
 This register contains the state of the processor after the last instruction was executed. This register is an 8bit register with each bit acting as a flag to denote different states. To read the processor status it must first be pushed onto the stack with the PHP command or by causing an interrupt.[2] 
 
-To read more about each bit and the flags they represent see [link]
+To read more about each bit and the flags they represent see [[Processor Status FLAGS]]
  
 
 
