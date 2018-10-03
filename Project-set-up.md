@@ -1,7 +1,7 @@
 # Project Set Up
 ## What you will need
 
-In order to start you'll need to get a couple of different pieces of software, which have been linked below.
+In order to start, you'll need to get a couple of different pieces of software, which have been linked below.
 
 [Assembler](https://github.com/edpowley/nesasm/releases)
 
