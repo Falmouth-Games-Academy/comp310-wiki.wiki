@@ -32,7 +32,8 @@ So to activate the sound channels, a piece of code such as this would be used, b
 lda #%00000001
 sta $4015
 ```
-
+# Expansion Chips
+To expand on the frankly poor sound capabilities of the NES, some companies decided to include additional processors within their game carts, one such company was Jaleco, who included a "JF-13" board[7] in the cart of "Moero 6!! Shin Moero!! Pro Yakyuu" for the Japanese release, this board consisted of a host of different ROM chips and some additional decoders to extract, and play the 15 samples of VO that were taken from the on board ROM chips and decoded into the 6### and 7### banks. 
 
 ## NES APU
 
@@ -110,3 +111,5 @@ Used to play 1-bit encoded samples, usually used for percussion alongside the no
 * [5] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
 
 * [6] https://people.ece.cornell.edu/land/courses/ece5760/FinalProjects/s2016/avh34_sz296/ece5760_Final_Project_avh34_sz296/ece5760_Final_Project_avh34_sz296/ece5760.Final.Project.Report/ece5760.Final.Project.Report.html
+
+* [7] https://wiki.nesdev.com/w/index.php/INES_Mapper_086
