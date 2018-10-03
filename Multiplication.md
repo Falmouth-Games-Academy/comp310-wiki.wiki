@@ -29,13 +29,25 @@ Loop:
 ```
 In the context of 6502 game development, taking advantage of the addition instruction can be a sound method as it is likely that a positive integer will be used. e.g. number of enemies, damage or ammunition of a weapon, number of lives remaining, or score. However, in terms of efficiency, this method will grow the number of CPU cycles needed proportionately to the factors giving `9 + (n * 7)` cycles or O(n). With high numbers, this may prove to be too expensive.
 
+## Bit shifting
+
+By taking the binary representation of a number and shifting the bits to the left or to the right, The binary representation of either the multiple or division of two can be quickly found. With the 6502 this is limited by the 8 bit memory limitation, giving an upper value of 255. this means that in a single bit shift instruction, the maximum number that can be multiplied by 2 is 127.
+```
+01111111    = 127
+///////
+11111110    = 254
+```
+However, there are workarounds for 6502 architecture which we will come to in a moment.
+
+
+
 ---
 
 255 max of an 8 bit number?
 
 ---
 
-[1] *Andrew John Jacobs* - [Obelisk personal web page](http://www.obelisk.me.uk/6502/algorithms.html)
+[1] *Andrew John Jacobs* - Obelisk personal web page [algorithms](http://www.obelisk.me.uk/6502/algorithms.html)
 
 [Neil Parker](http://nparker.llx.com/a2/mult.html)
 
