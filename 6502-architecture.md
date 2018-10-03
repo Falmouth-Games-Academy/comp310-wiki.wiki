@@ -15,6 +15,12 @@ The engineers that went onto create the 6502 first worked for Motorola, but when
 
 Figure 2 shows the input/ output pins of the 6502 microprocessor.
 
+![6502 architecture diagram](http://bucarotechelp.com/computers/architecture/images/6502_block.jpg)
+
+[_Figure 3_ [8]](http://bucarotechelp.com/computers/architecture/82112201.asp)
+
+Figure 3 is a basic diagram of the 6502 architecture.
+
 ## References
 [1]https://research.swtch.com/6502
 
@@ -29,3 +35,5 @@ Figure 2 shows the input/ output pins of the 6502 microprocessor.
 [6] https://en.wikipedia.org/wiki/KIM-1#/media/File:Kim-1-computer.jpg
 
 [7] http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html
+
+[8] http://bucarotechelp.com/computers/architecture/82112201.asp
