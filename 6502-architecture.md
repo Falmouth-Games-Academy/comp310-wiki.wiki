@@ -22,18 +22,18 @@ Figure 2 shows the input/ output pins of the 6502 microprocessor.
 Figure 3 is a basic diagram of the 6502 architecture.
 
 ## References
-[1]https://research.swtch.com/6502
+* [1]https://research.swtch.com/6502
 
-[2]http://www.obelisk.me.uk/6502/architecture.html
+* [2]http://www.obelisk.me.uk/6502/architecture.html
 
-[3] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
+* [3] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
 
-[4] https://www.commodore.ca/commodore-history/the-rise-of-mos-technology-the-6502/
+* [4] https://www.commodore.ca/commodore-history/the-rise-of-mos-technology-the-6502/
 
-[5] https://www.commodore.ca/commodore-products/productscsg-mos-commodore-kim-1-history-pictures/
+* [5] https://www.commodore.ca/commodore-products/productscsg-mos-commodore-kim-1-history-pictures/
 
-[6] https://en.wikipedia.org/wiki/KIM-1#/media/File:Kim-1-computer.jpg
+* [6] https://en.wikipedia.org/wiki/KIM-1#/media/File:Kim-1-computer.jpg
 
-[7] http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html
+* [7] http://www.hobbyprojects.com/microprocessor_systems/6502_CPU.html
 
-[8] http://bucarotechelp.com/computers/architecture/82112201.asp
+* [8] http://bucarotechelp.com/computers/architecture/82112201.asp
