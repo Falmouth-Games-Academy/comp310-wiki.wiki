@@ -38,6 +38,8 @@ ReadADone:        ; handling this button is done
 
 As shown in the code to access the bit related to the 'A' button #%00000001 is used. This only checks the last bit that is stored in the byte relating to the controller. If instead the 'start' button was required then it would be #%00001000
 
+To make programming easier it can be a good idea to define buttons as a series of flags
+
 [1] https://en.wikipedia.org/wiki/Nintendo_Entertainment_System
 
 [2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
