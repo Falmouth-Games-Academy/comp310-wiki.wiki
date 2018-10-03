@@ -1,0 +1,30 @@
+# Optimisation
+## Zero Page 
+Every memory address from 0000 to 00FF is called the Zero-page, and Is where all of your variables should be placed.
+The 6502 has a special addressing mode for this memory area.[1]  
+### Example code
+6 bytes, 8 clock cycles:  
+`LDA $380 ;get value`  
+`STA $381 ;store it elsewhere`
+  
+4 bytes, 6 clock cycles:  
+`LDA $80 ;get Zero-page value`  
+`STA $81 ;store it elsewhere`
+
+## Creating a game in in 40 kb
+[How we fit an NES game into 40 Kilobytes](https://www.youtube.com/watch?time_continue=677&v=ZWQ0591PAxM)  
+This is a great video showing you how a two person team from Berlin, optimized a game they made to fit into a 40Kb NES cartridge, which was the limitations that Super Mario Bros had, when it was first released.
+![](https://ksr-ugc.imgix.net/assets/021/900/377/339421c25b9e08a0100689be913589cc_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531590507&auto=format&gif-q=50&lossless=true&s=a95e97ec24e4f83b5005e76d367b87b9)
+![](https://ksr-ugc.imgix.net/assets/021/900/365/b7df35eadf9f243d8fb642921ac2eab5_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531590441&auto=format&gif-q=50&lossless=true&s=8a98e99dbce99b24dc8bbfc7a8121e31)
+![](https://ksr-ugc.imgix.net/assets/021/899/918/cf0ef450e08bd77877b0367ab9dd5bde_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531586565&auto=format&gif-q=50&lossless=true&s=64e7b014ff3a66dfdab8afbd25f2b130)
+### Game features [2]
+* Up to 4 simultaneous players
+* 8 worlds spanning a total of 26 levels (normal + hard mode)
+* Dangerous traps, monsters and bosses
+* Secrets!
+* Password function
+* 40 Kilobytes, fully optimized
+* and more...
+
+[1] [6502 Tips and Tricks, Joe Holt](https://stardot.org.uk/forums/download/file.php?id=3989&sid=657901a43c2628adcb0f2f5c1f5fbd3d)
+[2] [Micro Mages: A new game for the NES](https://www.kickstarter.com/projects/morphcat-games/micro-mages-a-new-game-for-the-nes)
