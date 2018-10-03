@@ -15,7 +15,7 @@ To read more about each bit and the flags they represent see [[Processor Status 
 
 The 6502 architecture has a stack that can hold up to 256bytes of memory. The stack pointer stores an 8-bit offset to a memory address in the stack. Stack memory addresses are between $0100 - $01FF. The stack pointer value points towards the memory address where the next element added to the stack will be stored. The stack pointer is automatically updated when an element is either pushed onto or pulled from the stack. 
 
-To learn more about the stack and how it works see [[Stack]]
+To learn more about the stack and how it works see [[Stack]].
 
 
 
