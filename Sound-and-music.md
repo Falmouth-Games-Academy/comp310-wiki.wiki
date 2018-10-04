@@ -88,7 +88,7 @@ Generates a 4-bit triangle wave output. The waveform loops through in succession
 $400C - $400F Noise
 `
 
-Creates a psuedo-random noise at 16 different frequencies [6].
+Creates a psuedo-random noise at 16 different frequencies [6]. These frequencies can be used on two different modes, which gives 32 separate sounds [8].
 
 ### Delta Modulation Channel
 
@@ -99,8 +99,22 @@ $4010 - $4013 DMC
 Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects [6].
 
 ## Making Music
+### Melodies
+The melody for an NES tune is typically created using the pulse wave 1 and 2 channels, the pulse widths of 12.5%, 25%, and 50% offer up different sounds [8], and can almost be thought of as different instruments, which can each be pitched up and down. The pulse widths of 25% and 75% are identical in sound [8].
 
+The 12.5% width sounds the thinnest, with the 25% sounding fuller, and 50% having the most bass sound to it of the treble/melody wave channels.
 
+### Baseline
+The baseline tends to be created with the triangle wave channel, its singular voicing and lack of volume control [8] make it less expressive and this is a likely the reason that melody for the NES tends to be left to the more versatile pulse wave channels.
+
+The sample channel can be used to create baselines [8].
+
+### Percussion
+Although the triangle wave channel doesn't offer any fading capability and is either on or off, the pitch can be altered to make percussion [8]. Altering the pitch quickly upward creates a drum type sound.
+
+The triangle wave is able to imitate the sounds of kick drums while the noise channel is more tailored to percussion with a static sound [8] that can resemble various snares and cymbals. The second mode has a slightly more discernible pitch, but still sounds percussive, it can be described as "metallic" [8].
+
+The sample channel allows for bongo style and other percussion on NES tracks [8].
 
 # References
 
@@ -117,3 +131,5 @@ Used to play 1-bit encoded samples, usually used for percussion alongside the no
 * [6] https://people.ece.cornell.edu/land/courses/ece5760/FinalProjects/s2016/avh34_sz296/ece5760_Final_Project_avh34_sz296/ece5760_Final_Project_avh34_sz296/ece5760.Final.Project.Report/ece5760.Final.Project.Report.html
 
 * [7] https://wiki.nesdev.com/w/index.php/INES_Mapper_086
+
+*[8] https://www.youtube.com/watch?v=la3coK5pq5w
