@@ -40,7 +40,7 @@ e.g assigning an attribute value of `#%01000001` will flip the sprite horizontal
 Byte 3 is the X position of the left side of the sprite.
 
 
-References
+## References
 
 * [1] https://wiki.nesdev.com/w/index.php/Sprite_size
 
