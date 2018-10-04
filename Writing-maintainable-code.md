@@ -2,7 +2,7 @@
 Maintainable code is important as software changes so frequently we need to be able to re - write, update and change existing code[[1]](http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software).
 
 ## Introduction
-
+Maintainable code should be easy to read, understand, change, change without breaking too much and if it does break it shouldn't be too hard to find to debug[[2]](https://software.ac.uk/resources/guides/developing-maintainable-software).
 
 ## References
 * [1] http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software
