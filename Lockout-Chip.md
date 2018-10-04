@@ -8,6 +8,7 @@ Another method of circumventing the CIC security measure was to have the game in
 ### Disabling the Chip
 Cutting pin #4 of the CIC chip on the side loading style NES and attaching it to ground (any of pins #11 - #15), supposedly disables the chip, allowing unlicensed games to run [2].
 
+## References
 
 * [1] http://nesdev.com/NESTechFAQ.htm
 * [2] https://en.wikipedia.org/wiki/CIC_(Nintendo)
