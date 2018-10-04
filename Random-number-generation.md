@@ -49,7 +49,7 @@ prng_2:
 
 
 
-# Sources
+## References
 [1] - https://en.wikipedia.org/wiki/Deterministic_system
 
 [2] - https://www.quora.com/What-is-the-meaning-of-deterministic-and-non-deterministic-in-computer-science
