@@ -2,6 +2,12 @@ The Picture Processing Unit (PPU) was capable of rendering a background that cou
 
 The backgrounds of a NES game are made up of 4 different components that are all combined to see the image on the background. Since it is split up into 4 separate parts it is more memory efficient and allows it to be easily changed when needed [2]. The CHR is area of read only memory which stores the pixel art itself. The pixel art is usually 8x8 tiles, and is a maximum of 16 bytes per square. The pixels can all be individually colored but only transparent, or 1 of 3 colours [3]. characters can be made up of multiple 8x8 tiles [3].
 
-[1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe
+[1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe  
 [2] http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/
 [3] https://n3s.io/index.php?title=How_It_Works
+
+
+***
+# Discussion
+[Article about creating NES backgrounds](https://megacatstudios.com/blogs/press/creating-nes-art)
+[NES Batman Parallax scrolling example](https://www.youtube.com/watch?v=p1Ivxnpbd5Y&feature=youtu.be&t=9m41s)
