@@ -4,9 +4,9 @@
 * Size optimization(code takes up fewer bytes)
 * Constant-executing-time optimization (code executes in a constant number of cycles no matter what it has to do)
 * RAM usage optimization (use as few variables as possible)
-## Zero Page 
+## Zero Page[2]  
 Every memory address from 0000 to 00FF is called the Zero-page, and Is where all of your variables are placed.
-The 6502 has a special addressing mode for this memory area.[2]  
+The 6502 has a special addressing mode for this memory area. 
 
 ### Example code
 6 bytes, 8 clock cycles:  
@@ -20,7 +20,7 @@ The 6502 has a special addressing mode for this memory area.[2]
 302:85 81       STA $81 ;store it elsewhere
 ```
 
-## The Stack
+## The Stack[2] 
 Memory adresses 0100 to 01FF are the location of 6502 stack. The entire stack can be adressed in 9 bits, the pointer being 8 bits, you can only set this 8 bit stack pointer using the X register and transfer it using TXS op code. The stack grows downward so it is a good practice to initialize the stack pointer at the beginning of any 6502 program using this code:
 ```
 300:A2 FF     LDX #$FF ;set pointer to very top of stack
