@@ -52,6 +52,8 @@ ROR ROL ASL
 
 ---
 
+## References
+
 [1] *Andrew John Jacobs* - Obelisk personal web page [algorithms](http://www.obelisk.me.uk/6502/algorithms.html)
 
 [Neil Parker](http://nparker.llx.com/a2/mult.html)
