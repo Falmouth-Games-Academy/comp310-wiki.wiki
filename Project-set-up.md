@@ -27,3 +27,9 @@ The first lines of the default code, are used to inform the assembler of the str
 Following from that there is the information from the [NESdev wiki](https://wiki.nesdev.com/w/index.php/Init_code) which does a brief explanation of what your program should do when the NES is powered on or switched off.
 
 Unlike modern day programming languages 6502 Assembly code has different instructions and syntax. A list of the instructions can be found [here](https://en.wikibooks.org/wiki/6502_Assembly#Instructions) along with their Opcodes.
+  
+---------------------------------------------------------
+# Discussion
+[Heres .waw to .dmc conversion for sound](http://famitracker.com/)  
+[Heres a database with NES game music(.nsf format)](https://www.zophar.net/music/nintendo-nes-nsf)  
+[An .nsf player](https://www.zophar.net/utilities/nsf/virtuansf.html)  
