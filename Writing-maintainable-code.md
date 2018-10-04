@@ -4,6 +4,10 @@ Maintainable code is important as software changes so frequently we need to be a
 ## Introduction
 Maintainable code should be easy to read, understand, change, change without breaking too much and if it does break it shouldn't be too hard to find to debug[[2]](https://software.ac.uk/resources/guides/developing-maintainable-software).
 
+## Assembly Code Maintainability
+
+
 ## References
 * [1] http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software
 * [2] https://software.ac.uk/resources/guides/developing-maintainable-software
+* [3] http://www.sourceformat.com/coding-standard-asm-assembly.htm#HEADING1-405
