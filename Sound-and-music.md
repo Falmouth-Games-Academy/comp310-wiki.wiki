@@ -37,7 +37,7 @@ To expand on the frankly poor sound capabilities of the NES, some companies deci
 
 ## NES APU
 
-The NES APU is the audio processing unit in the NES console that generate sound for NES games. It acts like a seperate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate with the APU you have to write values to memory mapped registers [5].
+The NES APU is the audio processing unit in the NES console that generate sound for NES games. It acts like a separate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate with the APU you have to write values to memory mapped registers [5].
 
 ![](https://safiire.github.io/images/NES-memory.png)
 [5]
@@ -70,7 +70,7 @@ $4004 - $4007 Pulse 2
 
 ### Pulse Wave Channel
 
-The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. THe duty cycle just means how long the pulse wave is active for. It contains a sweep unit that will optionally produce a continous bend from one pitch to another [6]. Examples of these can be found in this video:
+The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%. The duty cycle just means how long the pulse wave is active for. It contains a sweep unit that will optionally produce a continuous bend from one pitch to another [6]. Examples of these can be found in this video:
 
 [NES Audio: Duty Cycle Modulation](https://www.youtube.com/watch?v=kl9v8gtYRZ4)
 
@@ -97,6 +97,10 @@ $4010 - $4013 DMC
 `
 
 Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects [6].
+
+## Making Music
+
+
 
 # References
 
