@@ -96,7 +96,7 @@ Creates a psuedo-random noise at 16 different frequencies [6]. These frequencies
 $4010 - $4013 DMC
 `
 
-Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects [6].
+Used to play 1-bit encoded samples, usually used for percussion alongside the noise channel or used for other sound effects [6]. NES game makers tended away from using a lot of samples since they require a relatively large amount of ROM space [9].
 
 ## Making Music
 ### Melodies
@@ -107,14 +107,14 @@ The 12.5% width sounds the thinnest, with the 25% sounding fuller, and 50% havin
 ### Baseline
 The baseline tends to be created with the triangle wave channel, its singular voicing and lack of volume control [8] make it less expressive and this is a likely the reason that melody for the NES tends to be left to the more versatile pulse wave channels.
 
-The sample channel can be used to create baselines [8].
+The sample/delta modulation channel can be used to create baselines [8].
 
 ### Percussion
 Although the triangle wave channel doesn't offer any fading capability and is either on or off, the pitch can be altered to make percussion [8]. Altering the pitch quickly upward creates a drum type sound.
 
 The triangle wave is able to imitate the sounds of kick drums while the noise channel is more tailored to percussion with a static sound [8] that can resemble various snares and cymbals. The second mode has a slightly more discernible pitch, but still sounds percussive, it can be described as "metallic" [8].
 
-The sample channel allows for bongo style and other percussion on NES tracks [8].
+The sample/delta modulation channel allows for bongo style and other percussion on NES tracks [8].
 
 # References
 
@@ -133,3 +133,5 @@ The sample channel allows for bongo style and other percussion on NES tracks [8]
 * [7] https://wiki.nesdev.com/w/index.php/INES_Mapper_086
 
 *[8] https://www.youtube.com/watch?v=la3coK5pq5w
+
+*[9] https://www.youtube.com/watch?v=LEgoYUzwabI
