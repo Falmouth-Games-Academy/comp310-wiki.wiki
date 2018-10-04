@@ -5,16 +5,29 @@
 * Constant-executing-time optimization (code executes in a constant number of cycles no matter what it has to do)
 * RAM usage optimization (use as few variables as possible)
 ## Zero Page 
-Every memory address from 0000 to 00FF is called the Zero-page, and Is where all of your variables should be placed.
+Every memory address from 0000 to 00FF is called the Zero-page, and Is where all of your variables are placed.
 The 6502 has a special addressing mode for this memory area.[2]  
+
 ### Example code
 6 bytes, 8 clock cycles:  
-`LDA $380 ;get value`  
-`STA $381 ;store it elsewhere`
-  
+```
+300:AD 80 03    LDA $380 ;get value  
+303:8D 81 03    STA $381 ;store it elsewhere
+```  
 4 bytes, 6 clock cycles:  
-`LDA $80 ;get Zero-page value`  
-`STA $81 ;store it elsewhere`
+```
+300:A5 80       LDA $80 ;get Zero-page value  
+302:85 81       STA $81 ;store it elsewhere
+```
+
+## The Stack
+Memory adresses 0100 to 01FF are the location of 6502 stack. The entire stack can be adressed in 9 bits, the pointer being 8 bits, you can only set this 8 bit stack pointer using the X register and transfer it using TXS op code. The stack grows downward so it is a good practice to initialize the stack pointer at the beginning of any 6502 program using this code:
+```
+300:A2 FF     LDX #$FF ;set pointer to very top of stack
+302:9A        TXS
+```
+And to read the stack pointer you also use the X register with the TSX op code.
+The stack never grows so low that it goes into the Zero page, instead the stack pointer wraps from 0100 back up to 01FF
 
 ## Creating a game in in 40 kb
 [How we fit an NES game into 40 Kilobytes](https://www.youtube.com/watch?time_continue=677&v=ZWQ0591PAxM)  
@@ -32,5 +45,5 @@ This is a great video showing you how a two person team from Berlin, optimized a
 * and more...
   
 [1] [6502 assembly optimizations](http://wiki.nesdev.com/w/index.php/6502_assembly_optimisations)  
-[2] [6502 Tips and Tricks, Joe Holt](https://stardot.org.uk/forums/download/file.php?id=3989&sid=657901a43c2628adcb0f2f5c1f5fbd3d)  
+[2] [6502 Tips and Tricks, Joe Holt](https://stardot.org.uk/forums/viewtopic.php?t=5245)  
 [3] [Micro Mages: A new game for the NES](https://www.kickstarter.com/projects/morphcat-games/micro-mages-a-new-game-for-the-nes)
