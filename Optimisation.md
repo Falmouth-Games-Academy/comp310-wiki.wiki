@@ -44,6 +44,8 @@ This is a great video showing you how a two person team from Berlin, optimized a
 * 40 Kilobytes, fully optimized
 * and more...
   
+## References
+
 [1] [6502 assembly optimizations](http://wiki.nesdev.com/w/index.php/6502_assembly_optimisations)  
 [2] [6502 Tips and Tricks, Joe Holt](https://stardot.org.uk/forums/viewtopic.php?t=5245)  
 [3] [Micro Mages: A new game for the NES](https://www.kickstarter.com/projects/morphcat-games/micro-mages-a-new-game-for-the-nes)
