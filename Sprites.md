@@ -44,12 +44,12 @@ Due to the graphics and colour palette limitations, it's hard to have large imag
  
 ![Little Medusa cutscene](https://cdn.shopify.com/s/files/1/1494/4102/files/1_043fc5ca-e05f-48fd-b646-bad48972ba83_large.png?v=1517369583)
 
-[Little Medusa Screenshot [5]]
+[Little Medusa Screenshot [5]](https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes)
 
 ![Little Medusa cutscene2](https://cdn.shopify.com/s/files/1/1494/4102/files/2_b5c7ba38-9f42-4b03-9f53-fd80bae9905a_large.png?v=1517369605)
 ![Little Medusa cutscene2](https://cdn.shopify.com/s/files/1/1494/4102/files/3_2acff914-dfe5-428e-adf2-d4f98b59ffa6_large.png?v=1517369611)
 
-[Little Medusa Screenshot split [5]]
+[Little Medusa Screenshot split [5]](https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes)
 
 Above shows a cutscene from Little Medusa that uses sprite layering to improve the scene. The face, hair and water are rendered on a separate sprite layer to the rest of the body. Firstly this makes the face stand out more since it uses a different colour palette, and secondly the water flickers each frame to create a translucent effect. 
 
