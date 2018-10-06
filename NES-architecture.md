@@ -18,7 +18,13 @@ The PPU (Picture Processing Unit) is a co-processor that sits alongside the 6502
 The Lockout chip is installed in the NES so that only cartridges with the appropriate chip are allowed to run on the system, more on the [[Lockout Chip]].
 
 ## Sound
-The NES had an APU (Audio Processing Unit) on the CPU for generating sounds within the game.
+The NES had an APU (Audio Processing Unit) on the CPU for generating sounds within the game. The APU has five channels. Below are the channels and their associated addresses:
+$4000 - $4003 - First pulse wave
+$4004 - $4007 - Second pulse wave
+$4008 - $400B - Triangle wave
+$400C - $400F - Noise
+$4010 - $4013 - Delta moderation channel (DMC)
+$4015 - Enable DMC
 
 ## Controllers 
 The game console's controller is built with ease in mind, featuring a rectangular design with a four button layout, as well as a cross-shaped joypad replacing previous bulkier joysticks. The NES controllers were among the first of their kind for providing on board circuitry [1]. This allowed a system that could expand to the use of 4 controllers and other devices such as the various other devices such as the 'NES Zapper', ' Power Glove' and 'NES Advantage'. 
@@ -33,3 +39,4 @@ The NES game cartridges could be expanded to a total of 1MB of ROM by using memo
 * [4] http://nesdev.com/NESTechFAQ.htm
 * [5] https://en.wikipedia.org/wiki/CIC_(Nintendo)
 * [6] http://problemkaputt.de/everynes.htm#pictureprocessingunitppu
+* [7] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
