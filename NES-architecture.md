@@ -18,12 +18,20 @@ The PPU (Picture Processing Unit) is a co-processor that sits alongside the 6502
 The Lockout chip is installed in the NES so that only cartridges with the appropriate chip are allowed to run on the system, more on the [[Lockout Chip]].
 
 ## Sound
-The NES had an APU (Audio Processing Unit) on the CPU for generating sounds within the game. The APU has five channels. Below are the channels and their associated addresses:
+The NES had an APU (Audio Processing Unit) on the CPU for generating sounds within the game. The APU has five channels. Below are the channels and their associated addresses[[7]](https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/):
+
 $4000 - $4003 - First pulse wave
+
 $4004 - $4007 - Second pulse wave
+
 $4008 - $400B - Triangle wave
+
 $400C - $400F - Noise
+
 $4010 - $4013 - Delta moderation channel (DMC)
+
+
+
 $4015 - Enable DMC
 
 ## Controllers 
