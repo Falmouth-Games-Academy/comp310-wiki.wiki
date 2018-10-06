@@ -39,6 +39,13 @@ e.g assigning an attribute value of `#%01000001` will flip the sprite horizontal
 
 Byte 3 is the X position of the left side of the sprite.
 
+## Sprite Layering
+Due to the graphics and colour palette limitations, it's hard to have large images with lots of colour on the NES. Sprite layering is a technique used to create colourful large sprites, even with the limitations of the NES [[5]]. Sprite layering makes it possible to have motion, animation and colour depth to an otherwise still image with no motion. 
+![Little Medusa cutscene](https://cdn.shopify.com/s/files/1/1494/4102/files/1_043fc5ca-e05f-48fd-b646-bad48972ba83_large.png?v=1517369583)
+[Little Medusa Screenshot [5]]
+![Little Medusa cutscene2](https://cdn.shopify.com/s/files/1/1494/4102/files/2_b5c7ba38-9f42-4b03-9f53-fd80bae9905a_large.png?v=1517369605)
+![Little Medusa cutscene2](https://cdn.shopify.com/s/files/1/1494/4102/files/3_2acff914-dfe5-428e-adf2-d4f98b59ffa6_large.png?v=1517369611)
+[Little Medusa Screenshot split [5]]
 
 ## References
 
@@ -49,3 +56,5 @@ Byte 3 is the X position of the left side of the sprite.
 * [3] http://forums.nesdev.com/viewtopic.php?f=9&t=11041
 
 * [4] https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099
+
+* [5] https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes
