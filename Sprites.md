@@ -5,7 +5,7 @@ When several smaller images are combined into a single bitmap to save memory, th
 
 
 ## What is a sprite?
-The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 sprites 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.[2]
+A sprite in the NES refers to an 8x8 tile. To get a 8x16 involves inputting two 8x8 tile addresses together, and the PPU should render both tiles side by side The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 or 64 8x16 sprites. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.[2]
 
 ## PPU OAM 
 
@@ -58,11 +58,8 @@ Above shows a cutscene from Little Medusa that uses sprite layering to improve t
 ## References
 
 * [1] https://wiki.nesdev.com/w/index.php/Sprite_size
-
 * [2] https://wiki.nesdev.com/w/index.php/PPU_OAM
-
 * [3] http://forums.nesdev.com/viewtopic.php?f=9&t=11041
-
 * [4] https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099
-
 * [5] https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes
+* [6] http://nesdev.com/NESDoc.pdf
