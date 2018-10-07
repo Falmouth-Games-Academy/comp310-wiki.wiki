@@ -26,6 +26,9 @@ To learn more about the stack and how it works see [[Stack]].
 
 ![Imgur](https://i.imgur.com/VnVUzGP.png)[[3]](http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg)
 
+## Bonus Content
+
+While the 6502 had few registers compared with similar CPUs at that time. It contained instruction sets for an addressing mode called "zero page". This mode could "reference the first 256 words ($0000 - $00FF) in memory"[4]. Developers could consider these slots like registers as the opcodes required less program memory and fewer CPU cycles.[4]
 ## References
 
 [1] http://www.obelisk.me.uk/6502/registers.html
@@ -33,3 +36,5 @@ To learn more about the stack and how it works see [[Stack]].
 [2] http://codebase64.org/doku.php?id=base:6502_registers
 
 [3]http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg
+
+[4]https://spectrum.ieee.org/tech-history/silicon-revolution/chip-hall-of-fame-mos-technology-6502-microprocessor
