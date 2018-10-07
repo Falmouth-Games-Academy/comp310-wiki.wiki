@@ -1,6 +1,6 @@
 The 6502 architecture has no multiplication instruction, so when the multiplication is required, an explicit method must be performed.
 
-The simplest method to multiply two positive integers, and easiest to understand, is to loop through an addition function.
+The simplest method to multiply two positive integers, and easiest to understand, is to repeat an addition function.
 
 In pseudo code:
 
@@ -44,9 +44,19 @@ However, there are workarounds which we will come to in a moment.
 
 Bit shifting in the assembly language can be done by using any of four instructions.
 
-ROR - 
+**ROL** - Rotate Left. Moves each of the bits one place to the left. The newly empty bit 0 is filled with the current value of the carry flag, and the old bit 7 becomes the new carry flag value.
 
-ROL ASL LSR
+**ROR** - Rotate Right. Moves each of the bits one place to the right. The newly empty bit 7 is filled with the current value of the carry flag, and the old bit 0 becomes the new carry flag value.
+
+**ASL** - Arithmetic Shift Left. The same as ROL except that bit 0 is given a value of 0.
+
+**LSR** - Logical Shift Right. The same as ROR except that bit 0 is given a value of 0.
+
+When using bit shifting to quickly multiply or divide an 8 bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit are unknown without a further instruction or knowledge of the context.
+
+### 16 bit values
+
+
 
 
 
