@@ -7,8 +7,9 @@ The value of a fixed-point is similar to an integer that is scaled based on an i
 For addition and subtraction the radix point stays where it started so we can treat it them like integers. However for multiplication we have to move the radix point left by the number of fraction bits, we also have to normalize the result afterwards by shifting the result right by the number of fraction bits. 
 
 ![Fixed-point arithmetic](https://image.slidesharecdn.com/fixed-point-150119024020-conversion-gate02/95/fixedpoint-arithmetic-3-638.jpg?cb=1421635308)
-
+[Figure 2](https://www.slideshare.net/dabler/fixed-point)
 
 ## References
 * [1] [Fixed-point arithmetic Wikipedia](https://en.wikipedia.org/wiki/Fixed-point_arithmetic)
 * [2] [Fixed Point Maths lecture slides](https://webpages.uncc.edu/~jmconrad/ECGR6185-2007-01/notes/UNCC-IESLecture23%20-%20Fixed%20Point%20Math.pdf)
+* [3](https://www.slideshare.net/dabler/fixed-point)
