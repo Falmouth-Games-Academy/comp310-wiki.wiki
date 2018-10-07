@@ -20,19 +20,17 @@ The Lockout chip is installed in the NES so that only cartridges with the approp
 ## Sound
 The NES had an APU (Audio Processing Unit) on the CPU for generating sounds within the game. The APU has five channels. Below are the channels and their associated addresses[[7]](https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/):
 
-$4000 - $4003 - First pulse wave
+1. ```$4000``` - ```$4003``` - First pulse wave
+2. ```$4004``` - ```$4007``` - Second pulse wave
+3. ```$4008``` - ```$400B``` - Triangle wave
+4. ```$400C``` - ```$400F``` - Noise
+5. ```$4010``` - ```$4013``` - Delta moderation channel (DMC)
 
-$4004 - $4007 - Second pulse wave
+```$4015``` - Enable DMC
 
-$4008 - $400B - Triangle wave
+The difference between the DMC and the other channels is that the pulse, triangle and noise just play waves. The DMC plays samples[[8]](http://www.slack.net/~ant/nes-emu/apu_ref.txt).
+### Pulse Waves
 
-$400C - $400F - Noise
-
-$4010 - $4013 - Delta moderation channel (DMC)
-
-
-
-$4015 - Enable DMC
 
 ## Controllers 
 The game console's controller is built with ease in mind, featuring a rectangular design with a four button layout, as well as a cross-shaped joypad replacing previous bulkier joysticks. The NES controllers were among the first of their kind for providing on board circuitry [1]. This allowed a system that could expand to the use of 4 controllers and other devices such as the various other devices such as the 'NES Zapper', ' Power Glove' and 'NES Advantage'. 
