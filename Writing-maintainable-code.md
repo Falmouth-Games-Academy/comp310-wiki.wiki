@@ -35,7 +35,7 @@ MacrosName_DoSomething .macro
     ; Do something here
     .endm
 ```
-But the real power of macros is the ability to pass in parameters. Up to nine parameters can be passed in by reference by comma seperating the values after the macro call, and referred to within the macro by a `\` symbol followed by the 1 based count position of that value within the arguements list.
+But the real power of macros is the ability to pass in parameters. Up to nine parameters can be passed in by reference by comma seperating the values after the macro call, and referred to within the macro by a `\` symbol followed by the 1 based count position of that value within the arguments list.
 
 For example
 ```
