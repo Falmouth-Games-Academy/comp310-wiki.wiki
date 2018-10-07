@@ -11,9 +11,11 @@ For addition and subtraction the radix point stays where it started so we can tr
 
 [Figure 2](https://www.slideshare.net/dabler/fixed-point)
 
+Information loss is possible in fixed point arithmetic due to the possibility that the results can produce more bits than the operands. For example the result of multiplication can potentially have equal or more bits than the sum of the two operands. Therefore we have to perform rounding or truncation to balance the number of bits and operands. The choice of bits to keep is very important, however the most common and simple method used where the procedures use the same result format as the operands which effectively keeps the middle bits.
 
+Most computer programming languages don't include support for fixed-point math because for most applications floating point representations are both simpler and accurate enough to use.
 
 ## References
 * [1] [Fixed-point arithmetic Wikipedia](https://en.wikipedia.org/wiki/Fixed-point_arithmetic)
 * [2] [Fixed Point Maths lecture slides](https://webpages.uncc.edu/~jmconrad/ECGR6185-2007-01/notes/UNCC-IESLecture23%20-%20Fixed%20Point%20Math.pdf)
-* [3](https://www.slideshare.net/dabler/fixed-point)
+* [3] [Fixed-Point Slideshow](https://www.slideshare.net/dabler/fixed-point)
