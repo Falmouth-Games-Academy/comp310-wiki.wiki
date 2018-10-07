@@ -26,10 +26,24 @@ Unless the subroutine has been fallen into following a previous line of code, it
     JSR SubroutineName_DoSomething    ; If the subroutine has an RTS instruction, then it 
                                       ; will return to this line upon executing the RTS
 ```
+
+However, cleverly written code may require an internal jump to be truly optimum or fulfill a specific purpose, for instance a loop (to avoid an infinite loop a count should obviously be employed). These can be kept in a local scope by prefixing the subroutine declaration with a `.`
+```
+SubroutineName_DoSomethingTenTimes:
+    LDX #10          ; Load a value of 10 into the X register
+.LocalLoop:          ; Start of local subroutine
+    ; Do something here
+    SEC              ; Set the carry flag
+    DEX              ; Decrement the value in the X register
+    BNE .LocalLoop   ; If the value in the X register is not zero, branch
+                     ; to the start of the local subroutine
+    RTS              ; Return back to the location from which it was called
+
+```
 ### Macros
 Macros are similar to subroutines however, a macro allows for the repeated code to have small changes made. Acting similarly to a function which takes in arguments. This can be useful for performing tasks that need to change based on a variable or if you need to perform the same action multiple time like when moving a sprite.
 
-Macros are defined written in assembly in the following way.
+Macros are defined in assembly language in the following way.
 ```
 MacrosName_DoSomething .macro
     ; Do something here
