@@ -40,8 +40,9 @@ But the real power of macros is the ability to pass in parameters. Up to nine pa
 For example
 ```
 AddTogether .macro
-    LDX \1     ; Load the first parameter into the X register
-    LDA \2, X  ; Load the second parameter into the A register and add the X register's value
+    LDA \1     ; Load the first parameter into the A register
+    CLC        ; Clear the carry flag
+    ADC \2     ; Add the second parameter to the A register
     STA \3     ; Store the A register into the third parameter
     .endm
 
