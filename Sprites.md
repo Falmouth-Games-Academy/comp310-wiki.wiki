@@ -11,15 +11,15 @@ A sprite in the NES refers to an 8x8 tile. To get a 8x16 involves inputting two 
 
 OAM (Object Attribute Memory)is the internal memory within the PPU this contains a list that can display up to 64 sprites, each sprites information takes up 4 bytes. [3]
 
-## Byte 0
+### Byte 0
 
 Byte 0 is the Y position of the top sprite.
 
-## Byte 1
+### Byte 1
 
 Byte 1 is the Tile index number.
 
-## Byte 2
+### Byte 2
 
 Byte 2 is the attributes.
 
