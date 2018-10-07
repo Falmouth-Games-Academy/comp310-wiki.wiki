@@ -37,7 +37,7 @@ In the context of sprite information in the PPU OAM, the *attributes* byte holds
 
 e.g assigning an attribute value of `#%01000001` will flip the sprite horizontally, show the sprite in front of the background, and use the second (0 based count system) colour palette loaded.
 
-## Byte 3
+### Byte 3
 
 Byte 3 is the X position of the left side of the sprite.
 
