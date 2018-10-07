@@ -26,7 +26,7 @@ The NES had an APU (Audio Processing Unit) on the CPU for generating sounds with
 4. ```$400C``` - ```$400F``` - Noise
 5. ```$4010``` - ```$4013``` - Delta moderation channel (DMC)
 
-```$4015``` - Enable DMC
+```$4015``` - Enable channel
 
 The difference between the DMC and the other channels is that the pulse, triangle and noise just play waves. The DMC plays samples[[8]](http://www.slack.net/~ant/nes-emu/apu_ref.txt).
 ### Pulse Waves
