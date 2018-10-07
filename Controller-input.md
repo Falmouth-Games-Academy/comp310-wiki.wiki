@@ -57,7 +57,7 @@ BUTTON_DOWN	        = 1 << 2
 BUTTON_LEFT		= 1 << 1
 BUTTON_RIGHT		= 1 << 0
 ```
-Code from [3](https://wiki.nesdev.com/w/index.php/Controller_Reading)
+Code from [[3]](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
 Then buttons can be checked as follows;
 ```
@@ -67,7 +67,7 @@ beq notPressingAorB
 ;Handle Presses.
 notPressingAorB
 ```
-Code from [3](https://wiki.nesdev.com/w/index.php/Controller_Reading)
+Code from [[3]](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
 
 ## References
