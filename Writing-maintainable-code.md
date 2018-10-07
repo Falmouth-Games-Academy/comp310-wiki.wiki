@@ -8,7 +8,10 @@ Maintainable code should be easy to read, understand, change, change without bre
 Assembly language consists mainly of symbols, numbers and random letters which of course make it impossible to understand by anyone who is not an expert in assembly or didn't write the code themselves[[3]](http://www.sourceformat.com/coding-standard-asm-assembly.htm#HEADING1-405).
 
 ## Macros and Subroutines
-When programming assembly code, there will be times when lines of code are being repeated. One of the key ways of dealing with this repeated code is through the use of macros and subroutines. If the code you are running needs to have multiple calls that are the exact same you can use a subroutine which will does have a performance penalty in terms of processing but can save large amounts of program memory in the process. [[4]](http://wilsonminesco.com/StructureMacros/)
+When programming assembly code, there will be times when lines of code are being repeated. One of the key ways of dealing with this repeated code is through the use of macros and subroutines.
+
+### Subroutines
+If the code you are running needs to have multiple calls that are the exact same you can use a subroutine which will does have a performance penalty in terms of processing but can save large amounts of program memory in the process. [[4]](http://wilsonminesco.com/StructureMacros/)
 
 When including subroutines in your program, care should be taken to ensure that the subroutine will not be executed by the 'go to next line' nature of the assembly language. This can be easily achieved by placing the subroutine outside of the main body of code. For example after the non maskable interrupt (NMI) RTI instruction.
 
@@ -16,15 +19,34 @@ An example of a subroutine written in assembly language. Note the colon followin
 ```
 SubroutineName_DoSomething:
     ; Do something here
-    RTS       ; Return back to the point from which it was called
+    RTS       ; Return back to the location from which it was called
 ```
 Unless the subroutine has been fallen into following a previous line of code, it can be jumped to by using the JSR (Jump to Sub Routine) instruction.
 ```
     JSR SubroutineName_DoSomething    ; If the subroutine has an RTS instruction, then it 
                                       ; will return to this line upon executing the RTS
 ```
-
+### Macros
 Macros are similar to subroutines however, a macro allows for the repeated code to have small changes made. Acting similarly to a function which takes in arguments. This can be useful for performing tasks that need to change based on a variable or if you need to perform the same action multiple time like when moving a sprite.
+
+Macros are defined written in assembly in the following way.
+```
+MacrosName_DoSomething .macro
+    ; Do something here
+    .endm
+```
+But the real power of macros is the ability to pass in parameters. Up to nine parameters can be passed in by reference by comma seperating the values after the macro call, and referred to within the macro by a `\` symbol followed by the 1 based count position of that value within the arguements list.
+
+For example
+```
+AddTogether .macro
+    LDX \1     ; Load the first parameter into the X register
+    LDA \2, X  ; Load the second parameter into the A register and add the X register's value
+    STA \3     ; Store the A register into the third parameter
+    .endm
+
+    AddTogether #firstValue, #secondValue, resultMemAddress
+```  
 
 ## References
 * [1] http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software
