@@ -27,7 +27,8 @@ Unless the subroutine has been fallen into following a previous line of code, it
                                       ; will return to this line upon executing the RTS
 ```
 
-However, cleverly written code may require an internal jump to be truly optimum or fulfill a specific purpose, for instance a loop (to avoid an infinite loop a count should obviously be employed). These can be kept in a local scope by prefixing the subroutine declaration with a `.`
+However, cleverly written code may require an internal jump to be truly optimum or fulfill a specific purpose, for instance a loop (to avoid an infinite loop a count should obviously be employed). Branch instructions are used to either repeat or jump out of a loop. Furthermore, these can be kept in a local scope by prefixing the subroutine declaration with a `.`. This can aid with readability, avoiding having to adhere to some complex naming convention to avoid accidently looping between an obscure `LoopX:` placed elsewhere in the program.
+
 ```
 SubroutineName_DoSomethingTenTimes:
     LDX #10          ; Load a value of 10 into the X register
