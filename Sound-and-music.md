@@ -33,11 +33,11 @@ lda #%00000001
 sta $4015
 ```
 # Expansion Chips
-To expand on the frankly poor sound capabilities of the NES, some companies decided to include additional processors within their game carts, one such company was Jaleco, who included a "JF-13" board[7] in the cart of "Moero 6!! Shin Moero!! Pro Yakyuu" for the Japanese release, this board consisted of a host of different ROM chips and some additional decoders to extract, and play the 15 samples of VO that were taken from the on board ROM chips and decoded into the 6### and 7### banks. 
+To expand on the frankly poor sound capabilities of the NES, some companies decided to include additional processors within their game carts, one such company was Jaleco, who included a "JF-13" board[7] in the cart of "Moero 6!! Shin Moero!! Pro Yakyuu" for the Japanese release, this board consisted of a host of different ROM chips and some additional decoders to extract, and play the 15 samples of VO that were taken from the onboard ROM chips and decoded into the 6### and 7### banks. 
 
 ## NES APU
 
-The NES APU is the audio processing unit in the NES console that generate sound for NES games. It acts like a separate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate with the APU you have to write values to memory mapped registers [5].
+The NES APU is the audio processing unit in the NES console that generates sound for NES games. It acts as a separate processor, being on a 2A03 chip, and what differentiates a 2A03 chip to a 6502s. To communicate with the APU you have to write values to memory mapped registers [5].
 
 ![](https://safiire.github.io/images/NES-memory.png)
 [5]
@@ -114,7 +114,7 @@ Although the triangle wave channel doesn't offer any fading capability and is ei
 
 The triangle wave is able to imitate the sounds of kick drums while the noise channel is more tailored to percussion with a static sound [8] that can resemble various snares and cymbals. The second mode has a slightly more discernible pitch, but still sounds percussive, it can be described as "metallic" [8].
 
-The sample/delta modulation channel allows for bongo style and other percussion on NES tracks [8].
+The sample/delta modulation channel allows for bongo style and other percussions on NES tracks [8].
 
 # References
 
