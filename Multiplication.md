@@ -58,7 +58,7 @@ When using bit shifting to quickly multiply or divide an 8 bit value by 2, it is
 
 It follows that to multiply or divide quickly by *powers of two*, these instructions can be repeated
 ```
-; multiply by 8
+; Multiply by 8
     ASL VALUE    ; Multiply by 2
     ASL VALUE    ; Multiply by 2*2
     ASL VALUE    ; Multiply by 2*2*2
@@ -87,4 +87,15 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 
 [4] *Neil Parker* - Apple II [Multiplying and Dividing on the 6502](http://nparker.llx.com/a2/mult.html)
 
-[Nes Dev](https://wiki.nesdev.com/w/index.php/8-bit_Multiply)
+[5] *Nes Dev* - [8-bit Multiply](https://wiki.nesdev.com/w/index.php/8-bit_Multiply)
+
+[6] Dhillon, Harpreet Singh, and Abhijit Mitra. ["A reduced-bit multiplication algorithm for digital arithmetic."](https://pdfs.semanticscholar.org/6c8b/22a3bac68e94646f3f09f82ed4eda3d80bba.pdf) *International Journal of Computational and Mathematical Sciences* 2.2 (2008)
+
+[7] Ma, G-K., and Fred J. Taylor. ["Multiplier policies for digital signal processing."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=45968) *IEEE Assp Magazine 7.1* (1990): 6-20
+
+[8] Goldberg, David. ["What every computer scientist should know about floating-point arithmetic."](http://akira.ruc.dk/~keld/teaching/CAN_e14/Readings/Goldberg91.pdf) *ACM Computing Surveys (CSUR)* 23.1 (1991): 5-48
+
+[9] Booth, Andrew D. ["A signed binary multiplication technique."](http://web.ece.ucdavis.edu/~bbaas/281/papers/Booth.1951.pdf) *The Quarterly Journal of Mechanics and Applied Mathematics* 4.2 (1951): 236-240
+
+https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/document/4815685
+[10] 
