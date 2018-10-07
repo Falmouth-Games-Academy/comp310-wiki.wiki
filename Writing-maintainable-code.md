@@ -1,5 +1,5 @@
 ## Abstract
-Maintainable code is important as software changes so frequently we need to be able to re - write, update and change existing code[[1]](http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software).
+Maintainable code is important as software changes so frequently we need to be able to rewrite, update and change existing code[[1]](http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software).
 
 ## Introduction
 Maintainable code should be easy to read, understand, change, change without breaking too much and if it does break it shouldn't be too hard to find to debug[[2]](https://software.ac.uk/resources/guides/developing-maintainable-software).
@@ -11,9 +11,9 @@ Assembly language consists mainly of symbols, numbers and random letters which o
 When programming assembly code, there will be times when lines of code are being repeated. One of the key ways of dealing with this repeated code is through the use of macros and subroutines.
 
 ### Subroutines
-If the code you are running needs to have multiple calls that are the exact same you can use a subroutine which will does have a performance penalty in terms of processing but can save large amounts of program memory in the process. [[4]](http://wilsonminesco.com/StructureMacros/)
+If the code you are running needs to have multiple calls that are the exact same you can use a subroutine which will have a performance penalty in terms of processing but can save large amounts of program memory in the process. [[4]](http://wilsonminesco.com/StructureMacros/) Jump statements such as subroutine calls are bad for optimisation because they're another instruction to be processed. It is up to the developer to deem whether the drop in performance is worth making ones code more maintainable.
 
-When including subroutines in your program, care should be taken to ensure that the subroutine will not be executed by the 'go to next line' nature of the assembly language. This can be easily achieved by placing the subroutine outside of the main body of code. For example after the non maskable interrupt (NMI) RTI instruction.
+When including subroutines in your program, care should be taken to ensure that the subroutine will not be executed by the 'go to next line' nature of the assembly language. This can be easily achieved by placing the subroutine outside of the main body of code. For example after the non-maskable interrupt (NMI) RTI instruction.
 
 An example of a subroutine written in assembly language. Note the colon following the subroutine's name. This tells the program that it can jump to this line
 ```
@@ -35,7 +35,7 @@ MacrosName_DoSomething .macro
     ; Do something here
     .endm
 ```
-But the real power of macros is the ability to pass in parameters. Up to nine parameters can be passed in by reference by comma seperating the values after the macro call, and referred to within the macro by a `\` symbol followed by the 1 based count position of that value within the arguments list.
+But the real power of macros is the ability to pass in parameters. Up to nine parameters can be passed in by reference by comma seperating the values after the macro call and referred to within the macro by a `\` symbol followed by the 1 based count position of that value within the arguments list.
 
 For example
 ```
