@@ -1,11 +1,11 @@
 ## Introduction
 
-In computer graphics, a sprite is a two dimensional bitmap that is meshed into a larger scene.[4]
-When several smaller images are combined into a single bitmap to save memory, the overall image is called a spritesheet.
+In computer graphics, a sprite is a two-dimensional bitmap that is meshed into a larger scene.[4]
+When several smaller images are combined into a single bitmap to save memory, the overall image is called a sprite sheet.
 
 
 ## What is a sprite?
-A sprite in the NES refers to an 8x8 tile. To get a 8x16 involves inputting two 8x8 tile addresses together, and the PPU should render both tiles side by side[[6]](http://nesdev.com/NESDoc.pdf). These 8x8 tiles are pieced together to create the environment and characters in the game. If the game involves moving sprites it is important to remember they are not joined and each 8x8/ 8x16 sprite must be coded to move individually, otherwise you may find a characters arm or head fly off. The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 or 64 8x16 sprites. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid[2].  
+A sprite in the NES refers to an 8x8 tile. To get an 8x16 involves inputting two 8x8 tile addresses together, and the PPU should render both tiles side by side[[6]](http://nesdev.com/NESDoc.pdf). These 8x8 tiles are pieced together to create the environment and characters in the game. If the game involves moving sprites it is important to remember they are not joined and each 8x8/ 8x16 sprite must be coded to move individually otherwise, you may find a characters arm or head fly off. The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 or 64 8x16 sprites. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid[2].  
 
 ## PPU OAM 
 
@@ -46,7 +46,7 @@ Due to the graphics and colour palette limitations, it's hard to have large imag
 Above shows a cutscene from Little Medusa that uses sprite layering to improve the scene. The face, hair and water are rendered on a separate sprite layer to the rest of the body. Firstly this makes the face stand out more since it uses a different colour palette, and secondly the water flickers each frame to create a translucent effect. 
 
 ## Sprite Restrictions
-As mentioned previously there is a maximum on the the number of sprites allowed on screen at a time. There is also a maximum of 8 sprites drawn on each line.
+As mentioned previously there is a maximum number of sprites allowed on screen at a time. There is also a maximum of 8 sprites drawn on each line.
 
 ## References
 
