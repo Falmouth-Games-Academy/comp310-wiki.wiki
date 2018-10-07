@@ -41,7 +41,28 @@ ReadADone:        ; handling this button is done
 
 As shown in the code to access the bit related to the 'A' button #%00000001 is used. This only checks the last bit that is stored in the byte relating to the controller. If instead the 'start' button was required then it would be #%00001000
 
+****Button Flags****
+
 To make programming easier it can be a good idea to define buttons as a series of flags
+
+```
+BUTTON_A		= 1 << 7
+BUTTON_B		= 1 << 6
+BUTTON_SELECT	        = 1 << 5
+BUTTON_START		= 1 << 4
+BUTTON_UP		= 1 << 3
+BUTTON_DOWN	        = 1 << 2
+BUTTON_LEFT		= 1 << 1
+BUTTON_RIGHT		= 1 << 0
+```
+Then buttons can be checked as follows;
+```
+LDA buttons
+and #BUTTON_A | BUTTON_B
+beq notPressingAorB
+;Handle Presses.
+notPressingAorB
+```
 
 ## References
 
