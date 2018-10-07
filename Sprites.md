@@ -5,23 +5,15 @@ When several smaller images are combined into a single bitmap to save memory, th
 
 
 ## What is a sprite?
-A sprite in the NES refers to an 8x8 tile. To get a 8x16 involves inputting two 8x8 tile addresses together, and the PPU should render both tiles side by side. The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 or 64 8x16 sprites. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.[2]
+A sprite in the NES refers to an 8x8 tile. To get a 8x16 involves inputting two 8x8 tile addresses together, and the PPU should render both tiles side by side[[6]](http://nesdev.com/NESDoc.pdf). The NES(Nintendo Entertainment System) PPU(Picture Processing Unit) supports 64 8x8 or 64 8x16 sprites. 8x16 sprites cover a larger area of the screen. The advantage of using 8x16 sprites is that it takes less CPU time.[1] The sprites can do this because they can be a part of both pattern tables so they can be rendered as a part of the background or as sprites. Such as in _Super Mario Bros. 2_ where the sprites switch from being background objects to sprites so that they can leave the tile grid.[2]
 
 ## PPU OAM 
 
 OAM (Object Attribute Memory)is the internal memory within the PPU this contains a list that can display up to 64 sprites, each sprites information takes up 4 bytes. [3]
 
-### Byte 0
-
-Byte 0 is the Y position of the top sprite.
-
-### Byte 1
-
-Byte 1 is the Tile index number.
-
-### Byte 2
-
-Byte 2 is the attributes.
+* Byte 0 is the Y position of the top sprite.
+* Byte 1 is the Tile index number.
+* Byte 2 is the attributes.
 
 In the context of sprite information in the PPU OAM, the *attributes* byte holds information on how that sprite will be displayed on screen. When written in binary, some bits of the 8-bit value correspond to values or transformations upon the appearance of the sprite.
 ```
@@ -37,9 +29,7 @@ In the context of sprite information in the PPU OAM, the *attributes* byte holds
 
 e.g assigning an attribute value of `#%01000001` will flip the sprite horizontally, show the sprite in front of the background, and use the second (0 based count system) colour palette loaded.
 
-### Byte 3
-
-Byte 3 is the X position of the left side of the sprite.
+* Byte 3 is the X position of the left side of the sprite.
 
 ## Sprite Layering
 Due to the graphics and colour palette limitations, it's hard to have large images with lots of colour on the NES. Sprite layering is a technique used to create colourful large sprites, even with the limitations of the NES [[5]](https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes). Sprite layering makes it possible to have motion, animation and colour depth to an otherwise still image with no motion.
