@@ -6,7 +6,6 @@ The value of a fixed-point is similar to an integer that is scaled based on an i
 
 For addition and subtraction the radix point stays where it started so we can treat it them like integers. However for multiplication we have to move the radix point left by the number of fraction bits, we also have to normalize the result afterwards by shifting the result right by the number of fraction bits. 
 
-![Addition and Subtraction](https://upload.wikimedia.org/wikipedia/commons/6/6a/Kim-1-computer.jpg)
 
 ## References
 * [1] [Fixed-point arithmetic Wikipedia](https://en.wikipedia.org/wiki/Fixed-point_arithmetic)
