@@ -57,6 +57,8 @@ BUTTON_DOWN	        = 1 << 2
 BUTTON_LEFT		= 1 << 1
 BUTTON_RIGHT		= 1 << 0
 ```
+Code from [link](https://wiki.nesdev.com/w/index.php/Controller_Reading)
+
 Then buttons can be checked as follows;
 ```
 LDA buttons
@@ -65,6 +67,8 @@ beq notPressingAorB
 ;Handle Presses.
 notPressingAorB
 ```
+Code from [link](https://wiki.nesdev.com/w/index.php/Controller_Reading)
+
 
 ## References
 
