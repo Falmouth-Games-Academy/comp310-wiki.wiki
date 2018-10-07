@@ -48,3 +48,4 @@ The NES game cartridges could be expanded to a total of 1MB of ROM by using memo
 * [5] https://en.wikipedia.org/wiki/CIC_(Nintendo)
 * [6] http://problemkaputt.de/everynes.htm#pictureprocessingunitppu
 * [7] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
+* [8] http://www.slack.net/~ant/nes-emu/apu_ref.txt
