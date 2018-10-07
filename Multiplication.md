@@ -1,6 +1,6 @@
 The 6502 architecture has no multiplication instruction, so when the multiplication is required, an explicit method must be performed.
 
-The simplest method to multiply two positive integers, and easiest to understand, is to repeat an addition function.
+The simplest method to multiply two positive integers, and the easiest to understand, is to repeat an addition function.
 
 In pseudo code:
 
@@ -17,7 +17,7 @@ Or in assembly language:
 ```
 ; Multiply positive integers m and n
     LDA #0        ; Start with a zero value in the accumulator register
-    LDX #m        ; Load into the X register the amount of times to loop
+    LDX #m        ; Load into the X register the number of times to loop
     CLC           ; Ensure the carry flag is clear to ensure that an additional
                   ; increment isn't performed [1]
 Loop:
@@ -31,7 +31,7 @@ In the context of 6502 game development, taking advantage of the addition instru
 
 ## Bit shifting
 
-By taking the binary representation of a number and shifting the bits to the left or to the right, The binary representation of either the multiple or division of two can be quickly found. With the 6502 this is limited by the 8 bit memory limitation, giving an upper value of 255. this means that in a single bit shift instruction, the maximum number that can be multiplied by 2 is 127.
+By taking the binary representation of a number and shifting the bits to the left or to the right, The binary representation of either the multiple or division of two can be quickly found. With the 6502 this is limited by the 8-bit memory limitation, giving an upper value of 255. this means that in a single bit shift instruction, the maximum number that can be multiplied by 2 is 127.
 In terms of division, the nature of a binary number representing integers dictates that an odd number being bit shifted right will result in only the whole number portion of the required result, the rightmost bit being thrown away as shown by reading the below example bottom to top. A value of 254 will return the same binary result as 255 were they to be bit shifted right.
 ```
 01111111    = 127
@@ -54,7 +54,7 @@ Bit shifting in the assembly language can be done by using any of four instructi
 
 [2] [3]
 
-When using bit shifting to quickly multiply or divide an 8 bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit are unknown without a further instruction or knowledge of the context.
+When using bit shifting to quickly multiply or divide an 8-bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit are unknown without a further instruction or knowledge of the context.
 
 It follows that to multiply or divide quickly by *powers of two*, these instructions can be repeated
 ```
