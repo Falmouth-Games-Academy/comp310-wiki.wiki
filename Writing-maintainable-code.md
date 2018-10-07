@@ -20,8 +20,8 @@ SubroutineName_DoSomething:
 ```
 Unless the subroutine has been fallen into following a previous line of code, it can be jumped to by using the JSR (Jump to Sub Routine) instruction.
 ```
-    JSR SubroutineName_DoSomething    ; If the subroutine has an RTS instruction, then it will return 
-                                      ; to this line upon executing the RTS
+    JSR SubroutineName_DoSomething    ; If the subroutine has an RTS instruction, then it 
+                                      ; will return to this line upon executing the RTS
 ```
 
 Macros are similar to subroutines however, a macro allows for the repeated code to have small changes made. Acting similarly to a function which takes in arguments. This can be useful for performing tasks that need to change based on a variable or if you need to perform the same action multiple time like when moving a sprite.
