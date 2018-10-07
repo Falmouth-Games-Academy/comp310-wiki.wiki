@@ -1,7 +1,10 @@
 (To be completed)
 
 ## Introduction
-The NES (Nintendo Entertainment System) was released in North America in 1985 and Europe during 1986/1987. The NES was initially released in Japan in 1983 but was known as the 'Family Computer' which was also known as the 'Famicom' from its release date in 1983. Developers had to have a deep understanding of the electronics in order to get even the simplest program working. They were pushing the very limits of what could be done and were driving custom electronics to push only a few thousand pixels to the screen [1]. The NES consists of 3 main parts, the central processing unit (CPU), the picture processing unit (PPU), and the checking integrated circuit (CIC) [2]. There is also an audio processing unit (APU) contained as a sound chip within the CPU [3].
+The NES (Nintendo Entertainment System) was released in North America in 1985 and Europe during 1986/1987. The NES was initially released in Japan in 1983 but was known as the 'Family Computer' which was also known as the 'Famicom' from its release date in 1983. By the end of 1987 Nintendo controlled somewhere between 86% to 93% of the market. By the time Seg had sold 100,000 Master Systems, Nintendo had already sold more than 2 million NES units [10].
+
+
+Developers had to have a deep understanding of the electronics in order to get even the simplest program working. They were pushing the very limits of what could be done and were driving custom electronics to push only a few thousand pixels to the screen [1]. The NES consists of 3 main parts, the central processing unit (CPU), the picture processing unit (PPU), and the checking integrated circuit (CIC) [2]. There is also an audio processing unit (APU) contained as a sound chip within the CPU [3].
 
 ## Architecture Diagram [3]
 This diagram shows the components of the NES and its cartridges.
@@ -67,3 +70,4 @@ The NES game cartridges could be expanded to a total of 1MB of ROM by using memo
 * [7] https://safiire.github.io/blog/2015/03/29/creating-sound-on-the-nes/
 * [8] http://www.slack.net/~ant/nes-emu/apu_ref.txt
 * [9] https://wiki.nesdev.com/w/index.php/APU_period_table
+* [10] Kent, Steven L. *The Ultimate History of Video Games: from Pong to Pokemon and beyond... the story behind the craze that touched our lives and changed the world.* [Three Rivers Press](https://books.google.co.uk/books?hl=en&lr=&id=PTrcTeAqeaEC&oi=fnd&pg=PT9&dq=The+Ultimate+History+of+Video+Games&ots=anEv-53Sfa&sig=w00gnyMOIZgF4MMC7kuEsR73pls#v=onepage&q=The%20Ultimate%20History%20of%20Video%20Games&f=false), 2010: page 360
