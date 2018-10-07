@@ -19,7 +19,11 @@ To learn more about the stack and how it works see [[Stack]].
 
 
 
+## X ~ Index Register(X)
 
+## Y ~ Index Register(Y)
+
+## A ~ Accumulator
 
 
 ## Image Of where the registers are Located (Edited)
