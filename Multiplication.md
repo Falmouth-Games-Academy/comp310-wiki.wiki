@@ -77,6 +77,12 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 
 ---
 
+## Binary multiplication methods
+
+#### Look up table
+
+#### Crazy methods
+
 ## References
 
 [1] *Andrew John Jacobs* - Obelisk personal web page [algorithms](http://www.obelisk.me.uk/6502/algorithms.html)
