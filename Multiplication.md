@@ -42,7 +42,11 @@ However, there are workarounds which we will come to in a moment.
 
 ### 6502 instructions
 
-ROR ROL ASL
+Bit shifting in the assembly language can be done by using any of four instructions.
+
+ROR - 
+
+ROL ASL LSR
 
 
 
