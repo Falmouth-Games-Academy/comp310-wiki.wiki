@@ -57,7 +57,7 @@ BUTTON_DOWN	        = 1 << 2
 BUTTON_LEFT		= 1 << 1
 BUTTON_RIGHT		= 1 << 0
 ```
-Code from [link](https://wiki.nesdev.com/w/index.php/Controller_Reading)
+Code from [3](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
 Then buttons can be checked as follows;
 ```
@@ -67,7 +67,7 @@ beq notPressingAorB
 ;Handle Presses.
 notPressingAorB
 ```
-Code from [link](https://wiki.nesdev.com/w/index.php/Controller_Reading)
+Code from [3](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
 
 ## References
@@ -75,3 +75,4 @@ Code from [link](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 [1] https://en.wikipedia.org/wiki/Nintendo_Entertainment_System
 
 [2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
+[3]https://wiki.nesdev.com/w/index.php/Controller_Reading
