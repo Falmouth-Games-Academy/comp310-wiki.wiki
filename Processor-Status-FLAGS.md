@@ -22,4 +22,4 @@ NVss DIZC
 [Figure 1](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
 
 ## References
-* [1] [CPU Status Flags Behavior(https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
+* [1] [CPU Status Flags Behavior](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
