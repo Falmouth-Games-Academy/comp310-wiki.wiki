@@ -56,6 +56,15 @@ Bit shifting in the assembly language can be done by using any of four instructi
 
 When using bit shifting to quickly multiply or divide an 8 bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit are unknown without a further instruction or knowledge of the context.
 
+It follows that to multiply or divide quickly by *powers of two*, these instructions can be repeated
+```
+; multiply by 8
+    ASL VALUE    ; Multiply by 2
+    ASL VALUE    ; Multiply by 2*2
+    ASL VALUE    ; Multiply by 2*2*2
+```
+[4]
+
 ### 16 bit values
 
 
