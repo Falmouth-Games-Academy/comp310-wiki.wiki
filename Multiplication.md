@@ -97,5 +97,12 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 
 [9] Booth, Andrew D. ["A signed binary multiplication technique."](http://web.ece.ucdavis.edu/~bbaas/281/papers/Booth.1951.pdf) *The Quarterly Journal of Mechanics and Applied Mathematics* 4.2 (1951): 236-240
 
-https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/document/4815685
-[10] 
+[10] Tiwari, Honey Durga, et al. ["Multiplier design based on ancient Indian Vedic Mathematics."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/document/4815685) *SoC Design Conference, 2008. ISOCC'08. International.* Vol. 2. IEEE, 2008
+
+[11] Kumar, G. Ganesh, and V. Charishma. ["Design of high speed vedic multiplier using vedic mathematics techniques."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.307.6637&rep=rep1&type=pdf) *International Journal of Scientific and Research Publications* 2.3 (2012): 1
+
+[12] Chen, Tien Chi. ["A binary multiplication scheme based on squaring."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=1671918) *IEEE Transactions on Computers* 100.6 (1971): 678-680
+
+[13] Seidel, P-M., Lee D. McFearin, and David W. Matula. ["Binary multiplication radix-32 and radix-256."](http://www.acsel-lab.com/arithmetic/arith15/papers/ARITH15_Seidel.pdf) *Computer Arithmetic*, 2001. Proceedings. 15th IEEE Symposium on. IEEE, 2001.
+
+[14] Majithia, Jayanti C., and Reuven Kitai. ["An iterative array for multiplication of signed binary numbers."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=1671809) *IEEE Transactions on Computers* 2 (1971): 214-216.
