@@ -80,7 +80,7 @@ The pulse wave channels have four different duty cycles: 12.5%, 25%, 50% and 75%
 $4008 - $400B Triangle
 `
 
-Generates a 4-bit triangle wave output. The waveform loops through in succession which counts down from 15 to 0, and then back up again 0 to 15.The lookup table for the waveform sequencer has 32 entries [6].
+Generates a 4-bit triangle wave output. The waveform loops through in succession which counts down from 15 to 0, and then back up again 0 to 15. The lookup table for the waveform sequencer has 32 entries [6].
 
 ### Noise Channel
 
@@ -88,7 +88,7 @@ Generates a 4-bit triangle wave output. The waveform loops through in succession
 $400C - $400F Noise
 `
 
-Creates a psuedo-random noise at 16 different frequencies [6]. These frequencies can be used on two different modes, which gives 32 separate sounds [8].
+Creates a pseudo-random noise at 16 different frequencies [6]. These frequencies can be used on two different modes, which gives 32 separate sounds [8].
 
 ### Delta Modulation Channel
 
