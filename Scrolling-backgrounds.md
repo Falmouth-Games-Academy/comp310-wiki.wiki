@@ -1,6 +1,6 @@
-# PPU Scrollinng
+# PPU Scrolling
 
-Before reading up on scrolling backgrounds one should first become familar with how backgrounds work using the Picture Processing Unit here [[Backgrounds]]. PPU scrolling is the method of moving the displayed portion of the screen in order to display a much larger area than the standard 256x240 pixel screen. If you look at games like Super Mario Bros and similar platformer games you can see they are many screens wide. 
+Before reading up on scrolling backgrounds one should first become familiar with how backgrounds work using the Picture Processing Unit here [[Backgrounds]]. PPU scrolling is the method of moving the displayed portion of the screen in order to display a much larger area than the standard 256x240 pixel screen. If you look at games like Super Mario Bros and similar platformer games you can see they are many screens wide. 
 
 ## Coarse X Increment for Wrapping around
 
