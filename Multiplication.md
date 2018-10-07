@@ -52,6 +52,8 @@ Bit shifting in the assembly language can be done by using any of four instructi
 
 **LSR** - Logical Shift Right. The same as ROR except that bit 0 is given a value of 0.
 
+[2] [3]
+
 When using bit shifting to quickly multiply or divide an 8 bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit are unknown without a further instruction or knowledge of the context.
 
 ### 16 bit values
@@ -70,6 +72,10 @@ When using bit shifting to quickly multiply or divide an 8 bit value by 2, it is
 
 [1] *Andrew John Jacobs* - Obelisk personal web page [algorithms](http://www.obelisk.me.uk/6502/algorithms.html)
 
-[Neil Parker](http://nparker.llx.com/a2/mult.html)
+[2] *Andrew John Jacobs* - Obelisk personal web page [instruction reference](http://www.obelisk.me.uk/6502/reference.html)
+
+[3] *Neil Parker* - Apple II [The 6502 Instruction Set Decoded](http://nparker.llx.com/a2/opcodes.html)
+
+[4] *Neil Parker* - Apple II [Multiplying and Dividing on the 6502](http://nparker.llx.com/a2/mult.html)
 
 [Nes Dev](https://wiki.nesdev.com/w/index.php/8-bit_Multiply)
