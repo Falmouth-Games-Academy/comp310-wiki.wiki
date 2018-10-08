@@ -5,7 +5,7 @@ The backgrounds of a NES game are made up of 4 different components that are all
 On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm) this makes it harder as you are very limited with what you can do for colours.
 
 ## Nametable
-The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables)
+The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables). You use the 8x8 pixel tiles to make up the nametables, this means the resolution is 256x240 pixels.
 
 ## References
 
