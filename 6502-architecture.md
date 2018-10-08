@@ -26,9 +26,11 @@ Figure 2 shows the input/ output pins of the 6502 microprocessor.
 Figure 3 is a basic diagram of the 6502 architecture.
 
 ## The Arithmetic Logic Unit
-The Arithmetic Logic Unit (ALU) is the most important part of the 6502 chip, it is the heart of the CPU. Every time a calculation or logical operation is performed, the ALU where it is processed. The ALU can only perform addition and subtraction operations, however [[Multiplication]] and division is possible using different methods. The ALU has two 8 bit input registers (A and B) and one Output register    
+The Arithmetic Logic Unit (ALU) is the most important part of the 6502 chip, it is the heart of the CPU. Every time a calculation or logical operation is performed, the ALU where it is processed. The ALU can only perform addition and subtraction operations, however [[Multiplication]] and division is possible using different methods. The ALU has two 8 bit input registers (A and B) and one output register    
 
-[_Figure 4_ [12]](https://twitalu.files.wordpress.com/2013/06/alu-top-level-overview-2.png?w=625&h=359)
+![6502 ALU diagram](https://twitalu.files.wordpress.com/2013/06/alu-top-level-overview-2.png?w=625&h=359)
+
+[_Figure 4_ [12]](https://twitalu.wordpress.com/2013/06/25/introductions-and-the-6502-alu/)
 
 ## References
 * [1]https://research.swtch.com/6502
