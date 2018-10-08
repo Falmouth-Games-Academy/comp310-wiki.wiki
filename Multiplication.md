@@ -76,13 +76,17 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 255 max of an 8 bit number?
 
 ---
-large numbers can be multiplied with a *Vedic Sutra* (Vedic is derived from the word *veda* which means the store-house of all knowledge).
 
-This can be shown for a decimal system as:
+## Vedic multiplication methods
+
+*Vedic* mathematics (Vedic is derived from the word *veda* which means the store-house of all knowledge) offer low power and high speed algorithms that deal with various branches of mathematics. This ancient Indian system of mathematics is based on 16 Vedic *Sutras*. Examples of multiplication methods include the *Urdhva Tiryakbhyam Sutra* and *Nikhilam Sutra*.
+
+
+The Urdhva Tiryakbhyam Sutra can be shown for a decimal system as:
 
 ![Urdhva Tiryakbhyam Sutra](https://www.ijser.org/paper/Design-of-Square-and-Multiply-and-Accumulate-MAC-Unit/Image_001.gif)
 
-A binary system:
+And a binary system as:
 ```
 ; For multiplying two 4-bit binary numbers
 ; a3 a2 a1 a0 and b3 b2 b1 b0
@@ -102,11 +106,13 @@ This is shown visually as:
 
 ![Line diagram for multiplication of two 4-bit numbers](http://www.rroij.com/articles-images/IJAREEIE-252-g003.gif)
 
+[10]
+
+An alternative is the Nikhilam Sutra:
+
 ![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnU1eNRF_wpEwqpwYmRHWsWpb4VE-Ms3oWDkDxNdgGtHsRfLVRA)
 
 Multiplication using Nikhilam Sutra [6]
-
-## Binary multiplication methods
 
 Or optimised further by bit shifting the input binary numbers [6]
 
