@@ -38,7 +38,7 @@ In terms of division, the nature of a binary number representing integers dictat
 ///////
 11111110    = 254
 ```
-However, there are workarounds when working with 8-bit values that allow us to use the carry flag to link two 8-bit values together as a 16-bit representation (or more) which is covered in the **16-bit** section below.
+However, there are workarounds when working with 8-bit values that allow us to use the carry flag to link two 8-bit values together as a 16-bit representation (or more) which is covered in the **16-bit values** section below.
 
 ### 6502 instructions
 
@@ -65,7 +65,7 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 ```
 [4]
 
-### 16 bit values
+### 16-bit values
 
 When values larger than that which can be represented by a single byte are needed, two bytes can be used together to represent a 16-bit number. After performing a mathematical instruction upon the value in the low byte, the value in the carry flag should be added to the high byte to continue the 16-bit value representation.
 
