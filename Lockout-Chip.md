@@ -1,4 +1,4 @@
-The CIC/10NES is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2].
+The CIC/10NES is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2]. A side effect of this was that licensed games that had a build of dust/dirt or that were misaligned would not be able to communicate with the chip properly, hence causing the NES to restart [4].
 
 ## Getting Around the Protection
 ### Voltage Spikes
@@ -8,8 +8,13 @@ Another method of circumventing the CIC security measure was to have the game in
 ### Disabling the Chip
 Cutting pin #4 of the CIC chip on the side loading style NES and attaching it to ground (any of pins #11 - #15), supposedly disables the chip, allowing unlicensed games to run [2].
 
+![PinToRemove](https://www.thevintagegamers.com/wp-content/uploads/2013/06/NES10-300x225.jpg) 
+
+_NES10 chip. Red Highlight is where the pin to remove sits._
+
 ## References
 
 * [1] http://nesdev.com/NESTechFAQ.htm
 * [2] https://en.wikipedia.org/wiki/CIC_(Nintendo)
 * [3] https://taywee.github.io/NerdyNights/nerdynights/nesarchitecture.html
+* [4] https://www.thevintagegamers.com/2013/06/bypassing-the-nes10-lockout-chip-mod-tutorial/
