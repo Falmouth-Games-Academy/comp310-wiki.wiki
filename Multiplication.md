@@ -80,7 +80,7 @@ large numbers can be multiplied with a *Vedic Sutra* (Vedic is derived from the 
 
 This can be shown for a decimal system as:
 
-![Urdhva Tiryakbhyam Sutra](http://www.rroij.com/articles-images/IJIRCCE-1634-g001.gif)
+![Urdhva Tiryakbhyam Sutra](https://www.ijser.org/paper/Design-of-Square-and-Multiply-and-Accumulate-MAC-Unit/Image_001.gif)
 
 A binary system:
 ```
@@ -100,9 +100,9 @@ c6 r6 = c5 + a3 b3                          ; 7
 ```
 This is shown visually as:
 
-![Line diagram for multiplication of two 4-bit numbers](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/mediastore_new/IEEE/content/media/4808358/4815668/4815685/4815685-fig-2-source-small.gif)
+![Line diagram for multiplication of two 4-bit numbers](http://www.rroij.com/articles-images/IJAREEIE-252-g003.gif)
 
-![Nikhilam Sutra](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/mediastore_new/IEEE/content/media/4808358/4815668/4815685/4815685-fig-3-source-small.gif)
+![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnU1eNRF_wpEwqpwYmRHWsWpb4VE-Ms3oWDkDxNdgGtHsRfLVRA)
 
 Multiplication using Nikhilam Sutra [6]
 
