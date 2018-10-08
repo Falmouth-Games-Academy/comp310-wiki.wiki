@@ -22,4 +22,4 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * [[Lockout Chip]]
 * [[Registers]]
 * [[Processor Status FLAGS]]
-* [[Binary Coded Decimal rules]]
+* [[Binary Coded Decimal]]
