@@ -80,7 +80,7 @@ large numbers can be multiplied with a *Vedic Sutra* (Vedic is derived from the 
 
 This can be shown for a decimal system as:
 
-![Urdhva Tiryakbhyam Sutra](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/mediastore_new/IEEE/content/media/4808358/4815668/4815685/4815685-fig-1-source-small.gif)
+![Urdhva Tiryakbhyam Sutra](http://www.rroij.com/articles-images/IJIRCCE-1634-g001.gif)
 
 A binary system:
 ```
