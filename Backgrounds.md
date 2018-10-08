@@ -4,7 +4,7 @@ The backgrounds of a NES game are made up of 4 different components that are all
 
 On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm) this makes it harder as you are very limited with what you can do for colours.
 
-#Nametable
+## Nametable
 
 ## References
 
