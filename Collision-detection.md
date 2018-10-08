@@ -2,7 +2,7 @@
 
 ## Type 1: Pure Tile-based
 
-For this method of collision detection the scene/map must be made up of a grid of tiles. Each tile contains a set of information (is the tile an obstacle, what image should be displayed, the sound to make when a player moves above it, etc). The player also exists as a set of tiles that can move between tiles that are not obstacles.
+For this method of collision detection the scene/map must be made up of a grid of tiles. Each tile contains a set of information (is the tile an obstacle, what image should be displayed, the sound to make when a player moves above it, etc). The player also exists as a set of tiles that can move between tiles that are not obstacles.[1]
 
 Basic algorithm for movement:
 
@@ -23,7 +23,7 @@ This method is often used in non-action based games (such as puzzlers) as the pl
 
 ## Type 2: Tile-Based Smooth
 
-Similarly to the Pure Tile based method this method of collision detection splits the scene/map into tiles. However the player is not confined within the tiles. The player is defined within a bounding box (A maximum & minimum X & Y defined by pixels, [example here](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)), the points of the bounding box are checked to see if they are overlapping with anything and then react accordingly.
+Similarly to the Pure Tile based method this method of collision detection splits the scene/map into tiles. However the player is not confined within the tiles. The player is defined within a bounding box (A maximum & minimum X & Y defined by pixels, [example here](https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection)), the points of the bounding box are checked to see if they are overlapping with anything and then react accordingly[1].
 
 _**Bounding box Visual:**_
 
@@ -50,42 +50,22 @@ Example games:
 
 [Super Mario World](https://en.wikipedia.org/wiki/Super_Mario_World), [Sonic The Hedgehog](https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)), [Megaman](https://en.wikipedia.org/wiki/Mega_Man_(video_game)), [Super Metroid](https://en.wikipedia.org/wiki/Super_Metroid)
 
-### Resources:
-"The guide to implementing 2D platformers" - Rodrigo Monteiro
-
-http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/
-
-"2D collision detection - Game Dev" - MDN webdocs
+## References:
+[1] ["The guide to implementing 2D platformers" - Rodrigo Monteiro](http://higherorderfun.com/blog/2012/05/20/the-guide-to-implementing-2d-platformers/)
 
 ### Games mentioned:
 
-https://developer.mozilla.org/en-US/docs/Games/Techniques/2D_collision_detection
+["Toki Tori"](https://en.wikipedia.org/wiki/Toki_Tori)
 
-"Toki Tori"
+["Lode Runner"](https://en.wikipedia.org/wiki/Lode_Runner)
 
-https://en.wikipedia.org/wiki/Toki_Tori
 
-"Lode Runner"
+["Flashback"](https://en.wikipedia.org/wiki/Flashback_(1992_video_game))
 
-https://en.wikipedia.org/wiki/Lode_Runner
+[Super Mario World](https://en.wikipedia.org/wiki/Super_Mario_World)
 
-"Flashback"
+[Sonic the Hedgehog](https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game))
 
-https://en.wikipedia.org/wiki/Flashback_(1992_video_game)
+[Megaman](https://en.wikipedia.org/wiki/Mega_Man_(video_game))
 
-Super Mario World
-
-https://en.wikipedia.org/wiki/Super_Mario_World
-
-Sonic the Hedgehog
-
-https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)
-
-Megaman
-
-https://en.wikipedia.org/wiki/Mega_Man_(video_game)
-
-Super Metroid
-
-https://en.wikipedia.org/wiki/Super_Metroid
-
+[Super Metroid](https://en.wikipedia.org/wiki/Super_Metroid)
