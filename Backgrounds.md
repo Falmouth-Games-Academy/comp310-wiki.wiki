@@ -7,7 +7,8 @@ On a NES background at any one time you can have a maximum of 13 different colou
 ## Nametable
 The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables). You use the 8x8 pixel tiles to make up the nametables, this means the resolution is 256x240 pixels.
 ![Horizontal Mirroring Example[6]](https://wiki.nesdev.com/w/images/c/cb/Horizontal_mirroring_diagram.png)
-
+There are 4 examples of mirroring, vertical, horizontal, 4-screen and single screen. vertical mirroring is when the 2 nametables on the either the left or right side are the same, horizontal is the same but instead either the top of bottom. Single screen is where they are all the same and 4-screen is where they are all different [6](https://wiki.nesdev.com/w/index.php/Mirroring).
+ 
 ## References
 
 [1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe  
@@ -15,7 +16,7 @@ The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](htt
 [3] https://n3s.io/index.php?title=How_It_Works
 [4] http://nesdev.com/NESTechFAQ.htm
 [5] https://wiki.nesdev.com/w/index.php/PPU_nametables
-[6] 
+[6] https://wiki.nesdev.com/w/index.php/Mirroring
 
 ***
 # Discussion
