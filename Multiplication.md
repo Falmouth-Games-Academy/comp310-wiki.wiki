@@ -77,7 +77,11 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 
 ---
 
+[Image}:https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYuEhqLUESpRFrQy34GMTsr1Kht7Q6A7hDE6GbEbK0uc84e8REpQ "Multiplication using nikhilam sutra."
+
 ## Binary multiplication methods
+
+Or optimised further by bit shifting the input binary numbers [6]
 
 #### Look up table
 
