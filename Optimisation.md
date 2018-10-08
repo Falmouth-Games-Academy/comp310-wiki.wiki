@@ -35,9 +35,9 @@ The stack never grows so low that it goes into the Zero page, instead, the stack
 ## Creating a game in 40KB [5]
 This is a great video showing you how a two-person team from Berlin, optimized a game they made to fit into a 40Kb NES cartridge, which was the limitations that Super Mario Bros had when it was first released.
 <p>
-<img src="https://ksr-ugc.imgix.net/assets/021/900/377/339421c25b9e08a0100689be913589cc_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531590507&auto=format&gif-q=50&lossless=true&s=a95e97ec24e4f83b5005e76d367b87b9" width="33%" />
-<img src="https://ksr-ugc.imgix.net/assets/021/900/365/b7df35eadf9f243d8fb642921ac2eab5_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531590441&auto=format&gif-q=50&lossless=true&s=8a98e99dbce99b24dc8bbfc7a8121e31" width="33%" /> 
-<img src="https://ksr-ugc.imgix.net/assets/021/899/918/cf0ef450e08bd77877b0367ab9dd5bde_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531586565&auto=format&gif-q=50&lossless=true&s=64e7b014ff3a66dfdab8afbd25f2b130" width="33%" />
+<img src="https://ksr-ugc.imgix.net/assets/021/900/377/339421c25b9e08a0100689be913589cc_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531590507&auto=format&gif-q=50&lossless=true&s=a95e97ec24e4f83b5005e76d367b87b9" width="30%" />
+<img src="https://ksr-ugc.imgix.net/assets/021/900/365/b7df35eadf9f243d8fb642921ac2eab5_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531590441&auto=format&gif-q=50&lossless=true&s=8a98e99dbce99b24dc8bbfc7a8121e31" width="30%" /> 
+<img src="https://ksr-ugc.imgix.net/assets/021/899/918/cf0ef450e08bd77877b0367ab9dd5bde_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531586565&auto=format&gif-q=50&lossless=true&s=64e7b014ff3a66dfdab8afbd25f2b130" width="30%" />
 </p>
 
 ### Game features [3]
