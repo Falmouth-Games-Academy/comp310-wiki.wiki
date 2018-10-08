@@ -67,15 +67,19 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 
 ### 16 bit values
 
+When values larger than that which can be represented by a single byte are needed, two bytes can be used together to represent a 16-bit number. After performing a mathematical instruction upon the value in the low byte, the value in the carry flag should be added to the high byte to continue the 16-bit value representation.
 
+```
+Little endian:
+      high byte                       low byte
+128 64 32 16 8 4 2 1            128 64 32 16 8 4 2 1
+                    <--Carry flag value
+16-bit binary value = low bit value + (256 * low bit value)
 
+```
 
+Note that care should be taken as to the computation order so as the carry flag correctly carries a carried value to the correct position in a subsequent 8-bit value. This method can also be used to represent values between zero and one by treating the high and low bytes as if they have a decimal point between them. In practise, *whole* number values can be read from the high byte, and the truncated low byte is used for subtle computations. More than two bytes may also be used.
 
----
-
-255 max of an 8 bit number?
-
----
 ## Binary multiplication
 
 Converting the representation to using a different base or *radix* other than binary [13]
@@ -90,7 +94,7 @@ Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Compu
 
 #### Look up table
 
-With limited resources, a viable alternative for a system with a limited pool of values (e.g. between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
+With limited resources, a viable alternative for a system with a limited pool of values (e.g. if the total number of bombs are needed where there are between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
 
 ## Vedic multiplication methods
 
