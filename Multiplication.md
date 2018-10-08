@@ -84,7 +84,7 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 
 The Urdhva Tiryakbhyam Sutra can be shown for a decimal system as:
 
-![Urdhva Tiryakbhyam Sutra](https://www.ijser.org/paper/Design-of-Square-and-Multiply-and-Accumulate-MAC-Unit/Image_001.gif)
+![Urdhva Tiryakbhyam Sutra](http://www.rroij.com/articles-images/IJIRCCE-1634-g001.gif)
 
 And a binary system as:
 ```
