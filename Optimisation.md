@@ -40,15 +40,7 @@ This is a great video showing you how a two-person team from Berlin, optimized a
 <img src="https://ksr-ugc.imgix.net/assets/021/899/918/cf0ef450e08bd77877b0367ab9dd5bde_original.png?ixlib=rb-1.1.0&w=680&fit=max&v=1531586565&auto=format&gif-q=50&lossless=true&s=64e7b014ff3a66dfdab8afbd25f2b130" width="30%" />
 </p>
 
-### Game features [3]
-* Up to 4 simultaneous players
-* 8 worlds spanning a total of 26 levels (normal + hard mode)
-* Dangerous traps, monsters and bosses
-* Secrets!
-* Password function
-* 40 Kilobytes, fully optimized
-* and more...
-### Techniques Used
+### Techniques Used [5]
 #### Sprite Optimisation
 The player character was made up of just one individual sprite, this allowed for a greater range of movement animations.
 The boss character consisted of 16 sprites, so it wasn't possible to save every frame of the animation. Because of this, each frame of the animation was split into individual tiles and any tiles that remained unchanged from one frame to the next could be reused and only appear once in the spritesheet.
@@ -57,6 +49,15 @@ The boss character consisted of 16 sprites, so it wasn't possible to save every 
 * **Level symmetry:** Further optimisation was attempted by making the levels symmetrical, requiring only 30 bytes per screen, however this was found to make the game less interesting to play.
 * **Unused bit and tile mirroring:** Because there were a limited number of meta-meta tiles (32 by 32 pixel tile groupings) in the tile-set, a spare bit was left on the tile. This unused bit was used shift the axis of where each individual row was mirrored, essentially allowing the row to be shifted along like a conveyor belt to any position.
 * **Hard mode levels:** Changing the palette allowed the player to distinguish the harder levels without much extra data. The majority of the level was kept the same, but several key tile locations were updated in order to create a harder level. Overall around 200 extra bytes were used to create these extra hard mode levels.
+
+### Game features [3]
+* Up to 4 simultaneous players
+* 8 worlds spanning a total of 26 levels (normal + hard mode)
+* Dangerous traps, monsters and bosses
+* Secrets!
+* Password function
+* 40 Kilobytes, fully optimized
+* and more...
 
 ## References
 
