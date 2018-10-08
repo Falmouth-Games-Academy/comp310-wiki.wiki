@@ -85,6 +85,10 @@ Multiplication using Nikhilam Sutra [6]
 
 Or optimised further by bit shifting the input binary numbers [6]
 
+*Booth's Algorithm* searches for and efficiently processes strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7]
+
+Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method... [8]
+
 #### Look up table
 
 #### Crazy methods
@@ -118,3 +122,5 @@ Or optimised further by bit shifting the input binary numbers [6]
 [13] Seidel, P-M., Lee D. McFearin, and David W. Matula. ["Binary multiplication radix-32 and radix-256."](http://www.acsel-lab.com/arithmetic/arith15/papers/ARITH15_Seidel.pdf) *Computer Arithmetic*, 2001. Proceedings. 15th IEEE Symposium on. IEEE, 2001.
 
 [14] Majithia, Jayanti C., and Reuven Kitai. ["An iterative array for multiplication of signed binary numbers."](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?tp=&arnumber=1671809) *IEEE Transactions on Computers* 2 (1971): 214-216.
+
+[15] Walther, John S. ["A unified algorithm for elementary functions."](http://ece-research.unm.edu/pollard/classes/walther.pdf) *Proceedings of the May 18-20, 1971, spring joint computer conference.* ACM, 1971.
