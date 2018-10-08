@@ -18,7 +18,9 @@ The 6502 architecture has a stack that can hold up to 256bytes of memory. The st
 To learn more about the stack and how it works see [[Stack]].
 
 ## A ~ Accumulator
-The accumulator is the most important 6502 register. There are lots of very useful machine language instructions like copying the contents of a memory location into the accumulator, or modify the contents of the accumulator or another register directly, without affecting any memory. Also the accumulator is the only register that has instructions for math. [[5]](http://nesdev.com/6502.txt)
+The accumulator is the most important 6502 register. There are lots of very useful machine language instructions like copying the contents of a memory location into the accumulator, or modify the contents of the accumulator or another register directly, without affecting any memory. [[5]](http://nesdev.com/6502.txt) 
+
+Unlike the index registers X and Y, the accumulator has a direct connection to the Arithmetic and Logic Unit (ALU), which is why many operations are only available on the accumulator [[2]](http://codebase64.org/doku.php?id=base:6502_registers)
 
 ## X ~ Index Register(X)
 The X index register is very important. 
