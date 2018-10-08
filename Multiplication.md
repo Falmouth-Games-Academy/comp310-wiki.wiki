@@ -76,8 +76,33 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 255 max of an 8 bit number?
 
 ---
+large numbers can be multiplied with a *Vedic Sutra* (Vedic is derived from the word *veda* which means the store-house of all knowledge).
 
-![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYuEhqLUESpRFrQy34GMTsr1Kht7Q6A7hDE6GbEbK0uc84e8REpQ)
+This can be shown for a decimal system as:
+
+![Urdhva Tiryakbhyam Sutra](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/mediastore_new/IEEE/content/media/4808358/4815668/4815685/4815685-fig-1-source-small.gif)
+
+A binary system:
+```
+; For multiplying two 4-bit binary numbers
+; a3 a2 a1 a0 and b3 b2 b1 b0
+; Where cn refers to the carry from the previous or nth step
+
+   r0 = a0 b0                               ; 1
+c1 r1 = a1 b0 + a0 b1                       ; 2
+c2 r2 = c1 + a2 b0 + a1 b1 + a0 b2          ; 3
+c3 r3 = c2 + a3 b0 + a2 b1 + a1 b2 + a0 b3  ; 4
+c4 r4 = c3 + a3 b1 + a2 b2 + a1 b3          ; 5
+c5 r5 = c4 + a3 b2 + a2 b3                  ; 6
+c6 r6 = c5 + a3 b3                          ; 7
+
+; With c6 r6 r5 r4 r3 r2 r1 r0 being the binary representation of the answer
+```
+This is shown visually as:
+
+![Line diagram for multiplication of two 4-bit numbers](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/mediastore_new/IEEE/content/media/4808358/4815668/4815685/4815685-fig-2-source-small.gif)
+
+![Nikhilam Sutra](https://ieeexplore-ieee-org.ezproxy.falmouth.ac.uk/mediastore_new/IEEE/content/media/4808358/4815668/4815685/4815685-fig-3-source-small.gif)
 
 Multiplication using Nikhilam Sutra [6]
 
@@ -85,7 +110,7 @@ Multiplication using Nikhilam Sutra [6]
 
 Or optimised further by bit shifting the input binary numbers [6]
 
-*Booth's Algorithm* searches for and efficiently processes strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7]
+*Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7]
 
 Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method... [8]
 
