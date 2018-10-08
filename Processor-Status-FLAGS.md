@@ -22,7 +22,7 @@ NVss DIZC
 ```
 [Figure 1](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
 
-See also: [Binary Coded Decimal rules]()
+See also: [Binary Coded Decimal rules](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/Binary-Coded-Decimal)
 
 
 ### The B Flag
