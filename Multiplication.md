@@ -38,7 +38,7 @@ In terms of division, the nature of a binary number representing integers dictat
 ///////
 11111110    = 254
 ```
-However, there are workarounds which we will come to in a moment.
+However, there are workarounds when working with 8-bit values that allow us to use the carry flag to link two 8-bit values together as a 16-bit representation (or more) which is covered in the **16-bit** section below.
 
 ### 6502 instructions
 
@@ -81,6 +81,10 @@ Little endian:
 Note that care should be taken as to the computation order so as the carry flag correctly carries a carried value to the correct position in a subsequent 8-bit value. This method can also be used to represent values between zero and one by treating the high and low bytes as if they have a decimal point between them. In practise, *whole* number values can be read from the high byte, and the truncated low byte is used for subtle computations. More than two bytes may also be used.
 
 ## Binary multiplication
+
+TODO:
+
+Show the nesdev and other referenced examples of multiplication.
 
 Converting the representation to using a different base or *radix* other than binary [13]
 
