@@ -76,11 +76,25 @@ It follows that to multiply or divide quickly by *powers of two*, these instruct
 255 max of an 8 bit number?
 
 ---
+## Binary multiplication
+
+Converting the representation to using a different base or *radix* other than binary [13]
+
+Squaring algorithms [12]
+
+Or optimised further by bit shifting the input binary numbers [6]
+
+*Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14].
+
+Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method can be said to be correct for every system or circumstance [8].
+
+#### Look up table
+
+With limited resources, a viable alternative for a system with a limited pool of values (e.g. between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
 
 ## Vedic multiplication methods
 
-*Vedic* mathematics (Vedic is derived from the word *veda* which means the store-house of all knowledge) offer low power and high speed algorithms that deal with various branches of mathematics. This ancient Indian system of mathematics is based on 16 Vedic *Sutras*. Examples of multiplication methods include the *Urdhva Tiryakbhyam Sutra* and *Nikhilam Sutra*.
-
+*Vedic* mathematics (Vedic is derived from the word *veda* which means the store-house of all knowledge) offer low power and high speed algorithms that are much faster than conventional multipliers [11]. This ancient Indian system of mathematics is based on 16 Vedic *Sutras*. Examples of multiplication methods include the *Urdhva Tiryakbhyam Sutra* and *Nikhilam Sutra*.
 
 The Urdhva Tiryakbhyam Sutra can be shown for a decimal system as:
 
@@ -113,16 +127,6 @@ An alternative is the Nikhilam Sutra:
 ![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnU1eNRF_wpEwqpwYmRHWsWpb4VE-Ms3oWDkDxNdgGtHsRfLVRA)
 
 Multiplication using Nikhilam Sutra [6]
-
-Or optimised further by bit shifting the input binary numbers [6]
-
-*Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7]
-
-Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method... [8]
-
-#### Look up table
-
-#### Crazy methods
 
 ## References
 
