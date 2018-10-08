@@ -17,13 +17,15 @@ The 6502 architecture has a stack that can hold up to 256bytes of memory. The st
 
 To learn more about the stack and how it works see [[Stack]].
 
-
+## A ~ Accumulator
+The accumulator is the most important 6502 register. There are lots of very useful machine language instructions like copying the contents of a memory location into the accumulator, or modify the contents of the accumulator or another register directly, without affecting any memory. Also the accumulator is the only register that has instructions for math. [[5]](http://nesdev.com/6502.txt)
 
 ## X ~ Index Register(X)
+The X index register is very important. 
 
 ## Y ~ Index Register(Y)
 
-## A ~ Accumulator
+
 
 
 ## Image Of where the registers are Located (Edited)
@@ -39,6 +41,8 @@ While the 6502 had few registers compared with similar CPUs at that time. It con
 
 [2] http://codebase64.org/doku.php?id=base:6502_registers
 
-[3]http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg
+[3] http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg
 
-[4]https://spectrum.ieee.org/tech-history/silicon-revolution/chip-hall-of-fame-mos-technology-6502-microprocessor
+[4] https://spectrum.ieee.org/tech-history/silicon-revolution/chip-hall-of-fame-mos-technology-6502-microprocessor
+
+[5] http://nesdev.com/6502.txt
