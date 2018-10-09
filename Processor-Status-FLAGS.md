@@ -3,6 +3,7 @@
 
 Instructions that save or restore flags store them in bits in the P register:
 
+## Brief Overview
 ```
 7  bit  0
 ---- ----
@@ -23,7 +24,6 @@ NVss DIZC
 [Figure 1](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
 
 See also: [Binary Coded Decimal rules](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/Binary-Coded-Decimal)
-
 
 ### The B Flag
 
