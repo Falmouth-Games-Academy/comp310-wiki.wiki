@@ -72,6 +72,7 @@ The code below shows how these values are assigned in a program:
     LDA #128     ; X position
     STA #0203
 ```
+Code from [[7]](http://www.vbforums.com/showthread.php?858773-NES-6502-Programming-Tutorial-Part-4-Sprite-Movement-And-Declaring-Variables)
 
 ## References
 
@@ -81,3 +82,4 @@ The code below shows how these values are assigned in a program:
 * [4] https://gamedevelopment.tutsplus.com/tutorials/an-introduction-to-spritesheet-animation--gamedev-13099
 * [5] https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes
 * [6] http://nesdev.com/NESDoc.pdf
+* [7] http://www.vbforums.com/showthread.php?858773-NES-6502-Programming-Tutorial-Part-4-Sprite-Movement-And-Declaring-Variables
