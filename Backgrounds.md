@@ -25,6 +25,10 @@ The NES allows you to use a total of 64 colours overall, at one time however you
 
 ![Full NES Colour Palette[7]](http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png)
 
+As you can see the colour palette is very limited, there are lots of blues, greens and far too many blacks. There doesn't seem to be a yellow at all more of a greeny yellow.
+
+[[Colour palettes]] <- More in depth of colour palettes
+
 ## References
 
 [1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe  
