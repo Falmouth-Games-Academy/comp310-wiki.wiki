@@ -124,7 +124,7 @@ This is shown visually as:
 
 [10]
 
-An alternative is the Nikhilam Sutra which constructs the upper and lower portions of the answer from a 
+An alternative is the Nikhilam Sutra which constructs the upper and lower portions of the answer, by finding the nearest *base* (in this case 100), and using the other values difference from that base value to subtract from for the upper portion of the answer, and the much simpler multiple of both differences for the lower portion of the answer. Note that the arrows below indicate the value to be subtracted from the starting value:
 
 ![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnU1eNRF_wpEwqpwYmRHWsWpb4VE-Ms3oWDkDxNdgGtHsRfLVRA)
 
