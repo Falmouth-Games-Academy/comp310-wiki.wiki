@@ -124,7 +124,7 @@ This is shown visually as:
 
 [10]
 
-An alternative is the Nikhilam Sutra:
+An alternative is the Nikhilam Sutra which constructs the upper and lower portions of the answer from a 
 
 ![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnU1eNRF_wpEwqpwYmRHWsWpb4VE-Ms3oWDkDxNdgGtHsRfLVRA)
 
