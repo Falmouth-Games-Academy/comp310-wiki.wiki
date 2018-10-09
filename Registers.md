@@ -23,7 +23,7 @@ The accumulator is the most important 6502 register. There are lots of very usef
 Unlike the index registers X and Y, the accumulator has a direct connection to the Arithmetic and Logic Unit (ALU), which is why many operations are only available on the accumulator [[2]](http://codebase64.org/doku.php?id=base:6502_registers)
 
 ## X ~ Index Register(X)
-The X index register is very important. 
+The X index register is very important. It has most of the instructions from the accumulator, but there are other instructions that only the X register can do. The X register is commonly used to hold counters or offsets for accessing memory. This is the register used for addressing data with indices, it even has a special mode which allows you to have a vector table on the zero page. [[2]](http://codebase64.org/doku.php?id=base:6502_registers) [[1]](http://www.obelisk.me.uk/6502/registers.html) [[5]](http://nesdev.com/6502.txt)
 
 ## Y ~ Index Register(Y)
 
