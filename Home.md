@@ -17,6 +17,7 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * [[Fixed point maths]]
 * [[Multiplication]]
 * [[Random number generation]]
+* [[Stack]]
 * [[Writing maintainable code]]
 * [[Optimisation]]
 * [[Sound and music]]
