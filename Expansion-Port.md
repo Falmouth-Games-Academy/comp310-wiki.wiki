@@ -7,7 +7,7 @@ As the Famicom has hardwired controllers, unlike the western NES, the expansion 
 ![NES Expansion port](http://www.nintendoworldreport.com/media/27664/4/11.jpg  "NES Expansion port")
 
 # Input
-Due to the reasons mentioned in the last section, the Famicom's expansion port only has 15 pins compared to that of the NES's which has 48.
+Due to the reasons mentioned in the last section, the Famicom's expansion port only has 15 pins compared to that of the NES's which has 48. The below piece of code shows the pin out of the Famicom port[1] 
 ```
              /\
             |   \
