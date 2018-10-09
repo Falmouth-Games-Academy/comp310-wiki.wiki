@@ -86,11 +86,9 @@ TODO:
 
 Show the nesdev and other referenced examples of multiplication.
 
-These can be optimised depending on the use case by converting the representation to using a different base or *radix* other than binary [13], bit shifting the input binary numbers [6] or by using squaring algorithms base on the formula `A*B = ((A+B)/2)^2 - ((A-B)/2)^2` [12].
+#### Useful multiplication methods
 
-*Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14].
-
-Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method can be said to be correct for every system or circumstance [8].
+Many multiplication methods exist that can be used for a binary number system by a computer. *Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14]. Some methods change the representation to using a different base or *radix* other than binary [13], bit shifting the input binary numbers [6] or by adapting squaring algorithms using the formula `A*B = ((A+B)/2)^2 - ((A-B)/2)^2` to use a binary method [12]. Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method can be said to be correct for every system or circumstance [8].
 
 #### Look up table
 
