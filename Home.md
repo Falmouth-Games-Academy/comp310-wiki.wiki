@@ -26,3 +26,4 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * [[Processor Status FLAGS]]
 * [[Binary Coded Decimal]]
 * [[Expansion Port]]
+* [[Limitations]]
