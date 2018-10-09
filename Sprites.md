@@ -48,6 +48,31 @@ Above shows a cutscene from Little Medusa that uses sprite layering to improve t
 ## Sprite Restrictions
 As mentioned previously there is a maximum number of sprites allowed on screen at a time. There is also a maximum of 8 sprites drawn on each line.
 
+
+### Writing in sprite data
+Each sprite has 4 bytes of data assigned to it: 
+
+    (1) Y position 
+    (2) Tile number
+    (3) Atrributes 
+    (4) X position
+
+The X and Y positions are where on the screen the sprite will be drawn.
+The tile number corresponds to the sprite sheet, which tile the sprite is in.
+The sprite attribute is explained above and basically holds information on how that sprite will be displayed on screen.
+
+The code below shows how these values are assigned in a program:
+```
+    LDA #120     ; Y position
+    STA $0200
+    LDA #0       ; Tile number
+    STA $0201
+    LDA #0       ; Attributes
+    STA #0202
+    LDA #128     ; X position
+    STA #0203
+```
+
 ## References
 
 * [1] https://wiki.nesdev.com/w/index.php/Sprite_size
