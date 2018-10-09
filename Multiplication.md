@@ -92,6 +92,8 @@ With limited resources, a viable alternative for a system with a limited pool of
 
 At the cost of some execution time and a little algebra, the stored table can be made much smaller. By considering the *difference between squares*, and rearranging to find `a*b = (a + b)^2/4 - (a - b)^2/4`, we can do a multiplication with an addition, two subtractions, a couple of right shifts, and a couple of lookups in a table of squares [4].
 
+An example of a used look up table can be seen [here](http://nparker.llx.com/a2/mult.txt)
+
 #### Vedic multiplication methods
 
 *Vedic* mathematics (Vedic is derived from the word *veda* which means the store-house of all knowledge) offer low power and high speed algorithms that are much faster than conventional multipliers [11]. This ancient Indian system of mathematics is based on 16 Vedic *Sutras*. Examples of multiplication methods include the *Urdhva Tiryakbhyam Sutra* and *Nikhilam Sutra*.
