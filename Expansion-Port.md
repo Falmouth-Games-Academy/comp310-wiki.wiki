@@ -1,8 +1,7 @@
 # Overview 
+Both the NES and the Japanese only, Famicom, utilize an expansion port which allows the use of a wider array of input devices over just using the controller ports as there are far more pins, and thus inputs available to the console[1].
 
-Please don't add anything to this, this is all I have now.
-
-Let me just add a reference for u
+![Famicom Expansion Port](http://www.nintendoworldreport.com/media/27664/4/14.jpg  "Famicom Expansion Port")
 
 
 
