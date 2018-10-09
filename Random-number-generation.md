@@ -15,6 +15,8 @@ As laid out by Marsaglia, George, Arif Zaman, and Wai Wan Tsang, a list of desir
 
 We seek a generator in a games console that has many of these properties, although the context of the game dictates whether the completeness of a long period, or whether the latest tests must be satisfied. For instance, a NES game player may not be trivialised as much by a non-truly random damage output of an enemy's weapon considering the vast expense such legitimacy would require.
 
+The use case can also impact the choice of generator. With binary representations, care should be taken if only inspecting a single bit as binary sequences produced by *Grogono's* generator, Turbo Pascal, or Unix's `rand`, have been shown to exhibit small period cycling in it's least significant bits [11].
+
 ### The Nintendo Entertainment system
 
 On a deterministic computer [[1]](https://en.wikipedia.org/wiki/Deterministic_system) such as the NES, deterministic meaning that, at most, only one state can follow another during computation[[2]](https://www.quora.com/What-is-the-meaning-of-deterministic-and-non-deterministic-in-computer-science), A truly random number generator (RNG) in such a system can be hard as there are no other states that can occur, thus true randomness is not achievable. However, despite the deterministic nature of the NES a pseudo-random number generator (PRNG) can be used [[3]](https://wiki.nesdev.com/w/index.php/Random_number_generator), which allows for the numbers to be selected which have seemingly no discernible pattern. In the case of the NES or more specifically the 6502 a linear-feedback shift register (LFSR) is one such example of how you could create a PRNG. 
