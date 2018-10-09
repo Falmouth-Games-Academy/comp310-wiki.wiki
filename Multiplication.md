@@ -86,11 +86,7 @@ TODO:
 
 Show the nesdev and other referenced examples of multiplication.
 
-Converting the representation to using a different base or *radix* other than binary [13]
-
-Squaring algorithms [12]
-
-Or optimised further by bit shifting the input binary numbers [6]
+These can be optimised depending on the use case by converting the representation to using a different base or *radix* other than binary [13], further bit shifting the input binary numbers [6] or by using squaring algorithms [12].
 
 *Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14].
 
@@ -100,7 +96,7 @@ Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Compu
 
 With limited resources, a viable alternative for a system with a limited pool of values (e.g. if the total number of bombs are needed where there are between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
 
-## Vedic multiplication methods
+#### Vedic multiplication methods
 
 *Vedic* mathematics (Vedic is derived from the word *veda* which means the store-house of all knowledge) offer low power and high speed algorithms that are much faster than conventional multipliers [11]. This ancient Indian system of mathematics is based on 16 Vedic *Sutras*. Examples of multiplication methods include the *Urdhva Tiryakbhyam Sutra* and *Nikhilam Sutra*.
 
