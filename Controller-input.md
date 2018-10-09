@@ -68,6 +68,14 @@ notPressingAorB
 ```
 Code from [[3]](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
+## NES Zapper
+
+The NES Zapper is awesome:
+
+![Awesome!](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg/220px-Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg)
+
+
+
 
 ## References
 
