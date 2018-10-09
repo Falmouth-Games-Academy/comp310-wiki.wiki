@@ -8,7 +8,7 @@ The CHR is area of read only memory which stores the pixel art itself. The pixel
 
 On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm) this makes it harder as you are very limited with what you can do for colours.
 
-
+![CHR Representation[2]](http://www.dustmop.io/blog/wp-content/uploads/2015/04/castlevania-nt.png)
 
 ## Nametable
 The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables). You use the 8x8 pixel tiles to make up the nametables. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
