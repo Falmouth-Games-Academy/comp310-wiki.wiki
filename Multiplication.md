@@ -130,12 +130,43 @@ Multiplication using Nikhilam Sutra [6]
 
 #### Negative numbers
 
-Most examples of of code given so far has been designed to work with unsigned number values. Bit shifting instructions  like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by examining it's high bit, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
+Most examples of of code given so far has been designed to work with unsigned number values. Bit shifting instructions  like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by either examining it's high bit or to subtract it from zero, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
 
 ## Example code for the 6502
 
+The [Russian Peasant algorithm](https://en.wikipedia.org/wiki/Ancient_Egyptian_multiplication#Russian_peasant_multiplication) [5]
 ```
+;;
+; Multiplies two 8-bit factors to produce a 16-bit product
+; in about 153 cycles.
+; @param A one factor
+; @param Y another factor
+; @return high 8 bits in A; low 8 bits in $0000
+;         Y and $0001 are trashed; X is untouched
+.proc mul8
+prodlo  = $0000
+factor2 = $0001
 
+  ; Factor 1 is stored in the lower bits of prodlo; the low byte of
+  ; the product is stored in the upper bits.
+  lsr a  ; prime the carry bit for the loop
+  sta prodlo
+  sty factor2
+  lda #0
+  ldy #8
+loop:
+  ; At the start of the loop, one bit of prodlo has already been
+  ; shifted out into the carry.
+  bcc noadd
+  clc
+  adc factor2
+noadd:
+  ror a
+  ror prodlo  ; pull another bit out for the next iteration
+  dey         ; inc/dec don't modify carry; only shifts and adds do
+  bne loop
+  rts
+.endproc
 ```
 
 
