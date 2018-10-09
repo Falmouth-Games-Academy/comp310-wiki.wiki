@@ -90,7 +90,7 @@ Many multiplication methods exist that can be used for a binary number system by
 
 With limited resources, a viable alternative for a system with a limited pool of values (e.g. if the total number of bombs are needed where there are between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
 
-At the cost of some execution time and a little algebra, the stored table can be made much smaller. By considering the *difference between squares*, and rearranging to find `a*b = (a + b)^2/4 - (a - b)^2/4`, we can do a multiplication with an addition, two subtractions, a couple of right shifts, and a couple of lookups in a table of squares [4].
+At the cost of some execution time and a little algebra, the stored table can be made much smaller. By considering the *difference between squares*, and using the squaring algorithm shown previously (sometimes rearranged to `a*b = (a + b)^2/4 - (a - b)^2/4`), we can do a multiplication with an addition, two subtractions, a couple of right shifts, and a couple of lookups in a table of squares [4].
 
 An example of a used look up table can be seen [here](http://nparker.llx.com/a2/mult.txt)
 
