@@ -12,4 +12,4 @@ As the Famicom has hardwired controllers, unlike the western NES, the expansion 
 ## References
 * [1]https://wiki.nesdev.com/w/index.php/Expansion_port
 * [2]https://wiki.nesdev.com/w/index.php/Input_devices
-* [3]
+* [3]https://www.engadget.com/2008/05/21/collection-of-strange-and-obscure-famicom-peripherals-controlle/?guccounter=1
