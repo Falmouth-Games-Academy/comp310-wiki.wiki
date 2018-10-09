@@ -49,7 +49,7 @@ Above shows a cutscene from Little Medusa that uses sprite layering to improve t
 As mentioned previously there is a maximum number of sprites allowed on screen at a time. There is also a maximum of 8 sprites drawn on each line.
 
 
-### Writing in sprite data
+## Writing in sprite data
 Each sprite has 4 bytes of data assigned to it: 
 
     (1) Y position 
