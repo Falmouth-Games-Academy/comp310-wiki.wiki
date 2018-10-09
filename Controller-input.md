@@ -74,7 +74,7 @@ The NES Zapper is awesome:
 
 ![Awesome!](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg/220px-Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg)
 
-The zapper communicates with the NES in a similar way to that of an ordinary control pad. As the zapper is plugged into a controller port in the same way; it is read by a program after being strobed from either $4016 or $4017 (Note that many games only allow it's use in controller port #2 to allow standard menu navigation with a control pad used in controller port #1), and returns an 8-bit report. Unlike the standard control pad where every bit corresponds to a control pad action, we are only interested in bit 3 and 4 [4].
+The zapper communicates with the NES in a similar way to that of an ordinary control pad. As the zapper is plugged into a controller port in the same way; it is read by a program after being strobed from either $4016 or $4017 (note that many games only allow it's use in controller port #2 to allow standard menu navigation with a control pad used in controller port #1), and returns an 8-bit report. Unlike the standard control pad where every bit corresponds to a control pad action, we are only interested in bit 3 and 4 [4].
 
 ```
 7  bit  0
