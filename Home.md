@@ -7,6 +7,7 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * [[Project set-up]]
 * [[6502 architecture]]
 * [[NES architecture]]
+* [[Clock Rate]]
 * [[Colour palettes]]
 * [[Sprites]]
 * [[Controller input]]
