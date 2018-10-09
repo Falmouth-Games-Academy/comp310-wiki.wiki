@@ -1,6 +1,20 @@
 # Random Number Generation
 
-On a deterministic computer [[1]](https://en.wikipedia.org/wiki/Deterministic_system) such as the Nintendo Entertainment System (NES), deterministic meaning that, at most, only one state can follow another during computation[[2]](https://www.quora.com/What-is-the-meaning-of-deterministic-and-non-deterministic-in-computer-science), A truly random number generator (RNG) in such a system can be hard as there are no other states that can occur, thus true randomness is not achievable. However, despite the deterministic nature of the NES a pseudo-random number generator (PRNG) can be used [[3]](https://wiki.nesdev.com/w/index.php/Random_number_generator), which allows for the numbers to be selected which have seemingly no discernible pattern. In the case of the NES or more specifically the 6502 a linear-feedback shift register (LFSR) is one such example of how you could create a PRNG. 
+Random numbers are vital ingredients in many applications. From cryptography to lottery games, the source of unpredictable values generally comes from either a pseudo random generator which relies upon algorithms on a computing device, or a physical random generator that measures some physical observable expected to behave randomly [9]. The scope of the latter is beyond the capabilities of a Nintendo Entertainment System (NES) with a 6502 processor, so this page will concentrate on the former.
+
+As laid out by Marsaglia, George, Arif Zaman, and Wai Wan Tsang, a list of desirable properties for a random number generator might include:
+
+* *Randomness.* Provides a sequence of independent uniform random variables suitable for all reasonable applications. In particular, passes all the latest tests for randomness and independence.
+* *Long Period.* Able to produce, without repeating the initial sequence, all the random variables for the huge samples that current computer speeds make possible.
+* *Efficiency.* Execution is rapid, with modest memory requirements.
+* *Repeatability.* Initial conditions (seed values) completely determine the resulting sequence of random variables.
+* *Portability.* Identical sequences of random variables may be produced in a wide variety of computers, for given starting values.
+* *Homogeneity.* All subsets of bits of the numbersmust be random, from the most- to the least-significant bits.
+[10]
+
+We seek a generator in a games console that has many of these properties, although the context of the game dictates whether the completeness of a long period, or whether the latest tests must be satisfied. For instance, a NES game player may not be trivialised as much by a non-truly random damage output of an enemy's weapon considering the vast expense such legitimacy would require.
+
+On a deterministic computer [[1]](https://en.wikipedia.org/wiki/Deterministic_system) such as the NES, deterministic meaning that, at most, only one state can follow another during computation[[2]](https://www.quora.com/What-is-the-meaning-of-deterministic-and-non-deterministic-in-computer-science), A truly random number generator (RNG) in such a system can be hard as there are no other states that can occur, thus true randomness is not achievable. However, despite the deterministic nature of the NES a pseudo-random number generator (PRNG) can be used [[3]](https://wiki.nesdev.com/w/index.php/Random_number_generator), which allows for the numbers to be selected which have seemingly no discernible pattern. In the case of the NES or more specifically the 6502 a linear-feedback shift register (LFSR) is one such example of how you could create a PRNG. 
 
 Once such method is visible in this code snippet[[4]](http://www.gravelstudios.com/dabadace/post.php?postid=27):
 ```
