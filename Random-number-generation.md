@@ -10,6 +10,7 @@ As laid out by Marsaglia, George, Arif Zaman, and Wai Wan Tsang, a list of desir
 * *Repeatability.* Initial conditions (seed values) completely determine the resulting sequence of random variables.
 * *Portability.* Identical sequences of random variables may be produced in a wide variety of computers, for given starting values.
 * *Homogeneity.* All subsets of bits of the numbersmust be random, from the most- to the least-significant bits.
+
 [10]
 
 We seek a generator in a games console that has many of these properties, although the context of the game dictates whether the completeness of a long period, or whether the latest tests must be satisfied. For instance, a NES game player may not be trivialised as much by a non-truly random damage output of an enemy's weapon considering the vast expense such legitimacy would require.
