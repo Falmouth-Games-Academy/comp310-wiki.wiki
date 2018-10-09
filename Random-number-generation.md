@@ -50,16 +50,24 @@ prng_2:
 
 
 ## References
-[1] - https://en.wikipedia.org/wiki/Deterministic_system
+[1] https://en.wikipedia.org/wiki/Deterministic_system
 
-[2] - https://www.quora.com/What-is-the-meaning-of-deterministic-and-non-deterministic-in-computer-science
+[2] https://www.quora.com/What-is-the-meaning-of-deterministic-and-non-deterministic-in-computer-science
 
-[3] - https://wiki.nesdev.com/w/index.php/Random_number_generator
+[3] https://wiki.nesdev.com/w/index.php/Random_number_generator
 
-[4] - http://www.gravelstudios.com/dabadace/post.php?postid=27
+[4] http://www.gravelstudios.com/dabadace/post.php?postid=27
 
-[5] - *Andrew John Jacobs* - [ROL instruction](http://www.obelisk.me.uk/6502/reference.html#ROL) reference
+[5] *Andrew John Jacobs* - [ROL instruction](http://www.obelisk.me.uk/6502/reference.html#ROL) reference
 
-[5] - *Andrew John Jacobs* - [ASL instruction](http://www.obelisk.me.uk/6502/reference.html#ASL) reference
+[5] *Andrew John Jacobs* - [ASL instruction](http://www.obelisk.me.uk/6502/reference.html#ASL) reference
 
-[7] - Associate Professor Edward Powley - YouTube live coding sessions, [video 8, 18:00](https://youtu.be/GnI4A0vuAEs?list=PL2HikuFNR54jAZuUqhlzq8WbZug7oDi5K&t=1079)
+[7] Associate Professor Edward Powley - YouTube live coding sessions, [video 8, 18:00](https://youtu.be/GnI4A0vuAEs?list=PL2HikuFNR54jAZuUqhlzq8WbZug7oDi5K&t=1079)
+
+[8] Matsumoto, Makoto, and Takuji Nishimura. ["Mersenne twister: a 623-dimensionally equidistributed uniform pseudo-random number generator."](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.315.6296&rep=rep1&type=pdf) *ACM Transactions on Modeling and Computer Simulation (TOMACS)* 8.1 (1998): 3-30
+
+[9] Jennewein, Thomas, et al. ["A fast and compact quantum random number generator."](https://arxiv.org/pdf/quant-ph/9912118.pdf) *Review of Scientific Instruments* 71.4 (2000): 1675-1680
+
+[10] Marsaglia, George, Arif Zaman, and Wai Wan Tsang. ["Toward a universal random number generator."](http://www.jud6.org/LegalCommunity/LegalPractice/AOSAndRules/aos/Rules/Rule9BPascoAttachmentDescription.pdf) *Stat. Prob. Lett.* 9.1 (1990): 35-39
+
+[11] Park, Stephen K., and Keith W. Miller. ["Random number generators: good ones are hard to find."](https://www.chemie.unibas.ch/~steinhauser/teaching/FS2014/AdvancedMethInCompSci/MC_LectureHandout_2.pdf) *Communications of the ACM* 31.10 (1988): 1192-1201
