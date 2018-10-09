@@ -132,9 +132,11 @@ Multiplication using Nikhilam Sutra [6]
 
 Most examples of of code given so far has been designed to work with unsigned number values. Bit shifting instructions  like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by either examining it's high bit or to subtract it from zero, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
 
-## Example code for the 6502
+## Example code for the 6502 [5]
 
 The [Russian Peasant algorithm](https://en.wikipedia.org/wiki/Ancient_Egyptian_multiplication#Russian_peasant_multiplication) [5]
+
+#### Tepples
 ```
 ;;
 ; Multiplies two 8-bit factors to produce a 16-bit product
@@ -169,9 +171,109 @@ noadd:
 .endproc
 ```
 
-
+#### Tepples unrolled
+```
+; @param A one factor
+; @param Y another factor
+; @return low 8 bits in A; high 8 bits in Y
+mul8_multiply:
+    lsr
+    sta prodlo
+    tya
+    beq mul8_early_return
+    dey
+    sty factor2
+    lda #0
+.repeat 8, i
+    .if i > 0
+        ror prodlo
+    .endif
+    bcc :+
+    adc factor2
+:
+    ror
+.endrepeat
+    tay
+    lda prodlo
+    ror
+mul8_early_return:
+    rts
 ```
 
+#### Bregalad
+```
+;8-bit multiply
+;by Bregalad
+;Enter with A,Y, numbers to multiply
+;Output with YA = 16-bit result (X is unchanged)
+Multiply:
+	sty Factor  ;Store input factor
+	ldy #$00
+	sty Res
+	sty Res2    ;Clear result
+	ldy #$08    ;Number of shifts needed
+
+-	lsr A       ;Shift right input number
+	bcc +       ;Check if bit is set
+	pha
+	lda Res2
+	clc
+	adc Factor
+	sta Res2    ;If so add number to result
+	pla
++	lsr Res2    ;Shift result right
+	ror Res
+	dey
+	bne -
+	lda Res
+	ldy Res2
+	rts
+```
+
+#### Frantik
+```
+; Multiply two bytes in memory using Russian peasant algorithm
+; by frantik
+
+; Accepts: value1 and value2, labels for bytes in memory
+;   value2 should ideally be the lesser of the two input values 
+;   for increased efficiency
+; Uses: $00, $01, $02 for temporary variables
+; Returns: 16 bit value in $00 and $01
+
+.macro multiply value1, value2
+
+ret  = $00              ; return value
+temp = $02              ; temp storage
+
+	lda #$00        ; clear temporary variables
+	sta ret
+	sta ret+1
+	sta temp
+	lda value2
+	bne +end"
+	jmp +start:
+
+-loop:
+	asl value1      ; double first value
+	rol temp        ; using 16bit precision
+	lsr value2      ; halve second vale
++start:
+	lda value2      ;
+	and #01         ; is new 2nd value an odd number?
+	beq -loop:      ; 
+	clc             ; if so, add new 1st value to running total
+	lda ret         ;
+	adc value1      ;
+	sta ret         ;
+	lda ret+1       ;
+	adc temp        ;
+	sta ret+1       ;
+	lda value2      ;
+	cmp #01         ; is 2nd value 1?  if so, we're done
+	bne -loop:      ; otherwise, loop
++end:
+.endm
 ```
 
 ## References
