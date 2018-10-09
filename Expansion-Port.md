@@ -29,10 +29,12 @@ Joypad 2 D0 | 08  /
             |   /
              \/
 ```
-
+As the port was mostly used for additional controllers, most of the inputs are dedicated to detecting the digital inputs from said controllers, usually from a Four Score (Or Four-Players Adapter as it was known in Japan)[4] as this allowed the use of two additional controllers, as well as the 2 hard wired units, however the list of games that allowed the use of more than 2 controllers was quite limited in the grand scheme of things[5].
 
 
 ## References
 * [1]https://wiki.nesdev.com/w/index.php/Expansion_port
 * [2]https://wiki.nesdev.com/w/index.php/Input_devices
 * [3]https://www.engadget.com/2008/05/21/collection-of-strange-and-obscure-famicom-peripherals-controlle/?guccounter=1
+* [4]https://wiki.nesdev.com/w/index.php/Four_Score
+* [5]https://en.wikipedia.org/wiki/NES_Four_Score#Games
