@@ -41,8 +41,6 @@ ReadADone:        ; handling this button is done
 ```
 
 
-As shown in the code to access the bit related to the 'A' button #%00000001 is used. This only checks the last bit that is stored in the byte relating to the controller. If instead the 'start' button was required then it would be #%00001000
-
 ****Button Flags****
 
 To make programming easier it can be a good idea to define buttons as a series of flags
