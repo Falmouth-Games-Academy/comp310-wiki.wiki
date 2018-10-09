@@ -1,4 +1,4 @@
-##Introduction
+****Introduction****
 
 The controller for the NES had a unique style to it. The design was simple, a four-button layout: two round buttons labelled “A” and “B”, a “START” and a “SELECT” button. The controller also used a “Directional Pad” (“D-Pad”) which we now see on most controllers. A Nintendo employee[1] designed the ‘D-pad’ in order to replace the bulkier joysticks that had been used on earlier gaming consoles, thus bringing a new look at how movement can be put into a gaming console.
 
