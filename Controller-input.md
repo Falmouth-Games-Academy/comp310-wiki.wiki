@@ -9,7 +9,7 @@ Controller 1 has the address $4016
 Controller 2 has the address $4017
 
 NES Controllers have 8 buttons each of which corresponds to a different bit.
-Each time LDA $4016 is called it will cycle through the different buttons, the first time it will correspond to the ‘A’ button and then the next time it will be the ‘B’ button and so on. This means it will have to be called 7 times before getting to the ‘left’ button.
+Each time LDA $4016 or LDA $4017 is called it will cycle through the different buttons, the first time it will correspond to the ‘A’ button and then the next time it will be the ‘B’ button and so on. This means it will have to be called 7 times before getting to the ‘left’ button.
 
     (1) A
     (2) B
@@ -74,6 +74,18 @@ The NES Zapper is awesome:
 
 ![Awesome!](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg/220px-Nintendo-Entertainment-System-NES-Zapper-Orange-L.jpg)
 
+The zapper communicates with the NES in a similar way to that of an ordinary control pad. As the zapper is plugged into a controller port in the same way; it is read by a program after being strobed from either $4016 or $4017 (Note that many games only allow it's use in controller port #2 to allow standard menu navigation with a control pad used in controller port #1), and returns an 8-bit report. Unlike the standard control pad where every bit corresponds to a control pad action, we are only interested in bit 3 and 4 [4].
+
+```
+7  bit  0
+---- ----
+xxxT Wxxx
+   | |
+   | |
+   | +---- Light sense (0: detected; 1: not detected)
+   +------ Trigger (0: released; 1: pulled)
+```
+
 
 
 
@@ -84,3 +96,5 @@ The NES Zapper is awesome:
 [2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
 
 [3]https://wiki.nesdev.com/w/index.php/Controller_Reading
+
+[4] https://wiki.nesdev.com/w/index.php/Zapper
