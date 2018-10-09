@@ -86,6 +86,9 @@ xxxT Wxxx
    +------ Trigger (0: released; 1: pulled)
 ```
 
+The process of detection as declared in Nintendo's 1985 patent [6] reads:
+
+*In brief, the invention resides in producing a trigger signal in response to a manual operation, displaying a black picture on a television monitor screen for a predetermined short period of time in response to said trigger signal, displaying a white picture as a mock target in a position where a target was displayed just before or around the periphery thereof upon the lapse of said time, detecting the light from the white picture upon the lapse of the black picture display period after the trigger signal has been produced, extracting the signal which is related to the television synchronizing signal from among the detection signals, and using said signal as a detection signal from the target.
 
 
 
@@ -98,3 +101,7 @@ xxxT Wxxx
 [3]https://wiki.nesdev.com/w/index.php/Controller_Reading
 
 [4] https://wiki.nesdev.com/w/index.php/Zapper
+
+[5] https://gaming.stackexchange.com/questions/128204/how-does-the-nes-zapper-work
+
+[6] [Nintendo patent for Zapper](https://patents.google.com/patent/US4813682A/en)
