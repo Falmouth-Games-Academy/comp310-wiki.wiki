@@ -86,7 +86,7 @@ TODO:
 
 Show the nesdev and other referenced examples of multiplication.
 
-These can be optimised depending on the use case by converting the representation to using a different base or *radix* other than binary [13], further bit shifting the input binary numbers [6] or by using squaring algorithms [12].
+These can be optimised depending on the use case by converting the representation to using a different base or *radix* other than binary [13], bit shifting the input binary numbers [6] or by using squaring algorithms base on the formula `A*B = ((A+B)/2)^2 - ((A-B)/2)^2` [12].
 
 *Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14].
 
