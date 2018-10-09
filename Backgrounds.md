@@ -9,6 +9,7 @@ The CHR is area of read only memory which stores the pixel art itself. The pixel
 On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm) this makes it harder as you are very limited with what you can do for colours.
 
 ![CHR Representation[2]](http://www.dustmop.io/blog/wp-content/uploads/2015/04/pixel-heart-chr.png)
+
 Above is how the CHR is represented, each square is usually replicated due to memory constraints. Since each pixel takes 2 bits per pixel to store, this means that due to there being 960 tiles on screen you can only have up to 256 different pixels which leads to most tiles being repeated 3.75 times [[2]](http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/)
 
 ## Nametable
