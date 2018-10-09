@@ -82,10 +82,6 @@ Note that care should be taken as to the computation order so as the carry flag 
 
 ## Binary multiplication
 
-TODO:
-
-Show the nesdev and other referenced examples of multiplication.
-
 #### Useful multiplication methods
 
 Many multiplication methods exist that can be used for a binary number system by a computer. *Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14]. Some methods change the representation to using a different base or *radix* other than binary [13], bit shifting the input binary numbers [6] or by adapting squaring algorithms using the formula `A*B = ((A+B)/2)^2 - ((A-B)/2)^2` to use a binary method [12]. Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method can be said to be correct for every system or circumstance [8].
@@ -93,6 +89,8 @@ Many multiplication methods exist that can be used for a binary number system by
 #### Look up table
 
 With limited resources, a viable alternative for a system with a limited pool of values (e.g. if the total number of bombs are needed where there are between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
+
+At the cost of some execution time and a little algebra, the stored table can be made much smaller. By considering the *difference between squares*, and rearranging to find `a*b = (a + b)^2/4 - (a - b)^2/4`, we can do a multiplication with an addition, two subtractions, a couple of right shifts, and a couple of lookups in a table of squares [4].
 
 #### Vedic multiplication methods
 
@@ -129,6 +127,21 @@ An alternative is the Nikhilam Sutra:
 ![Nikhilam Sutra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnU1eNRF_wpEwqpwYmRHWsWpb4VE-Ms3oWDkDxNdgGtHsRfLVRA)
 
 Multiplication using Nikhilam Sutra [6]
+
+#### Negative numbers
+
+Most examples of of code given so far has been designed to work with unsigned number values. Bit shifting instructions  like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by examining it's high bit, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
+
+## Example code for the 6502
+
+```
+
+```
+
+
+```
+
+```
 
 ## References
 
