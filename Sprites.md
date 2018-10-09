@@ -14,6 +14,7 @@ OAM (Object Attribute Memory)is the internal memory within the PPU this contains
 * Byte 0 is the Y position of the top sprite.
 * Byte 1 is the Tile index number.
 * Byte 2 is the attributes.
+* Byte 3 is the X position of the left side of the sprite.
 
 In the context of sprite information in the PPU OAM, the *attributes* byte holds information on how that sprite will be displayed on screen. When written in binary, some bits of the 8-bit value correspond to values or transformations upon the appearance of the sprite.
 ```
@@ -29,7 +30,6 @@ In the context of sprite information in the PPU OAM, the *attributes* byte holds
 
 e.g assigning an attribute value of `#%01000001` will flip the sprite horizontally, show the sprite in front of the background, and use the second (0 based count system) colour palette loaded.
 
-* Byte 3 is the X position of the left side of the sprite.
 
 ## Sprite Layering
 Due to the graphics and colour palette limitations, it's hard to have large images with lots of colour on the NES. Sprite layering is a technique used to create colourful large sprites, even with the limitations of the NES [[5]](https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes). Sprite layering makes it possible to have motion, animation and colour depth to an otherwise still image with no motion.
