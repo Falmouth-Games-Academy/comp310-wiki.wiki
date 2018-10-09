@@ -33,4 +33,5 @@ Unlike modern day programming languages 6502 Assembly code has different instruc
 # Discussion
 [Heres .waw to .dmc conversion for sound](http://famitracker.com/)  
 [Heres a database with NES game music(.nsf format)](https://www.zophar.net/music/nintendo-nes-nsf)  
-[An .nsf player](https://www.zophar.net/utilities/nsf/virtuansf.html)  
+[An .nsf player](https://www.zophar.net/utilities/nsf/virtuansf.html) 
+[62 Tutorials on NES Programming to get you started](https://www.youtube.com/watch?v=XwGj1ciSAtw) 
