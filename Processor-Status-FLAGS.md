@@ -32,7 +32,7 @@ When referring to the B flag it is important to bear in mind that the CPU's stat
 There are four instructions which can be used to change the value of the B flag: NMI (non-maskable interrupt [2]), IRQ (Interrupt request [3]), BRK, PHP. The first two are software instructions and push the B flag to be 1. The second two are hardware interrupts and push the B flag to 0. 
 
 ## The Carry Flag
-The contributor(s) of [5](http://www.obelisk.me.uk/6502/registers.html) have little to say about the carry flag. That the carry flag is changed if the last operation caused an overflow from either bit 7 or bit 0. It is common to see this bit cleared before comparison operation with the CLC flag. They also state how the bit is set during arithmetic operations, comparisons and during logical shifts.  The author(s) of [6](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag can be used " as a 9th bit and lets you to chain operations to calculate with bigger than 8-bit"[6]. They do not elaborate on how this may be done. 
+The contributor(s) of [[5]](http://www.obelisk.me.uk/6502/registers.html) have little to say about the carry flag. That the carry flag is changed if the last operation caused an overflow from either bit 7 or bit 0. It is common to see this bit cleared before comparison operation with the CLC flag. They also state how the bit is set during arithmetic operations, comparisons and during logical shifts.  The author(s) of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag can be used " as a 9th bit and lets you to chain operations to calculate with bigger than 8-bit"[[6]](). They do not elaborate on how this may be done. 
 
 
 ## References
