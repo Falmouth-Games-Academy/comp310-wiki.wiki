@@ -12,6 +12,7 @@ In order to start, you'll need to get a couple of different pieces of software, 
 Any text editor of your choice.
 
 Once you have downloaded and unpacked these files, you are almost ready to begin. 
+Please note on the emulator if you have 2 or more monitors it may only work on the primary screen.
 
 ## Things to know to get you going
 
