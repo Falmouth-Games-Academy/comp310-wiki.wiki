@@ -1,11 +1,19 @@
 The Picture Processing Unit (PPU) was capable of rendering a background that could be scrolled in both the X and Y direction, one pixel at a time. The backgrounds which were used for an NES emulator[[1]](https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe) were made up of 8x8 tiles (256x240 pixels) spread over a 32x30 tile screen (totaling 61,440 pixels). 
 
-The backgrounds of a NES game are made up of 4 different components that are all combined to see the image on the background. Since it is split up into 4 separate parts it is more memory efficient and allows it to be easily changed when needed [[2]](http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/). The CHR is area of read only memory which stores the pixel art itself. The pixel art is usually 8x8 tiles, and is a maximum of 16 bytes per square. The pixels can all be individually colored but only transparent, or 1 of 3 colours [[3]](https://n3s.io/index.php?title=How_It_Works). characters can be made up of multiple 8x8 tiles [[3]](https://n3s.io/index.php?title=How_It_Works). The CHR can store 256 background tiles which consist of 8x8 pixel tiles [[4]](http://nesdev.com/NESTechFAQ.htm)
+The backgrounds of a NES game are made up of 4 different components that are all combined to see the image on the background. Since it is split up into 4 separate parts it is more memory efficient and allows it to be easily changed when needed [[2]](http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/). 
+
+
+## CHR
+The CHR is area of read only memory which stores the pixel art itself. The pixel art is usually 8x8 tiles, and is a maximum of 16 bytes per square. The pixels can all be individually colored but only transparent, or 1 of 3 colours [[3]](https://n3s.io/index.php?title=How_It_Works). characters can be made up of multiple 8x8 tiles [[3]](https://n3s.io/index.php?title=How_It_Works). The CHR can store 256 background tiles which consist of 8x8 pixel tiles [[4]](http://nesdev.com/NESTechFAQ.htm)
 
 On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm) this makes it harder as you are very limited with what you can do for colours.
 
+
+
 ## Nametable
 The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables). You use the 8x8 pixel tiles to make up the nametables. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
+
+
 
 ![Horizontal Mirroring Example[6]](https://wiki.nesdev.com/w/images/c/cb/Horizontal_mirroring_diagram.png)
 Mirroring is how the 8x8 tiles are laid out on the screen [[3]](https://n3s.io/index.php?title=How_It_Works). There are 4 examples of mirroring, vertical, horizontal, 4-screen and single screen. However 4-way and single screen mirroring need addiditional V-Ram [[3]](https://n3s.io/index.php?title=How_It_Works). Vertical mirroring is when the 2 nametables on the either the left or right side are the same (AB & AB), horizontal is the same but instead either the top of bottom (AA & BB). Single screen is where they are all the same and 4-screen is where they are all different [[6]](https://wiki.nesdev.com/w/index.php/Mirroring).
