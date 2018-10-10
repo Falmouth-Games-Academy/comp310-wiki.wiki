@@ -2,9 +2,12 @@
 Both the NES and the Japanese only Famicom utilize an expansion port which allows the use of a wider array of input devices over just using the controller ports as there are far more pins, and thus inputs available to the console[1].
 
 ![Famicom Expansion Port](http://www.nintendoworldreport.com/media/27664/4/14.jpg  "Famicom Expansion Port")
+Source[[7](http://www.nintendoworldreport.com/media/27664/4/14.jpg)]
+
 As the Famicom has hardwired controllers, unlike the western NES, the expansion port is in a much more accessible position so that additional controllers and such can be connected with ease. However the NES's expansion port is hidden away under a cover that needed to be snapped off to access it (As seen in the image below), this is mostly due to the fact that, as  mentioned before, that the NES has non-hardwired controllers[2], and thus any accessories and other I/O devices released at the time would utilize these ports instead, even though the expansion connector would allow for so many more inputs, it was seen as more of a "backup plan" by Nintendo[1] as they intended to release far fewer peripherals for the NES in the west compared to the slew of exclusive accessories that were released in Japan, such as the 3D System that was never released outside of Japan[3].    
 
 ![NES Expansion port](http://www.nintendoworldreport.com/media/27664/4/11.jpg  "NES Expansion port")
+Source[[8](http://www.nintendoworldreport.com/media/27664/4/11.jpg)]
 
 # Input
 Due to the reasons mentioned in the last section, the Famicom's expansion port only has 15 pins compared to that of the NES's which has 48. The below piece of code shows the pin out of the Famicom port[1] 
@@ -68,3 +71,5 @@ As mentioned before, the NES expansion port was more of a backup plan for Ninten
 * [4]https://wiki.nesdev.com/w/index.php/Four_Score
 * [5]https://en.wikipedia.org/wiki/NES_Four_Score#Games
 * [6]https://hackaday.com/2015/05/01/tweeting-from-the-nes-expansion-port/
+* [7][http://www.nintendoworldreport.com/media/27664/4/14.jpg](http://www.nintendoworldreport.com/media/27664/4/14.jpg)
+* [8][http://www.nintendoworldreport.com/media/27664/4/11.jpg](http://www.nintendoworldreport.com/media/27664/4/11.jpg)
