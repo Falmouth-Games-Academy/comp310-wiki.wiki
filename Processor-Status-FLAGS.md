@@ -29,6 +29,10 @@ NVss DIZC
 
 See also: [Binary Coded Decimal rules](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/Binary-Coded-Decimal)
 
+## Image Processor Status register and the location of the flags (Edited)
+
+![Imgur](https://imgur.com/gallery/YW9YQri)[[11]](http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg)
+
 ## Bit 0 C ~ Carry Flag
 The contributor(s) of [[5]](http://www.obelisk.me.uk/6502/registers.html) have little to say about the carry flag. That the carry flag is changed if the last operation caused an overflow from either bit 7 or bit 0. It is common to see this bit cleared before comparison operation with the CLC flag. They also state how the bit is set or cleared during arithmetic operations, comparisons and during logical shifts. For instance, a `CLC` instruction before an `ADC` instruction is necessary as the `ADC` (add with carry) instruction takes into account the carry flag value. Similarly, the `SEC` instruction is used before an `SBC` (subtract with carry) as it takes into account the **NOT** carry flag value. The author(s) of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag can be used " as a 9th bit and lets you chain operations to calculate with bigger than 8-bit"[[6]](http://codebase64.org/doku.php?id=base:6502_registers). They do not elaborate on how this may be done, but the [[Multiplication]] page in this wiki has a good explanation. Care should be taken with using the carry flag as a 9th bit, as the carry flag is set by many different instructions and could be overwritten easily.
 
@@ -75,3 +79,4 @@ The negative set everytime an arithmetic operation is performed. Whenever regist
 * [8][http://nesdev.com/6502.txt](http://nesdev.com/6502.txt)
 * [9][https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php)
 * [10][http://www.6502.org/tutorials/decimal_mode.html](http://www.6502.org/tutorials/decimal_mode.html)
+* [11][http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg](http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg)
