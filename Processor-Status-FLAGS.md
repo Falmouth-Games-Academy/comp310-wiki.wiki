@@ -38,9 +38,15 @@ The authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) clai
 appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has no mention of the carry flags importance when it comes to bit rotations. However, the opcodes in [[7]](http://www.6502.org/tutorials/6502opcodes.html) make reference to instructions that read the carry flag when performing bit shifts. 
 
 
-## The Zero Flag
+## The Negative Flag
 
+                Note that TXS (Transfer X to S) is not an arithmetic
+                operation. Also note that the BIT instruction affects
+                the Negative flag just like arithmetic operations.
+                Finally, the Negative flag behaves differently in
+                Decimal operations (see description below).
 
+The negavite set everytime an arithmatic opertation is performed. Whenever register A,X, Y is loaded with a value, the negative flag will be set with the topmost bit of the register being set (bit-7)[[6]](http://codebase64.org/doku.php?id=base:6502_registers).
 ## References
 * [1] [CPU Status Flags Behavior](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
 * [2] [Non-Maskable Interrupt](https://wiki.nesdev.com/w/index.php/NMI)
