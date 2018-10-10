@@ -1,6 +1,6 @@
 # Random Number Generation
 
-Random numbers are vital ingredients in many applications. From cryptography to lottery games, the source of unpredictable values generally comes from either a pseudo random generator which relies upon algorithms on a computing device, or a physical random generator that measures some physical observable expected to behave randomly [9]. The scope of the latter is beyond the capabilities of a Nintendo Entertainment System (NES) with a 6502 processor, so this page will concentrate on the former.
+Random numbers are vital ingredients in many applications. From cryptography to lottery games, the source of unpredictable values generally comes from either a pseudo-random generator which relies upon algorithms on a computing device or a physical random generator that measures some physical observable expected to behave randomly [9]. The scope of the latter is beyond the capabilities of a Nintendo Entertainment System (NES) with a 6502 processor, so this page will concentrate on the former.
 
 As laid out by Marsaglia, George, Arif Zaman, and Wai Wan Tsang, a list of desirable properties for a random number generator might include:
 
@@ -9,7 +9,7 @@ As laid out by Marsaglia, George, Arif Zaman, and Wai Wan Tsang, a list of desir
 * *Efficiency.* Execution is rapid, with modest memory requirements.
 * *Repeatability.* Initial conditions (seed values) completely determine the resulting sequence of random variables.
 * *Portability.* Identical sequences of random variables may be produced in a wide variety of computers, for given starting values.
-* *Homogeneity.* All subsets of bits of the numbersmust be random, from the most- to the least-significant bits.
+* *Homogeneity.* All subsets of bits of the numbers must be random, from the most- to the least-significant bits.
 
 [10]
 
