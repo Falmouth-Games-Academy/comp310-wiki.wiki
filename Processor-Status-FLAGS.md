@@ -64,14 +64,6 @@ This flag is not in use, cannot be accessed by the programmer and is always set 
  Sources [[5](http://www.obelisk.me.uk/6502/registers.html),[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php)] both mention and specify the importance of the overflow flag when dealing with 2's complement arithmetic. More specifically, the overflow flag is set when an arithmetic operation has produced an invalid 2's complement[[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php)]. In other words when an arithmetic operation yields a result too large to be represented in a byte, the overflow flag is set. The authors of [[6](http://codebase64.org/doku.php?id=base:6502_registers)] state that "A common misbelief is that the V flag could only be
 set by arithmetic operations, not cleared." but they do not specify what they mean by this. One could imply that there is an opcode that will reset the overflow flag. Or they could mean that an instruction could be executed that will never overflow thus resetting it. 
 
-
-This flag is important in twos complement arithmetic, but elsewhere it is rarely used. In the interest of simplicity, we'll say no more about it.
-
- Overflow flag: when an arithmetic operation produces a result
-   too large to be represented in a byte, V is set.
-
-The overflow flag is set during arithmetic operations if the result has yielded an invalid 2's complement result (e.g. adding to positive numbers and ending up with a negative result: 64 + 64 => -128). It is determined by looking at the carry between bits 6 and 7 and between bit 7 and the carry flag.
-
 ## Bit 7 N ~ Negative Flag
 
 The negative set everytime an arithmetic operation is performed. Whenever register A, X, Y is loaded with a value, the negative flag will be set with the topmost bit of the register being set (bit-7)[[6]](http://codebase64.org/doku.php?id=base:6502_registers). The official NesDev wiki claims that the flag is set as a result of an operation is negative and the flag is cleared if positive [[8]](http://nesdev.com/6502.txt). While the definitions are on the surface the same the authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) make clear that just loading values into the register will cause the flag to be reset with the latest sign, reducing potential confusing the definition provided by [[8]](http://nesdev.com/6502.txt) may cause.
