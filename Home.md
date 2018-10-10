@@ -15,6 +15,7 @@ This is an initial list of possible topics that the wiki could cover. However pl
 * [[Backgrounds]]
 * [[Scrolling backgrounds]]
 * [[Fixed point maths]]
+* [[Fixed Bit Length Encoding]]
 * [[Multiplication]]
 * [[Random number generation]]
 * [[Stack]]
