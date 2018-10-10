@@ -32,9 +32,9 @@ Joypad 2 D0 | 08  /
             |   /
              \/
 ```
-As the port was mostly used for additional controllers, most of the inputs are dedicated to detecting the digital inputs from said controllers, usually from a Four Score (Or Four-Players Adapter as it was known in Japan)[4] as this allowed the use of two additional controllers, as well as the 2 hard wired units, however the list of games that allowed the use of more than 2 controllers was quite limited in the grand scheme of things[5]. As seen on the diagram, pins 10, 11 and 12 are dedicated to writing to the $4016 register, which stores button states received from the controllers for the game to read
+As the port was mostly used for additional controllers, most of the inputs are dedicated to detecting the digital inputs from said controllers, usually from a Four Score (Or Four-Players Adapter as it was known in Japan)[4] as this allowed the use of two additional controllers, as well as the 2 hardwired units, however the list of games that allowed the use of more than 2 controllers was quite limited in the grand scheme of things[5]. As seen on the diagram, pins 10, 11 and 12 are dedicated to writing to the $4016 register, which stores button states received from the controllers for the game to read
 
-As mentioned before, the NES expansion port was more of a backup plan for Nintendo, and was never used by any officially licensed product, however it used a great deal in the homebrew and hacking communities to expand the capabilities of the system, as seen in this example[6] where someone utilized the expansion port to interact with a micro controller and a shared piece of SRAM that would allow the the user to create a message on the NES that would then be sent to a Twitter relay server.
+As mentioned before, the NES expansion port was more of a backup plan for Nintendo, and was never used by any officially licensed product, however it used a great deal in the homebrew and hacking communities to expand the capabilities of the system, as seen in this example[6] where someone utilized the expansion port to interact with a microcontroller and a shared piece of SRAM that would allow the user to create a message on the NES that would then be sent to a Twitter relay server.
 ```
                                         +-------\
                                  +5V -- |01   48| -- +5V
