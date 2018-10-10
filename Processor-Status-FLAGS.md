@@ -56,7 +56,7 @@ There are four instructions which can be used to change the value of the B flag:
 ## Bit 5 ~ Not In Use
 This flag is not in use, cannot be accessed by the programmer and is always set to 1.
 
-## Bit 6 O ~  Overflow Flag
+## Bit 6 V ~  Overflow Flag
 
 
 ## Bit 7 N ~ Negative Flag
