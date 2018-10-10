@@ -45,7 +45,7 @@ The interrupt mask flag is set when the program executes the `SEI` instruction. 
 ## Bit 3 D ~ Decimal Flag
 The decimal flag is used by the processor to determine what rules to obey during arithmetic addition and subtraction. If the flag is set it will use the Binary Coded Decimal (BCD) rules. This flag can be set with the `SED` instruction and reset with the `CLD`[[5](http://www.obelisk.me.uk/6502/registers.html)].
 
-While some authors suggest that the flag is easy to use and understand[10](http://www.6502.org/tutorials/decimal_mode.html), the authors of both [[6](http://codebase64.org/doku.php?id=base:6502_registers),[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php)] warn against the potential risks using it may have. For example, when accidentally left on it can cause some strange arithmetic bugs.
+While some authors suggest that the flag is easy to use and understand[[10]](http://www.6502.org/tutorials/decimal_mode.html), the authors of both [[6](http://codebase64.org/doku.php?id=base:6502_registers),[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php)] warn against the potential risks using it may have. For example, when accidentally left on it can cause some strange arithmetic bugs.
 
 ## Bit 4 B ~ Break Flag
 
