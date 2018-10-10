@@ -12,9 +12,14 @@ Cutting pin #4 of the CIC chip on the side loading style NES and attaching it to
 
 _NES10 chip. Red Highlight is where the pin to remove sits._
 
+### Increased protection
+
+To combat piracy Nintendo has added protection on the NES board. The board inside the NES will show it's revision number where it is marked NES-CPU- then a number. That number is the revision. 05 is an early model, 07 and 09 added some lockout protection, and 11 was the last version with the most lockout protection. Almost all unlicensed carts that use lockout defeaters will not work on a NES-CPU-11 system [5]. 
+
 ## References
 
 * [1] http://nesdev.com/NESTechFAQ.htm
 * [2] https://en.wikipedia.org/wiki/CIC_(Nintendo)
 * [3] https://taywee.github.io/NerdyNights/nerdynights/nesarchitecture.html
 * [4] https://www.thevintagegamers.com/2013/06/bypassing-the-nes10-lockout-chip-mod-tutorial/
+* [5] http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=4291
