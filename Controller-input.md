@@ -111,6 +111,7 @@ xxxD Bxxx
    | +---- Fire button (1: pressed)
    +------ Serial control knob data
 ```
+The Arkanoid Controller can be read from both $4016 and $4017 controller ports.
 
 ## References
 
