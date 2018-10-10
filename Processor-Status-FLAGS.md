@@ -40,7 +40,8 @@ appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has 
 
 ## The Negative Flag
 
-The negavite set everytime an arithmatic opertation is performed. Whenever register A,X, Y is loaded with a value, the negative flag will be set with the topmost bit of the register being set (bit-7)[[6]](http://codebase64.org/doku.php?id=base:6502_registers).
+The negative set everytime an arithmetic operation is performed. Whenever register A, X, Y is loaded with a value, the negative flag will be set with the topmost bit of the register being set (bit-7)[[6]](http://codebase64.org/doku.php?id=base:6502_registers). The official NesDev wiki claims that the flag is set as a result of an operation is negative and the flag is cleared if positive [[8]](http://nesdev.com/6502.txt). While the definitions are on the surface the same the authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) make clear that just loading values into the register will cause the flag to be reset with the latest sign, reducing potential confusing the definition provided by [[8]][http://nesdev.com/6502.txt](http://nesdev.com/6502.txt) may cause.
+
 ## References
 * [1] [CPU Status Flags Behavior](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
 * [2] [Non-Maskable Interrupt](https://wiki.nesdev.com/w/index.php/NMI)
@@ -49,3 +50,4 @@ The negavite set everytime an arithmatic opertation is performed. Whenever regis
 * [5][http://www.obelisk.me.uk/6502/registers.html](http://www.obelisk.me.uk/6502/registers.html)
 * [6][http://codebase64.org/doku.php?id=base:6502_registers](http://codebase64.org/doku.php?id=base:6502_registers)
 * [7][http://www.6502.org/tutorials/6502opcodes.html](http://www.6502.org/tutorials/6502opcodes.html)
+* [8][http://nesdev.com/6502.txt](http://nesdev.com/6502.txt)
