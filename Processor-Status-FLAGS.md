@@ -39,7 +39,8 @@ appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has 
 The zero flag is set when the result of an arithmetic operation equals 0. This includes loading values into registers. If the X register were to be loaded with a value of 0 the Zero Flag will be set. If the last operation did not result in a value of 0 the flag will be cleared. The authors of  [[9]](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php) claim that the zero flag "is probably the most important of the flags" sources [[6](http://codebase64.org/doku.php?id=base:6502_registers),[5](http://www.obelisk.me.uk/6502/registers.html),[8](http://nesdev.com/6502.txt)] do not attribute it any special importance.
 
 ## Bit 2 I ~ Interrupt mask
-The interrupt mask flag is set when the program executes the `SEI` instruction. If the bit is set, the computer will not honour program interrupts. To re-enable interrupts one must clear the flag using the `CLI` instruction[[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php), [5](http://www.obelisk.me.uk/6502/registers.html](http://www.obelisk.me.uk/6502/registers.html)]
+The interrupt mask flag is set when the program executes the `SEI` instruction. If the bit is set, the computer will not honour program interrupts. To re-enable interrupts one must clear the flag using the `CLI` instruction[[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php), 
+[5](http://www.obelisk.me.uk/6502/registers.html](http://www.obelisk.me.uk/6502/registers.html)]
 
 ## Bit 3 D ~ Decimal Flag
 
