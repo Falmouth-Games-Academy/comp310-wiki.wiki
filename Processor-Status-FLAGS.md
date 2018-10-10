@@ -40,12 +40,6 @@ appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has 
 
 ## The Negative Flag
 
-                Note that TXS (Transfer X to S) is not an arithmetic
-                operation. Also note that the BIT instruction affects
-                the Negative flag just like arithmetic operations.
-                Finally, the Negative flag behaves differently in
-                Decimal operations (see description below).
-
 The negavite set everytime an arithmatic opertation is performed. Whenever register A,X, Y is loaded with a value, the negative flag will be set with the topmost bit of the register being set (bit-7)[[6]](http://codebase64.org/doku.php?id=base:6502_registers).
 ## References
 * [1] [CPU Status Flags Behavior](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
