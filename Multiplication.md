@@ -54,7 +54,7 @@ Bit shifting in the assembly language can be done by using any of four instructi
 
 [2] [3]
 
-When using bit shifting to quickly multiply or divide an 8-bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit are unknown without a further instruction or knowledge of the context.
+When using bit shifting to quickly multiply or divide an 8-bit value by 2, it is best to use ASL or LSR over the rotation instructions as the contents of the carry flag which will populate the subsequently *empty* bit without a further instruction or knowledge of the context.
 
 It follows that to multiply or divide quickly by *powers of two*, these instructions can be repeated
 ```
@@ -78,17 +78,17 @@ Little endian:
 
 ```
 
-Note that care should be taken as to the computation order so as the carry flag correctly carries a carried value to the correct position in a subsequent 8-bit value. This method can also be used to represent values between zero and one by treating the high and low bytes as if they have a decimal point between them. In practise, *whole* number values can be read from the high byte, and the truncated low byte is used for subtle computations. More than two bytes may also be used.
+Note that care should be taken as to the computation order so as the carry flag correctly carries a carried value to the correct position in a subsequent 8-bit value. This method can also be used to represent values between zero and one by treating the high and low bytes as if they have a decimal point between them. In practice, *whole* number values can be read from the high byte, and the truncated low byte is used for subtle computations. More than two bytes may also be used.
 
 ## Binary multiplication
 
 #### Useful multiplication methods
 
-Many multiplication methods exist that can be used for a binary number system by a computer. *Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14]. Some methods change the representation to using a different base or *radix* other than binary [13], bit shifting the input binary numbers [6] or by adapting squaring algorithms using the formula `A*B = ((A+B)/2)^2 - ((A-B)/2)^2` to use a binary method [12]. Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcedental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method can be said to be correct for every system or circumstance [8].
+Many multiplication methods exist that can be used for a binary number system by a computer. *Booth's Algorithm* scans three bits at a time, searching for and efficiently processing strings of 0's or 1's [9], and modified versions can attempt to synthesise such strings and carry a common overlap [7], or over iterative arrays [14]. Some methods change the representation to using a different base or *radix* other than binary [13], bit shifting the input binary numbers [6] or by adapting squaring algorithms using the formula `A*B = ((A+B)/2)^2 - ((A-B)/2)^2` to use a binary method [12]. Rational approximation, CORDIC (an acronym for Coordinate Rotation Digital Computer and is a method of computing transcendental functions that uses mostly shifts and adds i.e. very few multiplications and division [15]), and large tables can be used although no single method can be said to be correct for every system or circumstance [8].
 
 #### Look up table
 
-With limited resources, a viable alternative for a system with a limited pool of values (e.g. if the total number of bombs are needed where there are between 10-15 enemies with between 4-7 bombs each), is a hard-coded look up table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the systems memory.
+With limited resources, a viable alternative for a system with a limited pool of values (e.g. if the total number of bombs are needed where there are between 10-15 enemies with between 4-7 bombs each), is a hard-coded lookup table. The cost of implementing an expensive multiplication algorithm must be weighed against the potential cost of storing all possible answers within the memory of the system.
 
 At the cost of some execution time and a little algebra, the stored table can be made much smaller. By considering the *difference between squares*, and using the squaring algorithm shown previously (sometimes rearranged to `a*b = (a + b)^2/4 - (a - b)^2/4`), we can do a multiplication with an addition, two subtractions, a couple of right shifts, and a couple of lookups in a table of squares [4].
 
@@ -132,7 +132,7 @@ Multiplication using Nikhilam Sutra [6]
 
 #### Negative numbers
 
-Most examples of of code given so far has been designed to work with unsigned number values. Bit shifting instructions  like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by either examining it's high bit or to subtract it from zero, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
+Most examples of code given so far have been designed to work with unsigned number values. Bit shifting instructions like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by either examining its high bit or to subtract it from zero, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
 
 ## Example code for the 6502 as shown on the [NesDev website](https://wiki.nesdev.com/w/index.php/8-bit_Multiply) [5]
 
