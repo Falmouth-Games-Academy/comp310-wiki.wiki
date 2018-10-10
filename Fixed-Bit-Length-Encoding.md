@@ -8,7 +8,7 @@ As you can see the first 4 values are 0 for all the data. This means we can effe
 
 ### 4 Bit Encoding Example Placeholder
 
-`left nibble
+left nibble
     lda data, y                read a byte from our data stream
     lsr
     lsr
@@ -18,7 +18,7 @@ As you can see the first 4 values are 0 for all the data. This means we can effe
     right nibble
     lda data, y                read a byte from our data stream
     and #$0F                    ANDing with #$0F zeros out the left side, 
-    jsr do_stuff`
+    jsr do_stuff
 
 
 ## Other Bit Length Encoding (5-bit)
