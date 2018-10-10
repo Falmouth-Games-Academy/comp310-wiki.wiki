@@ -31,6 +31,35 @@ Joypad 2 D0 | 08  /
 ```
 As the port was mostly used for additional controllers, most of the inputs are dedicated to detecting the digital inputs from said controllers, usually from a Four Score (Or Four-Players Adapter as it was known in Japan)[4] as this allowed the use of two additional controllers, as well as the 2 hard wired units, however the list of games that allowed the use of more than 2 controllers was quite limited in the grand scheme of things[5]. As seen on the diagram, pins 10, 11 and 12 are dedicated to writing to the $4016 register, which stores button states received from the controllers for the game to read
 
+As mentioned before, the NES expansion port was more of a backup plan for Nintendo, and was never used by any officially licensed product, however it used a great deal in the homebrew and hacking communities to expand the capabilities of the system, as seen in this example[6] where someone utilized the expansion port to interact with a micro controller and a shared piece of SRAM that would allow the the user to create a message on the NES that would then be sent to a Twitter relay server.
+```
+                                        +-------\
+                                 +5V -- |01   48| -- +5V
+                                 Gnd -- |02   47| -- Gnd
+                            Audio in -> |03   46| -- NC
+                                /NMI <- |04   45| -> out 2 ($4016 write data, bit 2)
+                                 A15 <- |05   44| -> out 1 ($4016 write data, bit 1)
+                                EXP9 ?? |06   43| -> out 0 ($4016 write data, bit 0, strobe on sticks)
+                                EXP8 ?? |07   42| ?? EXP0
+                                EXP7 ?? |08   41| ?? EXP1
+                                EXP6 ?? |09   40| ?? EXP2
+                                EXP5 ?? |10   39| ?? EXP3
+($4017 read strobe) /OE for joypad 2 <- |11   38| ?? EXP4
+                         joypad 1 D1 -> |12   37| -> /OE for joypad 1 ($4016 read strobe)
+                         joypad 1 D3 xx |13   36| xx joypad 1 D4
+                                /IRQ <> |14   35| xx joypad 1 D0
+                         joypad 2 D2 -> |15   34| -> duplicate of pin 37
+                         joypad 2 D3 xx |16   33| <- joypad 1 D2
+                 duplicate of pin 11 <- |17   32| <> CPU D0
+                         joypad 2 D4 xx |18   31| <> CPU D1
+                         joypad 2 D0 xx |19   30| <> CPU D2
+                         joypad 2 D1 -> |20   29| <> CPU D3
+                           Video out <- |21   28| <> CPU D4
+                           Audio out <- |22   27| <> CPU D5
+       unregulated power adapter vdd -- |23   26| <> CPU D6
+                     4.00MHz CIC CLK <- |24   25| <> CPU D7
+                                        +-------/
+```  
 
 ## References
 * [1]https://wiki.nesdev.com/w/index.php/Expansion_port
@@ -38,3 +67,4 @@ As the port was mostly used for additional controllers, most of the inputs are d
 * [3]https://www.engadget.com/2008/05/21/collection-of-strange-and-obscure-famicom-peripherals-controlle/?guccounter=1
 * [4]https://wiki.nesdev.com/w/index.php/Four_Score
 * [5]https://en.wikipedia.org/wiki/NES_Four_Score#Games
+* [6]https://hackaday.com/2015/05/01/tweeting-from-the-nes-expansion-port/
