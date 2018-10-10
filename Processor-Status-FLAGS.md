@@ -37,6 +37,10 @@ The contributor(s) of [[5]](http://www.obelisk.me.uk/6502/registers.html) have l
 The authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag is used in all four kinds of bit rotations.  Once more sources [[5]](http://www.obelisk.me.uk/6502/registers.html) and [[6]](http://codebase64.org/doku.php?id=base:6502_registers)
 appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has no mention of the carry flags importance when it comes to bit rotations. However, the opcodes in [[7]](http://www.6502.org/tutorials/6502opcodes.html) make reference to instructions that read the carry flag when performing bit shifts. 
 
+
+## The Zero Flag
+
+
 ## References
 * [1] [CPU Status Flags Behavior](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
 * [2] [Non-Maskable Interrupt](https://wiki.nesdev.com/w/index.php/NMI)
