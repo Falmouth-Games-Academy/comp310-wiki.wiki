@@ -68,6 +68,10 @@ notPressingAorB
 ```
 Code from [[3]](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
+## NES 4021 Hardware
+
+The 4021 controller for the NES is an 8-bit parallel to serial-shift register. ‘Serial input’ is the pin for the controller, this pin is ordinarily used to chain the output of one shift register into the next one as seen in the Four Score (Linked). The ‘Serial Input’ on the tail end of such a chain can be tied to ground or ‘Vcc’, which determines the state of the output after all bits have been shifted out. If the Serial input’ is grounded, the register produces a 0. If it tied to ‘Vcc’ then it produces a 1. In the NES’ case, the controller input is grounded. But because the signals from the controllers pass through an inverter before reaching the CPU, the register produces a 1 for all the reads after the first eight are done.[9]
+
 ## Optional controllers for the NES
 There were many controllers made for the NES by both Nintendo and third party companies. Most third party made controllers were created with specific games in mind. Below are a few examples of these optional controllers.
 
@@ -130,3 +134,5 @@ The Arkanoid Controller can be read from both $4016 and $4017 controller ports.
 [7] https://www.revolvy.com/page/Arkanoid-Controller
 
 [8] https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito
+
+[9] https://wiki.nesdev.com/w/index.php/Standard_controller 
