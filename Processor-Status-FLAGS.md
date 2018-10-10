@@ -1,7 +1,7 @@
 # Flags
  Processor status flags (P) come from the flags register, one of six architectural registers within the 6502 CPU family. P is composed of six one bit registers (instructions) which modify one or more bits[1]. 
 
-
+There is a lack of standardisation when it comes to the names of the flags. Within some of the sources cited below, they go into depth on more specialist uses of the particular registers, other sources give a brief and somewhat unhelpful description.
 
 ## Brief Overview
 ```
