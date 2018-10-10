@@ -102,11 +102,15 @@ The Arkanoid/ Vaus controller created by Taito was made to be used with the game
 
 [[8]](https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito)
 
-The controller consists of a black button at the top and a knob that could be spun a certain amount at the bottom.
+The controller consists of a black button at the top and a knob that could be spun a maximum of 180 degrees at the bottom.
 
-![Arkanoid game](https://media.classicgames.me/nes/15091/arkanoid-on-nes_x.png)
-
-[[9]](https://www.classicgames.me/arkanoid-on-nes.html)
+```7  bit  0
+---- ----
+xxxD Bxxx
+   | |
+   | +---- Fire button (1: pressed)
+   +------ Serial control knob data
+```
 
 ## References
 
@@ -125,5 +129,3 @@ The controller consists of a black button at the top and a knob that could be sp
 [7] https://www.revolvy.com/page/Arkanoid-Controller
 
 [8] https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito
-
-[9] https://www.classicgames.me/arkanoid-on-nes.html
