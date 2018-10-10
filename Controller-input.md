@@ -68,7 +68,10 @@ notPressingAorB
 ```
 Code from [[3]](https://wiki.nesdev.com/w/index.php/Controller_Reading)
 
-## NES Zapper
+## Optional controllers for the NES
+There were many controllers made for the NES by both Nintendo and third party companies. Most third party made controllers were created with specific games in mind. Below are a few examples of these optional controllers.
+
+### NES Zapper
 
 The NES Zapper is awesome:
 
@@ -92,6 +95,11 @@ The process of detection as declared in Nintendo's 1985 patent [6] reads:
 
 Implementation would require a check on each frame on whether the trigger button has been pressed (bit 4), and upon success, checking whether a target has been hit (some games such as *Wild Gunman* rely only upon the timing, not the direction the Zapper is pointing). The screen then goes entirely black. A check can be done here that the Zapper's light sensor sees the same black to counter cheating methods where a user would simply hold the Zapper to a light emitter flooding the sensor with light). After the black screen, a light coloured box can sequentially appear over each potential target then the light sensor checked. If the light sensor responds that it can see the light, then the program infers that the Zapper is pointing its light at that particular target. By timing, the light target specific *hit-boxes* the program can effectively deduce which target the Zapper was pointing at when the trigger was pulled [4] [5] [6].
 
+### The Arkanoid Controller
+![Arkanoid Controller](https://www.retrogames.co.uk/large.cgi?image=003327_a.jpg&ref=003327&save=)
+
+[[7](https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito)]
+
 ## References
 
 [1] https://en.wikipedia.org/wiki/Nintendo_Entertainment_System
@@ -105,3 +113,5 @@ Implementation would require a check on each frame on whether the trigger button
 [5] https://gaming.stackexchange.com/questions/128204/how-does-the-nes-zapper-work
 
 [6] [Nintendo patent for Zapper](https://patents.google.com/patent/US4813682A/en)
+
+[7] https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito
