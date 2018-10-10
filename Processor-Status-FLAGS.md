@@ -40,7 +40,7 @@ The zero flag is set when the result of an arithmetic operation equals 0. This i
 
 ## Bit 2 I ~ Interrupt mask
 The interrupt mask flag is set when the program executes the `SEI` instruction. If the bit is set, the computer will not honour program interrupts. To re-enable interrupts one must clear the flag using the `CLI` instruction[[9](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php), 
-[5](http://www.obelisk.me.uk/6502/registers.html](http://www.obelisk.me.uk/6502/registers.html)]
+[5](http://www.obelisk.me.uk/6502/registers.html)]
 
 ## Bit 3 D ~ Decimal Flag
 
