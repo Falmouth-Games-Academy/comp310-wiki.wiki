@@ -46,9 +46,9 @@ The player character was made up of just one individual sprite, this allowed for
 The boss character consisted of 16 sprites, so it wasn't possible to save every frame of the animation. Because of this, each frame of the animation was split into individual tiles and any tiles that remained unchanged from one frame to the next could be reused and only appear once in the spritesheet.
 #### Map Optimisation
 * **Grouping together tiles into meta tiles and meta-meta tiles:** Instead of making levels out of 8 by 8 pixel tiles (960 bytes per screen), small level tiles were grouped together into 16 by 16 pixel tiles (240 bytes per screen) and then once more into 32 by 32 pixel tiles, which used only 60 bytes for a screen of tiles.
-* **Level symmetry:** Further optimisation was attempted by making the levels symmetrical, requiring only 30 bytes per screen, however this was found to make the game less interesting to play.
-* **Unused bit and tile mirroring:** Because there were a limited number of meta-meta tiles (32 by 32 pixel tile groupings) in the tile-set, a spare bit was left on the tile. This unused bit was used shift the axis of where each individual row was mirrored, essentially allowing the row to be shifted along like a conveyor belt to any position.
-* **Hard mode levels:** Changing the palette allowed the player to distinguish the harder levels without much extra data. The majority of the level was kept the same, but several key tile locations were updated in order to create a harder level. Overall around 200 extra bytes were used to create these extra hard mode levels.
+* **Level symmetry:** Further optimisation was attempted by making the levels symmetrical, requiring only 30 bytes per screen, however, this was found to make the game less interesting to play.
+* **Unused bit and tile mirroring:** Because there were a limited number of meta-meta tiles (32 by 32-pixel tile groupings) in the tile-set, a spare bit was left on the tile. This unused bit was used to shift the axis of where each individual row was mirrored, essentially allowing the row to be shifted along like a conveyor belt to any position.
+* **Hard mode levels:** Changing the palette allowed the player to distinguish the harder levels with little extra data. The majority of the level was kept the same, but several key tile locations were updated in order to create a harder level. Overall around 200 extra bytes were used to create these extra hard mode levels.
 
 ### Game features [3]
 * Up to 4 simultaneous players
