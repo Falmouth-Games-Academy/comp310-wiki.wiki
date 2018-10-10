@@ -25,22 +25,34 @@ NVss DIZC
 
 See also: [Binary Coded Decimal rules](https://github.com/Falmouth-Games-Academy/comp310-wiki/wiki/Binary-Coded-Decimal)
 
-### The B Flag
-
-When referring to the B flag it is important to bear in mind that the CPU's status register does not actually contain a B flag bit. The B flag only exists in the status flag byte that is pushed onto the processor stack [4].
-
-There are four instructions which can be used to change the value of the B flag: NMI (non-maskable interrupt [2]), IRQ (Interrupt request [3]), BRK, PHP. The first two are software instructions and push the B flag to be 1. The second two are hardware interrupts and push the B flag to 0. 
-
-## The Carry Flag
-The contributor(s) of [[5]](http://www.obelisk.me.uk/6502/registers.html) have little to say about the carry flag. That the carry flag is changed if the last operation caused an overflow from either bit 7 or bit 0. It is common to see this bit cleared before comparison operation with the CLC flag. They also state how the bit is set or cleared during arithmetic operations, comparisons and during logical shifts. For instance a `CLC` instruction before an `ADC` instruction is necessary as the `ADC` (Add with carry) instruction takes into account the carry flag value. Similarly the `SEC` instruction is used before a `SBC` (subtract with carry) as it takes into account the **Not** carry flag value. The author(s) of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag can be used " as a 9th bit and lets you chain operations to calculate with bigger than 8-bit"[[6]](http://codebase64.org/doku.php?id=base:6502_registers). They do not elaborate on how this may be done, but the [[Multiplication]] page in this wiki has a good explanation. Care should be taken with using the carry flag as a 9th bit, as the carry flag is set by many different instructions and could be overwritten easily.
+## Bit 0 ~ Carry Flag
+The contributor(s) of [[5]](http://www.obelisk.me.uk/6502/registers.html) have little to say about the carry flag. That the carry flag is changed if the last operation caused an overflow from either bit 7 or bit 0. It is common to see this bit cleared before comparison operation with the CLC flag. They also state how the bit is set or cleared during arithmetic operations, comparisons and during logical shifts. For instance, a `CLC` instruction before an `ADC` instruction is necessary as the `ADC` (Add with carry) instruction takes into account the carry flag value. Similarly, the `SEC` instruction is used before an `SBC` (subtract with carry) as it takes into account the **Not** carry flag value. The author(s) of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag can be used " as a 9th bit and lets you chain operations to calculate with bigger than 8-bit"[[6]](http://codebase64.org/doku.php?id=base:6502_registers). They do not elaborate on how this may be done, but the [[Multiplication]] page in this wiki has a good explanation. Care should be taken with using the carry flag as a 9th bit, as the carry flag is set by many different instructions and could be overwritten easily.
 
 The authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) claim that the carry flag is used in all four kinds of bit rotations.  Once more sources [[5]](http://www.obelisk.me.uk/6502/registers.html) and [[6]](http://codebase64.org/doku.php?id=base:6502_registers)
 appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has no mention of the carry flags importance when it comes to bit rotations. However, the opcodes in [[7]](http://www.6502.org/tutorials/6502opcodes.html) make reference to instructions that read the carry flag when performing bit shifts. For more information see the [[Multiplication]] page on this wiki, Section *Bit Shifting*, sub-section *6502 instructions*. Note that not all bit shifting instructions use the value previously stored in the carry flag, although all instructions will overwrite that value.
 
+## Bit 1 ~ Zero Flag
 
-## The Negative Flag
+## Bit 2 ~ Interrupt mask
+
+## Bit 3 ~ Decimal Flag
+
+## Bit 4 ~ The B Flag
+
+When referring to the B flag it is important to bear in mind that the CPU's status register does not actually contain a B flag bit. The B flag only exists in the status flag byte that is pushed onto the processor stack [4].
+
+There are four instructions which can be used to change the value of the B flag: NMI (non-maskable interrupt [2]), IRQ (Interrupt request [3]), BRK, PHP. The first two are software instructions and push the B flag to be 1. The second two are hardware interrupts and push the B flag to 0.
+
+## Bit 5 ~ Not In Use
+This flag is not in use, cannot be accessed by the programmer and is always set to 1.
+
+## Bit 6 ~  Overflow Flag
+
+
+## Bit 7 ~ Negative Flag
 
 The negative set everytime an arithmetic operation is performed. Whenever register A, X, Y is loaded with a value, the negative flag will be set with the topmost bit of the register being set (bit-7)[[6]](http://codebase64.org/doku.php?id=base:6502_registers). The official NesDev wiki claims that the flag is set as a result of an operation is negative and the flag is cleared if positive [[8]](http://nesdev.com/6502.txt). While the definitions are on the surface the same the authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) make clear that just loading values into the register will cause the flag to be reset with the latest sign, reducing potential confusing the definition provided by [[8]](http://nesdev.com/6502.txt) may cause.
+
 
 ## References
 * [1] [CPU Status Flags Behavior](https://wiki.nesdev.com/w/index.php/CPU_status_flag_behavior)
