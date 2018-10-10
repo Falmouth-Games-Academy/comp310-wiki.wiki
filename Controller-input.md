@@ -98,7 +98,11 @@ Implementation would require a check on each frame on whether the trigger button
 ### The Arkanoid Controller
 ![Arkanoid Controller](https://www.retrogames.co.uk/large.cgi?image=003327_a.jpg&ref=003327&save=)
 
-[[7](https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito)]
+[[7]](https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito)
+
+![Arkanoid game](https://media.classicgames.me/nes/15091/arkanoid-on-nes_x.png)
+
+[[8]](https://www.classicgames.me/arkanoid-on-nes.html)
 
 ## References
 
@@ -115,3 +119,5 @@ Implementation would require a check on each frame on whether the trigger button
 [6] [Nintendo patent for Zapper](https://patents.google.com/patent/US4813682A/en)
 
 [7] https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito
+
+[8] https://www.classicgames.me/arkanoid-on-nes.html
