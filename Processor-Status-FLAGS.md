@@ -40,5 +40,5 @@ The contributor(s) of [[5]](http://www.obelisk.me.uk/6502/registers.html) have l
 * [2] [Non-Maskable Interrupt](https://wiki.nesdev.com/w/index.php/NMI)
 * [3] [Interrupt Request](https://wiki.nesdev.com/w/index.php/IRQ)
 * [4] [The B flag](http://nesdev.com/the%20%27B%27%20flag%20&%20BRK%20instruction.txt)
-* [5](http://www.obelisk.me.uk/6502/registers.html)
-* [6](http://codebase64.org/doku.php?id=base:6502_registers)
+* [5][http://www.obelisk.me.uk/6502/registers.html](http://www.obelisk.me.uk/6502/registers.html)
+* [6][http://codebase64.org/doku.php?id=base:6502_registers](http://codebase64.org/doku.php?id=base:6502_registers)
