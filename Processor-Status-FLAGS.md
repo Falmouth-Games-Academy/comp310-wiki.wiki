@@ -32,6 +32,7 @@ The authors of [[6]](http://codebase64.org/doku.php?id=base:6502_registers) clai
 appear to contradict as [[5]](http://www.obelisk.me.uk/6502/registers.html) has no mention of the carry flags importance when it comes to bit rotations. However, the opcodes in [[7]](http://www.6502.org/tutorials/6502opcodes.html) make reference to instructions that read the carry flag when performing bit shifts. For more information see the [[Multiplication]] page on this wiki, section *Bit Shifting*, sub-section *6502 Instructions*. Note that not all bit shifting instructions use the value previously stored in the carry flag, although all instructions will overwrite that value.
 
 ## Bit 1 Z ~ Zero Flag
+The zero flag is set when the result of an arithmetic operation equals 0. This includes loading values into registers. If the X register were to be loaded with a value of 0 the Zero Flag will be set. If the last operation did not result in a value of 0 the flag will be cleared. The authors of  [[9]](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php) claim that the zero flag "is probably the most important of the flags" sources [[6](http://codebase64.org/doku.php?id=base:6502_registers),[7](http://www.6502.org/tutorials/6502opcodes.html),[8](http://nesdev.com/6502.txt)] do not attribute it any special importance.
 
 ## Bit 2 I ~ Interrupt mask
 
@@ -63,3 +64,4 @@ The negative set everytime an arithmetic operation is performed. Whenever regist
 * [6][http://codebase64.org/doku.php?id=base:6502_registers](http://codebase64.org/doku.php?id=base:6502_registers)
 * [7][http://www.6502.org/tutorials/6502opcodes.html](http://www.6502.org/tutorials/6502opcodes.html)
 * [8][http://nesdev.com/6502.txt](http://nesdev.com/6502.txt)
+* [9][https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php](https://www.atarimagazines.com/compute/issue53/047_1_All_About_The_Status_Register.php)
