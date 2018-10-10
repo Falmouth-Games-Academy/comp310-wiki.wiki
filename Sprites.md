@@ -43,7 +43,7 @@ Due to the graphics and colour palette limitations, it's hard to have large imag
 
 [Little Medusa Screenshot split [5]](https://megacatstudios.com/blogs/press/sprite-layering-on-the-nes)
 
-Above shows a cutscene from Little Medusa that uses sprite layering to improve the scene. The face, hair and water are rendered on a separate sprite layer to the rest of the body. Firstly this makes the face stand out more since it uses a different colour palette, and secondly the water flickers each frame to create a translucent effect. 
+Above shows a cutscene from Little Medusa that uses sprite layering to improve the scene. The face, hair and water are rendered on a separate sprite layer to the rest of the body. Firstly this makes the face stand out more since it uses a different colour palette, secondly, the water flickers each frame to create a translucent effect. 
 
 ## Sprite Restrictions
 As mentioned previously there is a maximum number of sprites allowed on screen at a time. There is also a maximum of 8 sprites drawn on each line.
