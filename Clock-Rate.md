@@ -14,3 +14,4 @@ Here are the main differences between NTSC and PAL PPU's:
 * [2] [Google Converter](https://www.google.co.uk/search?rlz=1C1GCEA_enGB817GB817&ei=ca-8W5_LKunZgAbF6J-YDQ&q=1+gigahertz+to+megahertz&oq=1+gigahertz+to+megahertz&gs_l=psy-ab.3..35i39k1j0i22i30k1l7.958.1064.0.1192.2.2.0.0.0.0.92.151.2.2.0....0...1c.1.64.psy-ab..0.2.150...0.0.BflfCMJiawo)
 * [3] [Clock Rate Nesdev](http://wiki.nesdev.com/w/index.php/Clock_rate)
 * [4] [Clock Rate vs IPC](https://dl.acm.org/citation.cfm?id=339691)
+* [5] [Dynamic IPC/Clock Rate Optimization](https://ieeexplore.ieee.org/abstract/document/694788)
