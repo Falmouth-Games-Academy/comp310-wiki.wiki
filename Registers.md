@@ -36,6 +36,30 @@ The Y register has lots of similar instructions to the X register, but it has th
 
 Note that some say that this diagram is not complete, "It is good for explanatory purposes, but omits a lot of detail." [[6]](https://www.quora.com/How-come-the-X-and-Y-registers-in-a-MOS-6502-Atari-C64-Apple-II-etc-can-be-incremented-decremented-and-compared-if-theyre-not-connected-to-the-ALU-as-shown-in-the-link)
 
+## Picture Processing Unit's Registers
+
+The PPU has 8 registers in the CPU which are memory-mapped. These usually are situated between memory positions $2000 - $2007 [[6]](https://wiki.nesdev.com/w/index.php/PPU_registers). These addresses are Memory Mirrored [[7]](https://wiki.nesdev.com/w/index.php/Mirroring) in every 8 bytes between $2008 and $3FFF. This means that the memory may be accessed at multiple addresses, causing what seems to be duplication. This is occurs when a full address is not completly decoded (when the chip ignores one or more address lines). These addresses are incompletely decoded as this would take a lot more pins on a chip. Hence this was used to reduce the amount of hardware needed to create the NES. 
+
+### PPU Registers, Addresses
+
+PPUCTRL - $2000 - Used to help the CPU and PPU communicate
+
+PPUMASK - $2001 - Controls the rendering of sprites and backgrounds and colour effects.
+
+PPUSTATUS - $2002 - Reflects the states of various functions inside the PPU. Often used to determine timing, like at what pixel to draw a certain sprite.
+
+OAMADDR - $2003 - Controls the address of the OAM (Object Attribute Memory) to access. OAM is the internal memory used to contain the list of sprites to display [[8]](https://wiki.nesdev.com/w/index.php/PPU_OAM).
+
+OAMDATA - $2004 - Allows you to write OAM data.
+
+PPUSCROLL - $2005 - Used to control which pixel from the nametable should be rendered in the top left corner of the screen.
+
+PPUADDR - $2006 - Writes to VRAM to allow the PPU and CPU to share information from each others memory. As the two are not on the same bus they cannot share their memory without this.
+
+PPUDATA - $2007 - Read/Write to the VRAM data register.
+
+OAMDMA - $4014 - Port located on the CPU. Can be used to load bytes from the CPU to the PPU's internal OAM.
+
 ## Bonus Content
 
 While the 6502 had few registers compared with similar CPUs at that time. It contained instruction sets for an addressing mode called "zero page". This mode could "reference the first 256 words ($0000 - $00FF) in memory"[4]. Developers could consider these slots like registers as the opcodes required less program memory and fewer CPU cycles.[4]
@@ -50,3 +74,9 @@ While the 6502 had few registers compared with similar CPUs at that time. It con
 [4] https://spectrum.ieee.org/tech-history/silicon-revolution/chip-hall-of-fame-mos-technology-6502-microprocessor
 
 [5] http://nesdev.com/6502.txt
+
+[6] https://wiki.nesdev.com/w/index.php/PPU_registers
+
+[7] https://wiki.nesdev.com/w/index.php/Mirroring
+
+[8] https://wiki.nesdev.com/w/index.php/PPU_OAM
