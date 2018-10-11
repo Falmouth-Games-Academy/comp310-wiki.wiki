@@ -18,6 +18,16 @@ The NES four score was an accessory released in 1990 which enabled you and three
 
 ![NES Four Score](https://upload.wikimedia.org/wikipedia/commons/7/7c/NES-Four-Score.jpg)
 
+## Power Pad
+The Power Pad is a floor mat game controller for the NES. It is a grey mat with twelve pressure-sensors embedded between two layers of flexible plastic. It was originally developed by Bandai. It was known in Japan as 'Family Trainer' when it was released in 1986, and as 'Family Fun Fitness' both in North America and Europe in 1987 and 1988 respectively. Nintendo soon acquired the rights from Bandai, and renamed it 'Power Pad' only in North America, the remaining 'Family Fun Fitness' mats were recalled from stores to be re-branded. Bandai retained the rights to the product outside of North America.[7]
+
+The Power Pad accessory when in use is to be laid out in front of the video display you are using for the various games it is compatible for. Normally games would require the Power Pad to be plugged into the second NES controller port, leaving the first NES controller port for a standard controller to select options within the game. To use to Power Pad, players step on the large buttons, there are two illustrated sides to the mat, Side A has eight buttons and Side B has 12 buttons. [7]
+
+Games using the Power Pad often tested players on their timing, coordination and memory. [Here is a list of compatible games](https://en.wikipedia.org/wiki/Power_Pad)
+
+![NES Power Pad](https://en.wikipedia.org/wiki/Power_Pad#/media/File:NES-power-pad.jpg) 
+
+
 ## References
 
 * [1] https://en.wikipedia.org/wiki/Arkanoid
@@ -26,6 +36,7 @@ The NES four score was an accessory released in 1990 which enabled you and three
 * [4] http://famicomworld.com/system/other/3d-system/
 * [5] https://en.wikipedia.org/wiki/NES_Four_Score
 * [6] http://famicomblog.blogspot.com/2012/02/famicom-3d-system-bought-it-tried-it.html
+* [7] https://en.wikipedia.org/wiki/Power_Pad
 
 [List of Nintendo Entertainment System accessories](https://en.wikipedia.org/wiki/List_of_Nintendo_Entertainment_System_accessories)
 
