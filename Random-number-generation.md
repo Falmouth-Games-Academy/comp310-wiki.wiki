@@ -92,6 +92,6 @@ The contributors of [13] recommend using the method described in [3] for the act
 
 [11] Park, Stephen K., and Keith W. Miller. ["Random number generators: good ones are hard to find."](https://www.chemie.unibas.ch/~steinhauser/teaching/FS2014/AdvancedMethInCompSci/MC_LectureHandout_2.pdf) *Communications of the ACM* 31.10 (1988): 1192-1201
 
-[13]http://forums.nesdev.com/viewtopic.php?t=6757
+[13] http://forums.nesdev.com/viewtopic.php?t=6757
 
-[14]http://codebase64.org/doku.php?id=base:small_fast_8-bit_prng
+[14] http://codebase64.org/doku.php?id=base:small_fast_8-bit_prng
