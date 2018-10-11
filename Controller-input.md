@@ -9,7 +9,7 @@ Controller 1 has the address $4016
 Controller 2 has the address $4017
 
 NES Controllers have 8 buttons each of which corresponds to a different bit.
-Each time LDA $4016 or LDA $4017 is called it will cycle through the different buttons, the first time it will correspond to the ‘A’ button and then the next time it will be the ‘B’ button and so on. This means it will have to be called 7 times before getting to the ‘left’ button.
+Each time LDA $4016 or LDA $4017 is called it will cycle through the different buttons, the first time it will correspond to the ‘A’ button and then the next time it will be the ‘B’ button and so on. This means it will have to be called 7 times before getting to the ‘left’ button. This is the only way to call the different buttons; there is no other way to reference the buttons.
 
     (1) A
     (2) B
