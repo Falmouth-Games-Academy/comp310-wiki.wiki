@@ -132,7 +132,7 @@ Multiplication using Nikhilam Sutra [6]
 
 #### Negative numbers
 
-Most examples of code given so far have been designed to work with unsigned number values. Bit shifting instructions like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by either examining its high bit or to subtract it from zero, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
+Most examples of code given so far have been designed to work with unsigned number values. Bit shifting instructions like LSR and ROR are not sign preserving [4]. The simplest solution is to compute the sign of the result by either examining it's high bit or to subtract it from zero, compute the multiple as if they are both positive, then apply the computed sign to the result [4].
 
 ## Example code for the 6502 as shown on the [NesDev website](https://wiki.nesdev.com/w/index.php/8-bit_Multiply) [5]
 
