@@ -28,3 +28,6 @@ The NES four score was an accessory released in 1990 which enabled you and three
 * [6] http://famicomblog.blogspot.com/2012/02/famicom-3d-system-bought-it-tried-it.html
 
 [List of Nintendo Entertainment System accessories](https://en.wikipedia.org/wiki/List_of_Nintendo_Entertainment_System_accessories)
+
+## Discussion 
+[Here is a list of all the accessories for the NES!](https://en.wikipedia.org/wiki/List_of_Nintendo_Entertainment_System_accessories)
