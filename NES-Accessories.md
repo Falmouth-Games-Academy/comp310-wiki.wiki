@@ -5,6 +5,9 @@ The Famicom 3D System was an exclusive accessory, only available in Japan. It's 
 
 ![Famicom 3D System](https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Famicom-3D-System.jpg/1920px-Famicom-3D-System.jpg)
 
+
+
 ## References
 
 * [1] https://en.wikipedia.org/wiki/Arkanoid
+* [2] https://en.wikipedia.org/wiki/Famicom_3D_System
