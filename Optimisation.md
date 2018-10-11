@@ -3,7 +3,7 @@
 * Speed optimization(code executes in fewer cycles)
 * Size optimization(code takes up fewer bytes)
 * Constant-executing-time optimization (code executes in a constant number of cycles no matter what it has to do)
-* RAM usage optimization (use as few variables as possible)
+* RAM usage optimization (See * [[Fixed Bit Length Encoding]]) 
 ## Zero Page[2]  
 Every memory address from 0000 to 00FF is called the Zero-page and Is where all of your variables are placed.
 The 6502 has a special addressing mode for this memory area. 
