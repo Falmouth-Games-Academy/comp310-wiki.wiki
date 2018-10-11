@@ -25,7 +25,7 @@ The Power Pad accessory when in use is to be laid out in front of the video disp
 
 Games using the Power Pad often tested players on their timing, coordination and memory. [Here is a list of compatible games](https://en.wikipedia.org/wiki/Power_Pad)
 
-![NES Power Pad](https://en.wikipedia.org/wiki/Power_Pad#/media/File:NES-power-pad.jpg) 
+![NES Power Pad](https://i2.wp.com/gameoctane.com/wp-content/uploads/2016/08/nes_powerpad_box_front.jpg?fit=475%2C259&ssl=1) 
 
 
 ## References
