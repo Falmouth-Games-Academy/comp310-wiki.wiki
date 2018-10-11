@@ -9,7 +9,7 @@ To clear this up, 25 colours can be shown at once, 13 background colours (which 
 
 [Figure 1 [5]](http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png)
 
-In the colour pallet you may notice the lack of a ‘good’ yellow, this is because of how they chose the colours. A source suggests [[8]](https://www.quora.com/Why-in-the-NES-palette-of-64-colors-wasnt-a-good-yellow-included) that they have used a colour wheel to pick the colours. Between each colour it is equal rotation around the wheel and because of the small amount of colours available to be stored yellow has been skipped. It seems odd that they haven't changed the method to allow for a yellow instead of other colours that aren't as popular.
+In the colour pallet you may notice the lack of a ‘good’ yellow, this is because of how they chose the colours. A source suggests [[8]](https://www.quora.com/Why-in-the-NES-palette-of-64-colors-wasnt-a-good-yellow-included) that they have used a colour wheel to pick the colours. Between each colour it is equal rotation around the wheel and because of the small amount of colours available to be stored yellow has been skipped. It seems odd that they haven't changed the method to include a yellow in the pallet instead of other colours that aren't as popular.
 
 ## Picture Processing Unit
 Picture Processing Unit also referred to as the PPU or NES PPU was created to work on Cathode Ray Tube (CRT) TVs in the 1980s. The PPU like TVs at that time drew the pixels onto the screens starting at the bottom from left to right in rows for each frame.
