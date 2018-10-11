@@ -7,6 +7,13 @@ Maintainable code should be easy to read, understand, change, change without bre
 ## Assembly Code Maintainability
 Assembly language consists mainly of symbols, numbers and random letters which of course make it impossible to understand by anyone who is not an expert in assembly or didn't write the code themselves[[3]](http://www.sourceformat.com/coding-standard-asm-assembly.htm#HEADING1-405).
 
+## Comments
+As Assembly code is made of up of symbols, numbers and random letters it is especially important to add comments to your code when using assembly. "They are not just for other people to read - you read your own code more often than others do" [[6]](https://www.d.umn.edu/~gshute/asm/comments.xhtml). They are especially important for you as the programmer because it is difficult for anyone who is not an expert in Assembly to effectively read code, which can make debugging much more difficult to do without comments to remind you what the code is doing.
+
+In assembly comments are done using semi-colon. For example: 
+
+    TXA         ; Transfers the value currently stored in X to be stored in A 
+
 ## Macros and Subroutines
 When programming assembly code, there will be times when lines of code are being repeated. One of the key ways of dealing with this repeated code is through the use of macros and subroutines.
 
@@ -70,3 +77,4 @@ AddTogether .macro
 * [3] http://www.sourceformat.com/coding-standard-asm-assembly.htm#HEADING1-405
 * [4] http://wilsonminesco.com/StructureMacros/
 * [5] http://www.promodel.com/onlinehelp/ProModel/80/C-06%20-%20Subroutines%20vs.%20Macros.htm
+* [6] https://www.d.umn.edu/~gshute/asm/comments.xhtml
