@@ -36,6 +36,20 @@ else
     y += 1                         // increment coarse Y
   v = (v & ~0x03E0) | (y << 5)     // put coarse Y back into v
 ```
+## Common Errors
+Two common errors that can occur when implementing scrolling backgrounds are:
+
+* A delay in the scroll being applied. This tends to happen when the non-maskable interrupt takes too long and so the PPUSCROLL is not set before the end of vblank. It is advised to stick to a maximum of 64 bytes per nametable per NMI. Otherwise too much data is being processed.[1]
+* Using PPUADDR before PPUSCROLL. As they use the same register they will overwrite each other. If PPUADDR is used after PPUSCROLL, you must then use PPUSCROLL again. [1]
+
+
+## Single Scroll
+In most single player games only one scroll is needed. This is relatively simple to do on the NES as you only need to write to register $2000 once and register $2005 twice per vblank to get a scrolling effect. 
+The low two bits of $2000 select which of the four nametables to use.
+The first write to $2005 specifies the X scroll, in pixels.
+The second write to $2005 specifies the Y scroll, in pixels. [1]
+
+This works as the writing to $2005 uses a toggle to specify which write is taking place either the X or Y locations. If the status of the toggle is unknown then it can and should be reset by reading from $2002 before the first write to $2005.[1]
 
 ## References
 * [1] [PPU Scrolling Nesdev](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
