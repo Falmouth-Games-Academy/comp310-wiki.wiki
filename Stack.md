@@ -13,8 +13,70 @@ The 6502 implements a descending Stack, starting at $FF and growing downward as 
 
 [[4]](https://upload.wikimedia.org/wikipedia/commons/b/b4/Lifo_stack.png)![Stack Image ](https://upload.wikimedia.org/wikipedia/commons/b/b4/Lifo_stack.png)
 
+## Implementing Stacks in Assembly
+### Pushing to the stack
+>     
+    _init:
+      ldx #$ff	; Set the stack pointer to $FF
+      txs		; (e.g. $01FF)
+
+    _pushstack:
+      lda #$e0	; Push value $e0 on to the stack.
+      pha		; $01FF now contains $e0, and S is now $FE.
+
+      ldy #$bb	; Push value $bb on to the stack.
+      tya
+      pha		; $01FE now contains $bb, and S is now $FD.
+
+      txa
+      pha		; Push value $ff (from the _init routine) on to the stack.
+    		; $01FD now contains $ff, and S is now $FC.
+
+[3]
+
+**Code rundown:**
+
+LDX - Load X Index With Memory.
+
+LDA - Load Accumulator With Memory.
+
+LDY - Load Y Index With Memory.
+
+PHA - Push Accumulator
+
+TYA - Transfer Y to A
+
+TXA - Transfer X to A
+
+[5]
+
+### Pulling from the stack
+>
+    _pullstack:
+      pla		; Pull the value $ff off the stack, and put it into the accumulator.
+      tax		; S now becomes $FD.
+
+      pla		; Pull the next value ($bb) off the stack, and put it into the X register.
+      tay		; S now becomes $FE.
+
+      pla		; Pull $e0 off the stack, and put it into the Y register.
+    		; S now becomes $FF -- which is where we started!
+
+[3]
+
+**Code Rundown:**
+
+PLA - Pull Accumulator
+
+TAX - Transfer A to X
+
+TAY - Transfer A to Y
+
+[5]
+
 ## References
 * [1]https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
 * [2]https://en.wikipedia.org/wiki/All_nearest_smaller_values
 * [3]https://wiki.nesdev.com/w/index.php/Stack
 * [4]https://upload.wikimedia.org/wikipedia/commons/b/b4/Lifo_stack.png
+* [5]http://www.6502.org/tutorials/6502opcodes.html#PHA
