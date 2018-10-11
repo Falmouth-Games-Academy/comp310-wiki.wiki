@@ -1,4 +1,4 @@
-Fixed-point arithmetic/maths is a data type used for a number that has a fixed amount of digits before or after the radix/decimal point [1]. Fixed-point representation is a much more simplistic and less computationally demanding than floating-point numbers. Some older or cheaper microprocessors do not have an FPU (floating point unit) which means that fixed point numbers offer both improved accuracy and performance on these machines. They are useful for representing fractional values, commonly in base 2 or 10.
+Fixed-point arithmetic/maths is a data type used for a number that has a fixed amount of digits before or after the radix/decimal point [1]. Fixed-point representation is a much more simplistic and less computationally demanding than floating-point numbers. The author of [4] disagrees with the "simplistic" part of this statement. In [4], the author describes fixed-point maths as "much less convenient" to work with. Some older or cheaper microprocessors do not have an FPU (floating point unit) which means that fixed point numbers offer both improved accuracy and performance on these machines. They are useful for representing fractional values, commonly in base 2 or 10.
 
 ![Differences between fixed point data type](https://www.electronicdesign.com/sites/electronicdesign.com/files/WTDNumbers_Fig.png)
 [Figure 1](https://www.electronicdesign.com/embedded-revolution/what-s-difference-between-fixed-point-floating-point-and-numerical-formats)
@@ -19,3 +19,4 @@ Most computer programming languages don't include support for fixed-point math b
 * [1] [Fixed-point arithmetic Wikipedia](https://en.wikipedia.org/wiki/Fixed-point_arithmetic)
 * [2] [Fixed Point Maths lecture slides](https://webpages.uncc.edu/~jmconrad/ECGR6185-2007-01/notes/UNCC-IESLecture23%20-%20Fixed%20Point%20Math.pdf)
 * [3] [Fixed-Point Slideshow](https://www.slideshare.net/dabler/fixed-point)
+* [4] https://spin.atomicobject.com/2012/03/15/simple-fixed-point-math/
