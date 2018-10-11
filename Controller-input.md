@@ -123,7 +123,7 @@ The Arkanoid Controller can be read from both $4016 and $4017 controller ports.
 
 [2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
 
-[3]https://wiki.nesdev.com/w/index.php/Controller_Reading
+[3] https://wiki.nesdev.com/w/index.php/Controller_Reading
 
 [4] https://wiki.nesdev.com/w/index.php/Zapper
 
