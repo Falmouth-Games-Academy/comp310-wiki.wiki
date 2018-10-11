@@ -34,6 +34,8 @@ The Y register has lots of similar instructions to the X register, but it has th
 
 ![Imgur](https://i.imgur.com/VnVUzGP.png)[[3]](http://www.weihenstephan.org/~michaste/pagetable/6502/6502.jpg)
 
+Note that some say that this diagram is not complete, "It is good for explanatory purposes, but omits a lot of detail." [[6]](https://www.quora.com/How-come-the-X-and-Y-registers-in-a-MOS-6502-Atari-C64-Apple-II-etc-can-be-incremented-decremented-and-compared-if-theyre-not-connected-to-the-ALU-as-shown-in-the-link)
+
 ## Bonus Content
 
 While the 6502 had few registers compared with similar CPUs at that time. It contained instruction sets for an addressing mode called "zero page". This mode could "reference the first 256 words ($0000 - $00FF) in memory"[4]. Developers could consider these slots like registers as the opcodes required less program memory and fewer CPU cycles.[4]
