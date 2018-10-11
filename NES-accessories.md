@@ -15,7 +15,7 @@ The glasses used the shutter glass 3D method, this uses LCDs in the left and rig
 The system was a commercial failure, which is why it never released outside of Japan [2]. 
 
 ## NES Four Score
-The NES four score was an accessory released in 1990 which enabled you and three friends to play together on the same console. It came with a boost button which allowed turbo pushing of the A & B buttons. Alternatively it could be used as an extender for your controller which seems very pointless [[5]](https://en.wikipedia.org/wiki/NES_Four_Score)
+The NES four score was an accessory released in 1990 which enabled you and three friends to play together on the same console. It came with a boost button which allowed turbo pushing of the A & B buttons. Alternatively it could be used as an extender for your controller which seems very pointless [[5]](https://en.wikipedia.org/wiki/NES_Four_Score). It was able to be used on 25 games! [[5]](https://en.wikipedia.org/wiki/NES_Four_Score)
 
 ![NES Four Score](https://upload.wikimedia.org/wikipedia/commons/7/7c/NES-Four-Score.jpg)
 
