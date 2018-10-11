@@ -288,7 +288,7 @@ Assuming no page crossings and zero page, this routine takes 17-403 cycles, thou
 
 ### Summary
 
-Given the limited resources of the NES architecture, and the potential limited range of required multiplications in the context of game development, repeating additions or the use of a look up table is highly recommended. Especially if using a squaring algorithm to spread the cost between stored values in memory and some computation cycles. As an exercise, and for the specific use cases with uncertain parameters, Vedic mathematics offers interesting solutions. Although with the computation cost, effort should be made to redesign the use case to use an simpler method.
+Given the limited resources of the NES architecture, and the potential limited range of required multiplications in the context of game development, repeating additions, bit shifting, or the use of a look up table is highly recommended. Especially if using a squaring algorithm to spread the cost between stored values in memory and some computation cycles. As an exercise, and for the specific use cases with uncertain parameters, Vedic mathematics offers interesting solutions. Although with the computation cost, effort should be made to redesign the use case to use an simpler method.
 
 ## References
 
