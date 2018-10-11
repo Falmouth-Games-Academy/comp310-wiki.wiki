@@ -173,6 +173,8 @@ noadd:
 .endproc
 ```
 
+Assuming no page crossings and zero page, this routine takes 137-169 cycles, not counting the JSR to call it. (Each non-zero bit in A adds 4 cycles [5].
+
 #### Tepples unrolled
 ```
 ; @param A one factor
@@ -201,6 +203,9 @@ mul8_multiply:
 mul8_early_return:
     rts
 ```
+
+The code takes up 70 bytes and runs in 120 cycles or less [5].
+
 
 #### Bregalad
 ```
@@ -231,6 +236,7 @@ Multiply:
 	ldy Res2
 	rts
 ```
+Assuming no page crossings and zero page, this routine takes 184-320 cycles, not counting the JSR to call it. (Each non-zero bit in A adds 17 cycles [5].
 
 #### Frantik
 ```
@@ -277,6 +283,12 @@ temp = $02              ; temp storage
 +end:
 .endm
 ```
+
+Assuming no page crossings and zero page, this routine takes 17-403 cycles, though it is an in-place macro generating 46 bytes of new code each time it is used [5].
+
+### Summary
+
+Given the limited resources of the NES architecture, and the potential limited range of required multiplications in the context of game development, repeating additions or the use of a look up table is highly recommended. Especially if using a squaring algorithm to spread the cost between stored values in memory and some computation cycles. As an exercise, and for the specific use cases with uncertain parameters, Vedic mathematics offers interesting solutions. Although with the computation cost, effort should be made to redesign the use case to use an simpler method.
 
 ## References
 
