@@ -1,4 +1,6 @@
-The CIC/10NES is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2]. A side effect of this was that licensed games that had a build of dust/dirt or that were misaligned would not be able to communicate with the chip properly, hence causing the NES to restart [4].
+The CIC/10NES is a chip which was installed inside the NES (the lock) [2] which looks for a similar chip which is contained within official Nintendo game cartridges (the key) [2]. These two chips establish a communications protocol which allows the NES to come out of reset mode. This security measure required developers for the NES to purchase a licence for their game from Nintendo [1]. This chip aimed to prevent the sale of pirated games and also allowed for regional lockout of games [2]. A side effect of this was that licensed games that had a build of dust/dirt or that were misaligned would not be able to communicate with the chip properly, hence causing the NES to restart [4]. Nintendo patented the used to create the CIC under the US Patent 4799635A, which restricted others from creating similar chips [6]. The date for this copyright patent expired in 2006 but still prevents others from making programs using the exact code copied from Nintendo, however clones do exist that use different code, such as Krikzz' CIC Clone [7]. 
+
+
 
 ## Getting Around the Protection
 ### Voltage Spikes
@@ -23,3 +25,5 @@ To combat piracy Nintendo has added protection on the NES board. The board insid
 * [3] https://taywee.github.io/NerdyNights/nerdynights/nesarchitecture.html
 * [4] https://www.thevintagegamers.com/2013/06/bypassing-the-nes10-lockout-chip-mod-tutorial/
 * [5] http://nintendoage.com/forum/messageview.cfm?catid=22&threadid=4291
+* [6] https://patents.google.com/patent/US4799635
+* [7] https://things.bleu255.com/moddingfridays/Multi-Region_NES_CIC_Clone
