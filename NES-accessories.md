@@ -23,6 +23,8 @@ The Power Pad is a floor mat game controller for the NES. It is a grey mat with 
 
 The Power Pad accessory when in use is to be laid out in front of the video display you are using for the various games it is compatible for. Normally games would require the Power Pad to be plugged into the second NES controller port, leaving the first NES controller port for a standard controller to select options within the game. To use to Power Pad, players step on the large buttons, there are two illustrated sides to the mat, Side A has eight buttons and Side B has 12 buttons. [7]
 
+The Power Pad was the earliest version of floor mat controller, it is classed as a soft mat, compared to 'hard mats' which you would most commonly find in arcades. The Power Pad was the earliest successful crossover of gaming consoles and traditional exercise, which paved the way for more games to be made for the next generation of the Power Pad. Compared to the exercise games you can get today the Power Pad seems like a obsolete accessory but when it was first released it was one of a kind, and introduced a whole new genre in games.
+
 Games using the Power Pad often tested players on their timing, coordination and memory. [Here is a list of compatible games](https://en.wikipedia.org/wiki/Power_Pad)
 
 ![NES Power Pad](https://i2.wp.com/gameoctane.com/wp-content/uploads/2016/08/nes_powerpad_box_front.jpg?fit=475%2C259&ssl=1) 
