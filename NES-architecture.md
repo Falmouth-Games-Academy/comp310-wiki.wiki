@@ -54,6 +54,8 @@ periodTableHi:
 ``` 
 [[9]](https://wiki.nesdev.com/w/index.php/APU_period_table) The table above shows the addresses for the pulse waves and triangle wave to imitate piano keys. The difference between pulse and triangle is pulse makes a sound 1 octave higher when given the same address as triangle.
 
+See [[Sound and music]] for more information about sounds and music on the NES.
+
 ## Controllers 
 The game console's controller is built with ease in mind, featuring a rectangular design with a four button layout, as well as a cross-shaped joypad replacing previous bulkier joysticks. The NES controllers were among the first of their kind for providing onboard circuitry [1]. This allowed a system that could expand to the use of 4 controllers and other devices such as the various other devices such as the 'NES Zapper', ' Power Glove' and 'NES Advantage'. 
 
