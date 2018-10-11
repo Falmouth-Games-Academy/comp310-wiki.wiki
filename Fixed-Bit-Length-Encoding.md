@@ -22,7 +22,7 @@ right nibble
     and #$0F                   ANDing with #$0F zeros out the left side, 
     jsr do_stuff
 ```
-
+Source [1](https://wiki.nesdev.com/w/index.php/Fixed_Bit_Length_Encoding)
 
 ## Other Bit Length Encoding (5-bit)
 
