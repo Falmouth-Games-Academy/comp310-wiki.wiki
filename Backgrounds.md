@@ -31,13 +31,13 @@ As you can see the colour palette is very limited, there are lots of blues, gree
 
 ## References
 
-[1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe  
-[2] http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/  
-[3] https://n3s.io/index.php?title=How_It_Works
-[4] http://nesdev.com/NESTechFAQ.htm
-[5] https://wiki.nesdev.com/w/index.php/PPU_nametables
-[6] https://wiki.nesdev.com/w/index.php/Mirroring
-[7] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
+*[1] https://medium.com/@fogleman/i-made-an-nes-emulator-here-s-what-i-learned-about-the-original-nintendo-2e078c9b28fe  
+*[2] http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/  
+*[3] https://n3s.io/index.php?title=How_It_Works
+*[4] http://nesdev.com/NESTechFAQ.htm
+*[5] https://wiki.nesdev.com/w/index.php/PPU_nametables
+*[6] https://wiki.nesdev.com/w/index.php/Mirroring
+*[7] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
 
 ***
 # Discussion
