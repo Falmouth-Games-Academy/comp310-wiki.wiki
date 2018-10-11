@@ -26,7 +26,7 @@ Unlike the index registers X and Y, the accumulator has a direct connection to t
 The X index register is very important. It has most of the instructions from the accumulator, but there are other instructions that only the X register can do. The X register is commonly used to hold counters or offsets for accessing memory. This is the register used for addressing data with indices, it even has a special mode which allows you to have a vector table on the zero page. [[2]](http://codebase64.org/doku.php?id=base:6502_registers) [[1]](http://www.obelisk.me.uk/6502/registers.html) [[5]](http://nesdev.com/6502.txt)
 
 ## Y ~ Index Register(Y)
-
+The Y register has lots of similar instructions to the X register, but it has the least operations available. 
 
 
 
