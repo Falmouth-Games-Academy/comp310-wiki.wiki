@@ -9,6 +9,7 @@ To clear this up, 25 colours can be shown at once, 13 background colours (which 
 
 [Figure 1 [5]](http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png)
 
+## Yellow
 In the colour pallet you may notice the lack of a ‘good’ yellow, this is because of how the colours are generated. A source suggests [[8]](https://www.quora.com/Why-in-the-NES-palette-of-64-colors-wasnt-a-good-yellow-included) that they have used a colour wheel to pick the colours. Between each colour it is equal rotation around the wheel and because of the small number of colours available to be stored yellow has been jumped over. It seems odd that they haven't changed the method to include a yellow, instead they have included other colours that probably aren't as popular. The reasoning behind this is to do with how the colours are generated using square waves of different frequencies meaning that hardware limitations have prevented yellow being included. [[9]](https://forums.nesdev.com/viewtopic.php?f=2&t=11128)
 
 ## Picture Processing Unit
