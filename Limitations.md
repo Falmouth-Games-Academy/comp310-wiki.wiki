@@ -12,4 +12,5 @@ The NES does not feature any 3D graphics hardware so making 3D games is not viab
 * [1] http://wiki.nesdev.com/w/index.php/Limitations
 * [2] http://www.extentofthejam.com/pseudo/
 * [3] https://www.youtube.com/watch?v=yhelVhZI8Po&ab_channel=NintendoNews
+* [4] http://www.racketboy.com/retro/best-nes-graphics-sound
 
