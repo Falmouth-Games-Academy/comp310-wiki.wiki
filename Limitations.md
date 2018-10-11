@@ -8,6 +8,9 @@ The NES does not feature any 3D graphics hardware so making 3D games is not viab
 
 The colour palette is another big limitation to the NES. Due to the limited colours games had to make use of the colours provided, this is why most of the colours on the screen are fairly similar or the same, for more in=depth information and references about this head over to [[Colour palettes]].
 
+## Discussion
+[List of limitations for the NES](https://wiki.nesdev.com/w/index.php/Limitations)
+
 ## References
 
 * [1] http://wiki.nesdev.com/w/index.php/Limitations
