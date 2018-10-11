@@ -36,7 +36,10 @@ STA seed
 
 ## Linear feedback shift register
 
-This method utilises *bit shifting* to create a sequence of values that fill the register with every possible value (except 0) *[3]*. Similar to multiplication methods, the nature of binary bit shifting can be taken advantage of to generate new values in novel ways. In this shown case, the series of bits is either shifted left using **ASL** to add in a zero value to the bit 0, or rotated using the **ROL** instruction. The latter uses the carry flag to store and rotate the shifted in bit with the previous shifted out bit. The shift is not immediate as the contents of the carry flag act as an additional step between the values moving *[5]*. This only increases the illusion of randomness, giving a sequence of 65535 numbers before repeating *[3]* calculated as 2<sup>kv</sup> - 1, or 2<sup>(2 * 8)</sup> - 1 as the *trivial upper bound* [8].
+This method utilises *bit shifting* to create a sequence of values that fill the register with every possible value (except 0) *[3]*. Similar to multiplication methods, the nature of binary bit shifting can be taken advantage of to generate new values in novel ways. In this shown case, the series of bits is either shifted left using **ASL** to add in a zero value to the bit 0, or rotated using the **ROL** instruction. The latter uses the carry flag to store and rotate the shifted in bit with the previous shifted out bit. The shift is not immediate as the contents of the carry flag act as an additional step between the values moving *[5]*. This only increases the illusion of randomness, giving a sequence of 65535 numbers before repeating *[3]* calculated as 2<sup>kv</sup> - 1, or 2<sup>(2 * 8)</sup> - 1 as the *trivial upper bound* [8]. 
+
+The contributors of [13] recommend using the method described in [3] for the actual number generation part. In particular, they recommend the algorithm found in [14]. Many of the contributors of [13] go beyond the advice found in [3] describing a way to provide a seemingly random seed to then be used in the algorithm found in [14] which implements Linear feedback shift register. To get this seed the contributors of [13] recommend having a frame counter on the title screen. This counter will stop counting when the player presses start. This counter will then act as the seed. 
+
 ```
 prng:
     LDX #8      ; Iteration count (generates 8 bits)
@@ -90,3 +93,7 @@ prng_2:
 [10] Marsaglia, George, Arif Zaman, and Wai Wan Tsang. ["Toward a universal random number generator."](http://www.jud6.org/LegalCommunity/LegalPractice/AOSAndRules/aos/Rules/Rule9BPascoAttachmentDescription.pdf) *Stat. Prob. Lett.* 9.1 (1990): 35-39
 
 [11] Park, Stephen K., and Keith W. Miller. ["Random number generators: good ones are hard to find."](https://www.chemie.unibas.ch/~steinhauser/teaching/FS2014/AdvancedMethInCompSci/MC_LectureHandout_2.pdf) *Communications of the ACM* 31.10 (1988): 1192-1201
+
+[13]http://forums.nesdev.com/viewtopic.php?t=6757
+
+[14]http://codebase64.org/doku.php?id=base:small_fast_8-bit_prng
