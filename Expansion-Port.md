@@ -64,6 +64,8 @@ As mentioned before, the NES expansion port was more of a backup plan for Ninten
                                         +-------/
 ```  
 Source[[1]](https://wiki.nesdev.com/w/index.php/Expansion_port)
+
+
 However, the developer in question needed to access the section of memory starting at address $6000, which requires address pins A13 and 14 to write to, and as the only address pin accessible on the expansion port is A15, the developer had to bride some connections on an old cartridge, and then utilise the cart pass through pins on the expansion port to access them. 
 ## References
 * [1]https://wiki.nesdev.com/w/index.php/Expansion_port
