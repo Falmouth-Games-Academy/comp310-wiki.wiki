@@ -132,6 +132,6 @@ The sample/delta modulation channel allows for bongo style and other percussions
 
 * [7] https://wiki.nesdev.com/w/index.php/INES_Mapper_086
 
-*[8] https://www.youtube.com/watch?v=la3coK5pq5w
+* [8] https://www.youtube.com/watch?v=la3coK5pq5w
 
-*[9] https://www.youtube.com/watch?v=LEgoYUzwabI
+* [9] https://www.youtube.com/watch?v=LEgoYUzwabI
