@@ -20,6 +20,8 @@ The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](htt
 ![Horizontal Mirroring Example[6]](https://wiki.nesdev.com/w/images/c/cb/Horizontal_mirroring_diagram.png)
 Mirroring is how the 8x8 tiles are laid out on the screen [[3]](https://n3s.io/index.php?title=How_It_Works). There are 4 examples of mirroring, vertical, horizontal, 4-screen and single screen. However 4-way and single screen mirroring need additional V-Ram [[3]](https://n3s.io/index.php?title=How_It_Works). Vertical mirroring is when the 2 nametables on either the left or right side are the same (AB & AB), horizontal is the same but instead either the top or bottom (AA & BB). Single screen is where they are all the same and 4-screen is where they are all different [[6]](https://wiki.nesdev.com/w/index.php/Mirroring).
 
+## Attribute Table
+Using the tiles which have been referenced using the nametable; the attribute table is used to select which colour is applied to the tiles. a
 ## Palette
 The NES allows you to use a total of 64 colours overall, at one time however you are limited (see above). The colours can be listed out in decimal form, hexadecimal form or hexadecimal comma separated [[7]](http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette). An example of decimal colour would be 124,124,124 each number represents the RGB value, hexadecimal is #7C7C7C and hexadecimal comma separated is the same as hexadecimal but separated with commas (in the name) 7C, 7C, 7C.
 
