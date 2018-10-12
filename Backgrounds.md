@@ -13,7 +13,8 @@ On a NES background at any one time you can have a maximum of 13 different colou
 Above is how the CHR is represented, each square is usually replicated due to memory constraints. Since each pixel takes 2 bits per pixel to store, this means that due to there being 960 tiles on screen you can only have up to 256 different pixels which cause tiles to be repeated 3.75 times [[2]](http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/)
 
 ## Nametable
-The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables). You use the 8x8 pixel tiles to make up the nametables. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
+The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
+You use the 8x8 pixel tiles to make up the nametables. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
 
 
 
