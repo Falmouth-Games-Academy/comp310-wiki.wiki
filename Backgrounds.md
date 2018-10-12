@@ -14,7 +14,7 @@ Above is how the CHR is represented, each square is usually replicated due to me
 
 ## Nametable
 The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
-You use the 8x8 pixel tiles to make up the nametables. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
+One screen full of background tiles is called a nametable [11]. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
 
 
 
@@ -51,6 +51,7 @@ There are always eight palettes loaded at all times. These are split into four p
 * [8] https://jarrodparkes.com/2014/01/20/nes-attribute-tables/
 * [9] https://bytes.vokal.io/4-nes-ppu/
 * [10] https://megacatstudios.com/blogs/press/creating-nes-graphics
+* [11] https://taywee.github.io/NerdyNights/nerdynights/backgrounds.html
 ***
 # Discussion
 [Article about creating NES backgrounds](https://megacatstudios.com/blogs/press/creating-nes-art)  
