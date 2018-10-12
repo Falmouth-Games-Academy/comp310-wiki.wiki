@@ -4,7 +4,7 @@ Before reading up on scrolling backgrounds one should first become familiar with
 
 Normally, a program writes to two PPU registers to set the scroll position in its NMI (Non-maskable interrupt) handler. The first thing you do is find the X and Y coordinates of the upper left corner of the visible area that will be seen by the camera. After that you write the X coordinate to PPUSSCROLL ($2005), then you write the Y coordinate to the PPUSCROLL. After you have defined the the coordinates you then write the starting page (high order bit of X and Y) to bits 0 and 1 of PPUCTRL ($2000). [[1]](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
 
-The scroll position written to PPUSCROLL is applied at the end of vertical blanking, which happens just before rendering begins, therefore these writes need to occur before the end of the vblank[1] [4]. Also, because of writes to the PPUADDR ($2006) register, this can overwrite the scroll position. The two writes to PPUSCROLL need to happed after any updates to VRAM using PPUADDR. [[1]](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
+The scroll position written to PPUSCROLL is applied at the end of vertical blanking, which happens just before rendering begins, therefore these writes need to occur before the end of the vblank [1] [4]. Also, because of writes to the PPUADDR ($2006) register, this can overwrite the scroll position. The two writes to PPUSCROLL need to happed after any updates to VRAM using PPUADDR. [[1]](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
 
 
 ## Coarse X Increment for Wrapping around
