@@ -32,7 +32,8 @@ The 6502 implements a descending Stack, starting at $FF and growing downward as 
       pha		; Push value $ff (from the _init routine) on to the stack.
     		; $01FD now contains $ff, and S is now $FC.
 
-[3]
+[[3]](https://wiki.nesdev.com/w/index.php/Stack)
+
 
 **Code rundown:**
 
@@ -48,7 +49,7 @@ TYA - Transfer Y to A
 
 TXA - Transfer X to A
 
-[5]
+[[5]](http://www.6502.org/tutorials/6502opcodes.html#PHA)
 
 ### Pulling from the stack
 >
@@ -62,7 +63,7 @@ TXA - Transfer X to A
       pla		; Pull $e0 off the stack, and put it into the Y register.
     		; S now becomes $FF -- which is where we started!
 
-[3]
+[[3]](https://wiki.nesdev.com/w/index.php/Stack)
 
 **Code Rundown:**
 
@@ -72,7 +73,7 @@ TAX - Transfer A to X
 
 TAY - Transfer A to Y
 
-[5]
+[[5]](http://www.6502.org/tutorials/6502opcodes.html#PHA)
 
 ## References
 * [1]https://en.wikipedia.org/wiki/Stack_(abstract_data_type)
