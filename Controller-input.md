@@ -129,7 +129,8 @@ R.O.B is probably the best known NES peripheral as it's made cameos in a slew of
 
 R.O.B operates on the exact same principles as the NES Zapper[4][5], but instead of having the light sensor in the end of the gun, it was placed in his eyes, in the game Gyromite[12], the player must give commands to R.O.B by hitting the Start button, which then turns the screen blue, putting R.O.B into "receive" mode as it were and the next button press would trigger another screen flash cause R.O.B to move the "Gyros" (Heavy spinning tops) that correspond to the colored doors in the game that needed to be opened in order for the player to advance through the level[11], when the "Gyro" was moved onto the corresponding Red or Blue trays (As visible in the below image), either the A or B button would be pressed on the second NES controller, which would open the door in game.     
 
-R.O.B caused quite the stir when it was released 2 years after the games crash of 1983[13], Nintendo created him to make the NES seem more of a "advanced and novel toy and" and most importantly to push the "Entertainment System" that the NES was sold as, rather than a regular games console[11] As this would have more mass market appeal and was the key to their later great success[14]. 
+R.O.B caused quite the stir when it was released 2 years after the games crash of 1983[13], Nintendo created him to make the NES seem more of a "advanced and novel toy and" and most importantly to push the "Entertainment System" that the NES was sold as, rather than a regular games console[11] As this would have more mass market appeal and was the key to their later market success,with the NES being the best selling home console of the 80s[14][15]. 
+
 ![R.O.B set up for Gyromite](https://upload.wikimedia.org/wikipedia/commons/1/17/Gyromite_ROB.jpg)
 
 ## References
@@ -161,4 +162,6 @@ R.O.B caused quite the stir when it was released 2 years after the games crash o
 * [13] https://en.wikipedia.org/wiki/Video_game_crash_of_1983
 
 * [14] https://www.giantbomb.com/rob/3000-3/
+
+* [15] https://en.wikipedia.org/wiki/List_of_best-selling_game_consoles
  
