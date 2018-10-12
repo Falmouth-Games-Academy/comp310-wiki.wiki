@@ -29,6 +29,21 @@ Games using the Power Pad often tested players on their timing, coordination and
 
 ![NES Power Pad](https://i2.wp.com/gameoctane.com/wp-content/uploads/2016/08/nes_powerpad_box_front.jpg?fit=475%2C259&ssl=1) 
 
+## Zapper
+The NES zapper (also known as 'The Gun' or 'Beam Gun' is an electric light gun accessory for the NES and Japanese Famicom. It was originally released in Japan on February 1984 and was also released in October 1985 following the release of the NES in North America. 
+
+The Zapper allows the player to aim at their television and "shoot" various objects that appear on the screen such as ducks, clay pigeons, targets, cowboys, criminals or other objectives. The Zapper is used on supported NES games, such as Duck Hunt and Wild Gunman. The Zapper could also be used on the title screens of games to move the cursor—done by pointing the device away from the screen and pulling the trigger—or starting the game (pointing at the screen and pulling the trigger)[8].
+
+![NES Zapper](https://assets.catawiki.nl/assets/2015/3/12/7/a/5/7a5f5764-c8c0-11e4-988f-25c5b002fb87.jpg)
+
+## Power Glove
+The Power Glove was another accessory for the NES that was actually another controller. The Power Glove gained public attention due to its early virtual reality mechanics and being shown in various forms of media. However, its two games did not sell well, as it was not packaged with a game, and it was criticized for its imprecise and difficult-to-use controls. 
+
+The Power Glove was released in 1989 but was only in retail until 1990. Whilst it was an officially licensed product by Nintendo, they weren't involved with the design or the release of the product itself. It was instead designed  by Grant Goddard and Samuel Cooper Davis for Abrams/Gentile Entertainment (AGE), made by Mattel in the United States[10] and PAX in Japan. Additional development was accomplished through the efforts of Thomas G. Zimmerman and Jaron Lanier, a virtual reality pioneer responsible for codeveloping and commercializing the DataGlove,[11] who had made a failed attempt at a similar design for Nintendo earlier. 
+
+Only two games were released that supported the Power Glove, Super Glove Ball and Bad Street Brawler. Super Glove Ball was a faux-3D puzzle maze game and Bad Street Brawler was a classic beat 'em up. Alongside these two games, a further three more games were announced for the Power Glove but unfortunately were never released, these were, 'Glove Pilot', 'Manipulator Glove Adventure' and 'Tech Town'(also known as 'Tektown').
+
+![NES Power Glove](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnvxxGwD8Ce1ataJDzR8iofcwY7-WJ8VCE2dAXPi2rA3ADMrCl)
 
 ## References
 
@@ -39,6 +54,12 @@ Games using the Power Pad often tested players on their timing, coordination and
 * [5] https://en.wikipedia.org/wiki/NES_Four_Score
 * [6] http://famicomblog.blogspot.com/2012/02/famicom-3d-system-bought-it-tried-it.html
 * [7] https://en.wikipedia.org/wiki/Power_Pad
+* [8] https://en.wikipedia.org/wiki/NES_Zapper
+* [9] http://www.abc.net.au/tv/goodgame/stories/s2248843.htm
+* [10] https://web.archive.org/web/20150525222703/http://www.ageinc.com/tech/index.html
+* [11] https://web.archive.org/web/20081230194222/http://www.laparoscopic.md/surgery/robotics/history.html
+
+
 
 [List of Nintendo Entertainment System accessories](https://en.wikipedia.org/wiki/List_of_Nintendo_Entertainment_System_accessories)
 
