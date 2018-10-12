@@ -51,6 +51,15 @@ The second write to $2005 specifies the Y scroll, in pixels. [1]
 
 This works as the writing to $2005 uses a toggle to specify which write is taking place either the X or Y locations. If the status of the toggle is unknown then it can and should be reset by reading from $2002 before the first write to $2005.[1]
 
+## XY Scrolling
+It is possible to do X/Y Split scrolling however it will require 4 writes to registers:
+Nametable number << 2 (that is: $00, $04, $08, or $0C) to $2006
+Y to $2005
+X to $2005
+Low byte of nametable address to $2006, which is ((Y & $F8) << 2) | (X >> 3) [1]
+
+The last two writes should occur during horizontal blanking to avoid any visual errors. [1]
+
 ## References
 * [1] [PPU Scrolling Nesdev](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
 * [2] [[Backgrounds]]
