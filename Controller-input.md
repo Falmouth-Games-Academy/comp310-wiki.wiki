@@ -117,22 +117,30 @@ xxxD Bxxx
 ```
 The Arkanoid Controller can be read from both $4016 and $4017 controller ports.
 
+### NES Satellite
+
+The NES Satellite wasn't actually a controller instead its function was to extend the number of controllers available for use. It came as two separate parts, with the smaller part being a receiver which was plugged into the NES controller port and then the main body allowing for multiple users (Up to four) to play wirelessly up to fifteen feet away. [[10]](https://en.wikipedia.org/wiki/NES_Satellite)
+
+![NES Satellite Image](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/NES-Satellite.jpg/280px-NES-Satellite.jpg)
+
 ## References
 
-[1] https://en.wikipedia.org/wiki/Nintendo_Entertainment_System
+* [1] https://en.wikipedia.org/wiki/Nintendo_Entertainment_System
 
-[2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
+* [2] http://www.vbforums.com/showthread.php?858965-NES-6502-Programming-Tutorial-Part-5-Controller-Commands
 
-[3] https://wiki.nesdev.com/w/index.php/Controller_Reading
+* [3] https://wiki.nesdev.com/w/index.php/Controller_Reading
 
-[4] https://wiki.nesdev.com/w/index.php/Zapper
+* [4] https://wiki.nesdev.com/w/index.php/Zapper
 
-[5] https://gaming.stackexchange.com/questions/128204/how-does-the-nes-zapper-work
+* [5] https://gaming.stackexchange.com/questions/128204/how-does-the-nes-zapper-work
 
-[6] [Nintendo patent for Zapper](https://patents.google.com/patent/US4813682A/en)
+* [6] [Nintendo patent for Zapper](https://patents.google.com/patent/US4813682A/en)
 
-[7] https://www.revolvy.com/page/Arkanoid-Controller
+* [7] https://www.revolvy.com/page/Arkanoid-Controller
 
-[8] https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito
+* [8] https://www.retrogames.co.uk/003327/Nintendo/NES-Arkanoid-Controller-by-Taito
 
-[9] https://wiki.nesdev.com/w/index.php/Standard_controller 
+* [9] https://wiki.nesdev.com/w/index.php/Standard_controller 
+
+* [10] https://en.wikipedia.org/wiki/NES_Satellite
