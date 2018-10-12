@@ -21,7 +21,11 @@ The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](htt
 Mirroring is how the 8x8 tiles are laid out on the screen [[3]](https://n3s.io/index.php?title=How_It_Works). There are 4 examples of mirroring, vertical, horizontal, 4-screen and single screen. However 4-way and single screen mirroring need additional V-Ram [[3]](https://n3s.io/index.php?title=How_It_Works). Vertical mirroring is when the 2 nametables on either the left or right side are the same (AB & AB), horizontal is the same but instead either the top or bottom (AA & BB). Single screen is where they are all the same and 4-screen is where they are all different [[6]](https://wiki.nesdev.com/w/index.php/Mirroring).
 
 ## Attribute Table
-Using the tiles which have been referenced using the nametable; the attribute table is used to select which colour is applied to the tiles. a
+Using the tiles which have been referenced using the nametable; the attribute table is used to select which colour is applied to the tiles ![NES Attribute Table](https://jarrodparkes.com/images/nes-attribute-example.png) [8]
+
+This image displays how a sprite's colours can be changed using an attribute table. For example, in this image, if the value in memory is written as '11100110' then third colour palette of the list would be selected and the sprite would use a mix of blue, grey and turqoise.
+
+Due to the nametable working in 8x8 squares of pixel tiles and the attribute table working in 16x16 squares of pixel tiles there can sometimes be palette glitching when moving diagonally. This effect can be seen in Super Marios 3 and Kirby's adventure [9]. The result of this palette gitching is sprites and certain parts of the background being incorrectly coloured using different colours from the palette.
 ## Palette
 The NES allows you to use a total of 64 colours overall, at one time however you are limited (see above). The colours can be listed out in decimal form, hexadecimal form or hexadecimal comma separated [[7]](http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette). An example of decimal colour would be 124,124,124 each number represents the RGB value, hexadecimal is #7C7C7C and hexadecimal comma separated is the same as hexadecimal but separated with commas (in the name) 7C, 7C, 7C.
 
@@ -40,7 +44,8 @@ As you can see the colour palette is very limited, there are lots of blues, gree
 * [5] https://wiki.nesdev.com/w/index.php/PPU_nametables
 * [6] https://wiki.nesdev.com/w/index.php/Mirroring
 * [7] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
-
+* [8] https://jarrodparkes.com/2014/01/20/nes-attribute-tables/
+* [9] https://bytes.vokal.io/4-nes-ppu/
 ***
 # Discussion
 [Article about creating NES backgrounds](https://megacatstudios.com/blogs/press/creating-nes-art)  
