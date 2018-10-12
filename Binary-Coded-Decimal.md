@@ -9,5 +9,5 @@ BCD works by taking each digit from the decimal number given and converting it t
 ![BCD example](http://tiij.org/issues/issues/spring98/electronics/tapper/img00056.gif)
 
 ## References
-[1] [Binary Coded Decimal](https://www.electronics-tutorials.ws/binary/binary-coded-decimal.html)
-[2] https://en.wikipedia.org/wiki/Binary-coded_decimal
+*[1] [Binary Coded Decimal](https://www.electronics-tutorials.ws/binary/binary-coded-decimal.html)
+*[2] https://en.wikipedia.org/wiki/Binary-coded_decimal
