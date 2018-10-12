@@ -59,9 +59,9 @@ It is possible to do X/Y Split scrolling however it will require 4 writes to reg
 Nametable number << 2 (that is: $00, $04, $08, or $0C) to $2006
 Y to $2005
 X to $2005
-Low byte of nametable address to $2006, which is ((Y & $F8) << 2) | (X >> 3) [[1]](PPU Scrolling Nesdev](https://wiki.nesdev.com/w/index.php/PPU_scrolling).
+Low byte of nametable address to $2006, which is ((Y & $F8) << 2) | (X >> 3) [[1]](https://wiki.nesdev.com/w/index.php/PPU_scrolling).
 
-The last two writes should occur during horizontal blanking to avoid any visual errors [[1]](PPU Scrolling Nesdev](https://wiki.nesdev.com/w/index.php/PPU_scrolling).
+The last two writes should occur during horizontal blanking to avoid any visual errors [[1]](https://wiki.nesdev.com/w/index.php/PPU_scrolling).
 
 ## References
 * [1] [PPU Scrolling Nesdev](https://wiki.nesdev.com/w/index.php/PPU_scrolling)
