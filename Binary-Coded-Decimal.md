@@ -1,20 +1,20 @@
 # Binary Coded Decimal (BCD)
 
-This is a process for converting decimal numbers into their binary equivalents[1]. This is useful for us as programmers as it means that we can program using the form factor we are more familiar with as humans. This helps to open up our possibilities as we can then make more complex systems where we may not know the numbers being used.
+This is a process for converting decimal numbers into their binary equivalents [[1]](https://www.electronics-tutorials.ws/binary/binary-coded-decimal.html). This is useful for us as programmers as it means that we can program using the form factor we are more familiar with as humans. This helps to open up our possibilities as we can then make more complex systems where we may not know the numbers being used.
  
 ### How it works.
 
-BCD works by taking each digit from the decimal number given and converting it to the binary equivalent [2]. All the binary numbers generated are then combined to form a binary number. For example: 
+BCD works by taking each digit from the decimal number given and converting it to the binary equivalent [[2]](https://en.wikipedia.org/wiki/Binary-coded_decimal). All the binary numbers generated are then combined to form a binary number. For example: 
 
 ![BCD example](http://tiij.org/issues/issues/spring98/electronics/tapper/img00056.gif)
 
 #### Breaking Down The Above Example
 
-To clarify BCD is **not** the same as representing the same number in binary form. For the example above, 2709 in binary would be 101010010101 [3], which would require 12 bits to store [4]. First the number is split into individual digits [1] (e.g. 2, 7, 0, 9).
+To clarify BCD is **not** the same as representing the same number in binary form. For the example above, 2709 in binary would be 101010010101 [[3]](https://www.rapidtables.com/convert/number/decimal-to-binary.html?x=2709), which would require 12 bits to store [[4]](https://nptel.ac.in/courses/122104019/numerical-analysis/Rathish-kumar/num1/new3.htm). First the number is split into individual digits (e.g. 2, 7, 0, 9) [[1]](https://www.electronics-tutorials.ws/binary/binary-coded-decimal.html).
 
 Each digit is converted into the binary equivalent, 4 bits can store up to 1111 which, using the table below, is (2^3 + 2^2 + 2^1 + 2^0 = 8 + 4 + 2 + 1 = 15 (decimal). Which is enough to show all 9 single digits of decimal.
 
-The table below [1] shows the conversion of a decimal number into a 4 bit binary number. The binary representation has been added to show which bit each of the 4 bits represents.
+The table below [[1]](https://www.electronics-tutorials.ws/binary/binary-coded-decimal.html) shows the conversion of a decimal number into a 4 bit binary number. The binary representation has been added to show which bit each of the 4 bits represents.
 
 <table>
     <tr>
