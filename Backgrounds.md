@@ -4,17 +4,17 @@ The backgrounds of a NES game are made up of 4 different components that are all
 
 
 ## CHR
-The CHR is an area of read-only memory which stores the pixel art itself. The pixel art is usually 8x8 tiles and is a maximum of 16 bytes per square. The pixels can all be individually coloured but only transparent, or 1 of 3 colours [[3]](https://n3s.io/index.php?title=How_It_Works). characters can be made up of multiple 8x8 tiles [[3]](https://n3s.io/index.php?title=How_It_Works). The CHR can store 256 background tiles which consist of 8x8 pixel tiles [[4]](http://nesdev.com/NESTechFAQ.htm)
+The CHR is an area of read-only memory which stores the pixel art itself. The pixel art is usually 8x8 tiles and is a maximum of 16 bytes per square. The pixels can all be individually coloured but only transparent, or 1 of 3 colours [[3]](https://n3s.io/index.php?title=How_It_Works). characters can be made up of multiple 8x8 tiles [[3]](https://n3s.io/index.php?title=How_It_Works). The CHR can store 256 background tiles which consist of 8x8 pixel tiles [[4]](http://nesdev.com/NESTechFAQ.htm).
 
-On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm) this makes it harder as you are very limited with what you can do for colours.
+On a NES background at any one time you can have a maximum of 13 different colours with a further 12 for sprites [[4]](http://nesdev.com/NESTechFAQ.htm), this makes it harder as you are very limited with what you can do for colours.
 
 ![CHR Representation[2]](http://www.dustmop.io/blog/wp-content/uploads/2015/04/pixel-heart-chr.png)
 
-Above is how the CHR is represented, each square is usually replicated due to memory constraints. Since each pixel takes 2 bits per pixel to store, this means that due to there being 960 tiles on screen you can only have up to 256 different pixels which cause tiles to be repeated 3.75 times [[2]](http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/)
+Above is how the CHR is represented, each square is usually replicated due to memory constraints. Since each pixel takes 2 bits per pixel to store, this means that due to there being 960 tiles on screen you can only have up to 256 different pixels which cause tiles to be repeated 3.75 times [[2]](http://www.dustmop.io/blog/2015/04/28/nes-graphics-part-1/).
 
 ## Nametable
 The nametable is what assigns a CHR tile in a 2x2 square on the screen [[4]](http://nesdev.com/NESTechFAQ.htm)[[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
-One screen full of background tiles is called a nametable [11]. The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
+One screen full of background tiles is called a nametable [[11]](https://taywee.github.io/NerdyNights/nerdynights/backgrounds.html). The 8x8 tiles have 4 addresses, the first one is at $2000 and occupies the top left of the screen, the next is $2400 which is the top right, $2800 is bottom left and $2C00 is the bottom right [[5]](https://wiki.nesdev.com/w/index.php/PPU_nametables).
 
 
 
@@ -25,7 +25,7 @@ Mirroring is how the 8x8 tiles are laid out on the screen [[3]](https://n3s.io/i
 ## Attribute Table
 Using the tiles which have been referenced using the nametable; the attribute table is used to select which colour is applied to the tiles ![NES Attribute Table](https://jarrodparkes.com/images/nes-attribute-example.png) [8]
 
-This image displays how a sprite's colours can be changed using an attribute table. For example, in this image, if the value in memory is written as '11100110' then third colour palette of the list would be selected and the sprite would use a mix of blue, grey and turqoise. It is important to note that each tile can only support up to 4 colours [11].
+This image displays how a sprite's colours can be changed using an attribute table. For example, in this image, if the value in memory is written as '11100110' then third colour palette of the list would be selected and the sprite would use a mix of blue, grey and turqoise. It is important to note that each tile can only support up to 4 colours [[11]](https://taywee.github.io/NerdyNights/nerdynights/backgrounds.html).
 
 Due to the nametable working in 8x8 squares of pixel tiles and the attribute table working in 16x16 squares of pixel tiles there can sometimes be palette glitching when moving diagonally. This effect can be seen in Super Marios 3 and Kirby's adventure [9]. The result of this palette gitching is sprites and certain parts of the background being incorrectly coloured using different colours from the palette.
 ## Palette
