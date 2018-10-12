@@ -1,11 +1,11 @@
 ## Abstract
-Maintainable code is important as software changes so frequently we need to be able to rewrite, update and change existing code[[1]](http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software).
+Maintainable code is important as software changes so frequently we need to be able to rewrite, update and change existing code [[1]](http://www.basilv.com/psd/blog/2006/the-importance-of-maintainable-software).
 
 ## Introduction
-Maintainable code should be easy to read, understand, change, change without breaking too much and if it does break it shouldn't be too hard to find to debug[[2]](https://software.ac.uk/resources/guides/developing-maintainable-software).
+Maintainable code should be easy to read, understand, change, change without breaking too much and if it does break it shouldn't be too hard to find to debug [[2]](https://software.ac.uk/resources/guides/developing-maintainable-software).
 
 ## Assembly Code Maintainability
-Assembly language consists mainly of symbols, numbers and random letters which of course make it impossible to understand by anyone who is not an expert in assembly or didn't write the code themselves[[3]](http://www.sourceformat.com/coding-standard-asm-assembly.htm#HEADING1-405).
+Assembly language consists mainly of symbols, numbers and random letters which of course make it impossible to understand by anyone who is not an expert in assembly or didn't write the code themselves [[3]](http://www.sourceformat.com/coding-standard-asm-assembly.htm#HEADING1-405).
 
 ## Comments
 As Assembly code is made of up of symbols, numbers and random letters it is especially important to add comments to your code when using assembly. "They are not just for other people to read - you read your own code more often than others do" [[6]](https://www.d.umn.edu/~gshute/asm/comments.xhtml). They are especially important for you as the programmer because it is difficult for anyone who is not an expert in Assembly to effectively read code, which can make debugging much more difficult to do without comments to remind you what the code is doing.
@@ -18,7 +18,7 @@ In assembly comments are done using semi-colon. For example:
 When programming assembly code, there will be times when lines of code are being repeated. One of the key ways of dealing with this repeated code is through the use of macros and subroutines.
 
 ### Subroutines
-If the code you are running needs to have multiple calls that are the exact same you can use a subroutine which will have a performance penalty in terms of processing but can save large amounts of program memory in the process. [[4]](http://wilsonminesco.com/StructureMacros/) Jump statements such as subroutine calls are bad for optimisation because they're another instruction to be processed. It is up to the developer to deem whether the drop in performance is worth making ones code more maintainable.
+If the code you are running needs to have multiple calls that are the exact same you can use a subroutine which will have a performance penalty in terms of processing but can save large amounts of program memory in the process [[4]](http://wilsonminesco.com/StructureMacros/). Jump statements such as subroutine calls are bad for optimisation because they're another instruction to be processed. It is up to the developer to deem whether the drop in performance is worth making ones code more maintainable.
 
 When including subroutines in your program, care should be taken to ensure that the subroutine will not be executed by the 'go to next line' nature of the assembly language. This can be easily achieved by placing the subroutine outside of the main body of code. For example after the non-maskable interrupt (NMI) RTI instruction.
 
