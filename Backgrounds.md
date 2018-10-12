@@ -33,7 +33,9 @@ The NES allows you to use a total of 64 colours overall, at one time however you
 
 ![Full NES Colour Palette[7]](http://www.thealmightyguru.com/Games/Hacking/Wiki/images/e/e8/Palette_NTSC.png)
 
-As you can see the colour palette is very limited, there are lots of blues, greens and far too many blacks. There doesn't seem to be a yellow at all more of a greeny yellow.
+As you can see the colour palette is very limited, there are lots of blues, greens and far too many blacks. There doesn't seem to be a yellow at all more of a greeny yellow. 
+
+There are always eight palettes loaded at all times. These are split into four palettes for backgrounds and four palettes for sprites. Each of the palettes is made up of four colors and the first color of each palette will be a typical transparent or background color. In the case of background palettes, the first color will be a color that all the background palettes have in common. This is usually black or a dominant color in your background image. In the case of sprites the first color will will act as a transparent color as it is not rendered in the game [10].
 
 [[Colour palettes]] <- More in depth of colour palettes
 
@@ -48,6 +50,7 @@ As you can see the colour palette is very limited, there are lots of blues, gree
 * [7] http://www.thealmightyguru.com/Games/Hacking/Wiki/index.php/NES_Palette
 * [8] https://jarrodparkes.com/2014/01/20/nes-attribute-tables/
 * [9] https://bytes.vokal.io/4-nes-ppu/
+* [10] https://megacatstudios.com/blogs/press/creating-nes-graphics
 ***
 # Discussion
 [Article about creating NES backgrounds](https://megacatstudios.com/blogs/press/creating-nes-art)  
