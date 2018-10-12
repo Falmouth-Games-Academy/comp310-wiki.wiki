@@ -25,7 +25,7 @@ Mirroring is how the 8x8 tiles are laid out on the screen [[3]](https://n3s.io/i
 ## Attribute Table
 Using the tiles which have been referenced using the nametable; the attribute table is used to select which colour is applied to the tiles ![NES Attribute Table](https://jarrodparkes.com/images/nes-attribute-example.png) [8]
 
-This image displays how a sprite's colours can be changed using an attribute table. For example, in this image, if the value in memory is written as '11100110' then third colour palette of the list would be selected and the sprite would use a mix of blue, grey and turqoise.
+This image displays how a sprite's colours can be changed using an attribute table. For example, in this image, if the value in memory is written as '11100110' then third colour palette of the list would be selected and the sprite would use a mix of blue, grey and turqoise. It is important to note that each tile can only support up to 4 colours [11].
 
 Due to the nametable working in 8x8 squares of pixel tiles and the attribute table working in 16x16 squares of pixel tiles there can sometimes be palette glitching when moving diagonally. This effect can be seen in Super Marios 3 and Kirby's adventure [9]. The result of this palette gitching is sprites and certain parts of the background being incorrectly coloured using different colours from the palette.
 ## Palette
