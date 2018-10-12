@@ -13,10 +13,16 @@ The glasses used the shutter glass 3D method, this uses LCDs in the left and rig
   
 The system was a commercial failure, which is why it never released outside of Japan [[2]](https://en.wikipedia.org/wiki/Famicom_3D_System). Despite it not being popular, the people who have used it tend to say it works quite well, one blog post said "It actually produces a very convincing 3D effect" [[6]](http://famicomblog.blogspot.com/2012/02/famicom-3d-system-bought-it-tried-it.html).
 
+## NES Advantage 
+The NES Advantage was released in 1987 as an arcade style controller. It was designed to have a similar feel to cabinet arcade game controls, featuring rubber switches for the buttons and joystick, a plastic exterior case, and four rubber feet. It contains adjustable turbo controls for the A and B buttons (e.g. how fast the A or B button is pressed) and a toggleable pseudo–slow motion feature by pressing the "slow" button. However, this feature was not compatible with many games that had start menus or pause screens [[12]](https://en.wikipedia.org/wiki/NES_Advantage).
+
+![NES Advantage](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Nintendo-NES-Advantage-Controller.jpg/1280px-Nintendo-NES-Advantage-Controller.jpg)
+
 ## NES Four Score
 The NES four score was an accessory released in 1990 which enabled you and three friends to play together on the same console. It came with a boost button which allowed turbo pushing of the A & B buttons. Alternatively it could be used as an extender for your controller which seems very pointless [[5]](https://en.wikipedia.org/wiki/NES_Four_Score). It was able to be used on 25 games! [[5]](https://en.wikipedia.org/wiki/NES_Four_Score)
 
 ![NES Four Score](https://upload.wikimedia.org/wikipedia/commons/7/7c/NES-Four-Score.jpg)
+
 
 ## Power Pad
 The Power Pad is a floor mat game controller for the NES. It is a grey mat with twelve pressure-sensors embedded between two layers of flexible plastic. It was originally developed by Bandai. It was known in Japan as 'Family Trainer' when it was released in 1986, and as 'Family Fun Fitness' both in North America and Europe in 1987 and 1988 respectively. Nintendo soon acquired the rights from Bandai, and renamed it 'Power Pad' only in North America, the remaining 'Family Fun Fitness' mats were recalled from stores to be re-branded. Bandai retained the rights to the product outside of North America [[7]](https://en.wikipedia.org/wiki/Power_Pad).
@@ -58,6 +64,7 @@ Only two games were released that supported the Power Glove, Super Glove Ball an
 * [9] http://www.abc.net.au/tv/goodgame/stories/s2248843.htm
 * [10] https://web.archive.org/web/20150525222703/http://www.ageinc.com/tech/index.html
 * [11] https://web.archive.org/web/20081230194222/http://www.laparoscopic.md/surgery/robotics/history.html
+* [12] https://en.wikipedia.org/wiki/NES_Advantage
 
 
 
