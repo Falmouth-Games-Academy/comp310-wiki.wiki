@@ -1,6 +1,6 @@
 # Clock Rate
 
-Clock rate typically refers to the frequency at which a chip like a CPU (Central Processing Unit) or GPU (Graphical Processing Unit) is running and is used to indicate the speed of those chips[[1]](https://en.wikipedia.org/wiki/Clock_rate). Back when the NES was new, console clock rates were measured in MegaHertz (MHz) whereas in the modern day we have reached speeds in the GigaHertz (GHz) which is 1000 times higher [[2]](https://www.google.co.uk/search?rlz=1C1GCEA_enGB817GB817&ei=ca-8W5_LKunZgAbF6J-YDQ&q=1+gigahertz+to+megahertz&oq=1+gigahertz+to+megahertz&gs_l=psy-ab.3..35i39k1j0i22i30k1l7.958.1064.0.1192.2.2.0.0.0.0.92.151.2.2.0....0...1c.1.64.psy-ab..0.2.150...0.0.BflfCMJiawo).
+Clock rate typically refers to the frequency at which a chip like a CPU (Central Processing Unit) or GPU (Graphical Processing Unit) is running and is used to indicate the speed of those chips [[1]](https://en.wikipedia.org/wiki/Clock_rate). Back when the NES was new, console clock rates were measured in MegaHertz (MHz) whereas in the modern day we have reached speeds in the GigaHertz (GHz) which is 1000 times higher [[2]](https://www.google.co.uk/search?rlz=1C1GCEA_enGB817GB817&ei=ca-8W5_LKunZgAbF6J-YDQ&q=1+gigahertz+to+megahertz&oq=1+gigahertz+to+megahertz&gs_l=psy-ab.3..35i39k1j0i22i30k1l7.958.1064.0.1192.2.2.0.0.0.0.92.151.2.2.0....0...1c.1.64.psy-ab..0.2.150...0.0.BflfCMJiawo).
 
 ## NES Clock Rate Discrepancy 
 
