@@ -10,4 +10,5 @@ BCD works by taking each digit from the decimal number given and converting it t
 
 ## References
 *[1] [Binary Coded Decimal](https://www.electronics-tutorials.ws/binary/binary-coded-decimal.html)
+
 *[2] https://en.wikipedia.org/wiki/Binary-coded_decimal
